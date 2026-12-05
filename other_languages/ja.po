@@ -3022,7 +3022,7 @@ msgstr "認証"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_llm.py:5349
 msgid "AI generate_code_descriptions\n"
-msgstr "AI generate_code_descriptions\n"
+msgstr "AI：コードの説明を生成\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_llm.py:5350
 msgid "Prompt:\n"
@@ -3041,14 +3041,12 @@ msgid ""
 msgstr "第2段階：\nデータをさらに詳しく確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:244
-#, fuzzy
 msgid "Top"
-msgstr "トピック"
+msgstr "上"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:244
-#, fuzzy
 msgid "Left, icons only"
-msgstr "左、アイコンのみ"
+msgstr "左（アイコンのみ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:268
 msgid "Bold"
@@ -3064,90 +3062,76 @@ msgstr "大きい"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:276
 msgid "Default folder for storing automatic backups and for file outputs."
-msgstr "自動バックアップの保存およびファイル出力用のデフォルトのフォルダー。"
+msgstr "自動バックアップの保存先とファイル出力に使うデフォルトのフォルダ。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:365
-#, fuzzy
 msgid ""
 "External MCP allows third-party AI applications to access data from the currently opened project. Data returned by MCP tools may be transmitted to the AI provider configured in that application.\n"
 "\n"
 "Only enable External MCP if you trust the connected application and understand how it handles your data."
 msgstr ""
-"外部MCPは、サードパーティのAIアプリケーションが現在開いているプロジェクトからデータにアクセスできるようにします。 MCP ツールで返されたデータは、そのアプリケーションで設定された AI プロバイダーに送信される場合があります。\n"
+"外部MCPを使うと、サードパーティのAIアプリケーションが、現在開いているプロジェクトのデータにアクセスできるようになります。MCPツールが返したデータは、そのアプリケーションで設定されているAIプロバイダーに送信される場合があります。\n"
 "\n"
-"接続されたアプリケーションを信頼し、データを処理する方法を理解した場合のみ、外部MCPを有効にします。"
+"接続するアプリケーションを信頼でき、そのアプリケーションがデータをどう扱うかを理解している場合にのみ、外部MCPを有効にしてください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:372
-#, fuzzy
 msgid "External MCP privacy warning"
-msgstr "外部MCPプライバシー警告"
+msgstr "外部MCPのプライバシーに関する警告"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:426
-#, fuzzy
 msgid "Close and open the software for the change in language to occur."
-msgstr "言語の変更のためにソフトウェアを閉じて開きます。"
+msgstr "言語の変更を反映するには、ソフトウェアを再起動してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:427
-#, fuzzy
 msgid ""
 "Additional community supported languages can be installed by selecting \"Add"
 " more languages...\" in the dropdown."
-msgstr "追加コミュニティ対応言語は、ドロップダウンで「より多くの言語を追加...」を選択することでインストールできます。"
+msgstr "コミュニティが提供するその他の言語は、ドロップダウンで「言語を追加...」を選択するとインストールできます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:457
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:508
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:512
-#, fuzzy
 msgid "Add more languages..."
-msgstr "より多くの言語を追加..."
+msgstr "言語を追加..."
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:513
-#, fuzzy
 msgid "Could not open the user translation folder."
-msgstr "ユーザの翻訳フォルダを開くことができません。"
+msgstr "ユーザー翻訳フォルダを開けませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:515
-#, fuzzy
 msgid "Download additional language files from here:"
-msgstr "ここから追加の言語ファイルをダウンロード:"
+msgstr "追加の言語ファイルは次の場所からダウンロードできます:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:517
-#, fuzzy
 msgid "Put either the zip file or the .qm and .mo files into the folder"
-msgstr "zip ファイルか .qm と .mo ファイルをフォルダーに入れる"
+msgstr "zipファイル、または.qmと.moの両方のファイルを次のフォルダに入れてください:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:519
-#, fuzzy
 msgid "Then select that language in the dropdown box."
-msgstr "その後、ドロップダウンボックスでその言語を選択します。"
+msgstr "その後、ドロップダウンでその言語を選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:520
-#, fuzzy
 msgid ""
 "Additional languages may not be the most current translations, and they may "
 "contain inaccurate translations."
-msgstr "追加の言語は、現在の翻訳ではない場合があり、不正確な翻訳を含む可能性があります。"
+msgstr "追加の言語は最新の翻訳ではない場合があり、不正確な訳を含むこともあります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:521
-#, fuzzy
 msgid "Read the README.txt file in the i18n folder for more information."
-msgstr "詳細については、i18n フォルダにある README.txt ファイルを読み込みます。"
+msgstr "詳しくは、i18nフォルダ内のREADME.txtを参照してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:522
-#, fuzzy
 msgid "Add more languages"
-msgstr "より多くの言語を追加"
+msgstr "言語を追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:560
-#, fuzzy
 msgid "AI components are still loading."
-msgstr "まだまだAIコンポーネントがロードされています。"
+msgstr "AIコンポーネントはまだ読み込み中です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:590
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:3282
-#, fuzzy
 msgid "AI Settings"
-msgstr "設定"
+msgstr "AI設定"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:670
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:678
@@ -3165,45 +3149,39 @@ msgstr ""
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:679
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:923
 msgid "Enter new profile name:"
-msgstr "新しいプロファイル名を入力します："
+msgstr "新しいプロファイル名を入力してください："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:738
-#, fuzzy
 msgid ""
 "The API key contains non-ASCII characters and cannot be used.\n"
 "Please paste the key again exactly as provided by your AI provider. \n"
 "\n"
 "Invalid character(s): "
 msgstr ""
-"APIキーには非ASCII文字が含まれており、使用できません。\n"
-"お使いのAIプロバイダから提供されているキーを再度貼り付けてください。\n"
+"APIキーに非ASCII文字が含まれているため、使用できません。\n"
+"AIプロバイダーから提供されたキーを、そのまま貼り付け直してください。\n"
 "\n"
-"無効な文字:"
+"無効な文字: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:741
-#, fuzzy
 msgid "Invalid API key"
-msgstr "Invalid API キー"
+msgstr "無効なAPIキー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:833
-#, fuzzy
 msgid "Invalid input"
-msgstr "無効入力"
+msgstr "無効な入力"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:845
-#, fuzzy
 msgid "AI temperature parameter must be between 0.0 and 2.0."
-msgstr "AI 温度パラメータは 0.0 と 2.0 の間でなければなりません。"
+msgstr "AIのtemperatureは0.0〜2.0の範囲で指定してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:853
-#, fuzzy
 msgid "AI top_p parameter must be between 0.0 and 1.0."
-msgstr "AI top p パラメータは 0.0 と 1.0 の間でなければなりません。"
+msgstr "AIのtop_pは0.0〜1.0の範囲で指定してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:862
-#, fuzzy
 msgid "AI Authentication"
-msgstr "認証"
+msgstr "AI認証"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:898
 msgid "Choose a default output folder"
@@ -3211,28 +3189,25 @@ msgstr "デフォルトの出力フォルダを選択してください"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:902
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:905
-#, fuzzy
 msgid "Choose another folder"
-msgstr "別のフォルダーを選択"
+msgstr "別のフォルダを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:902
 msgid "Do not use the QualCoder configuration folder."
-msgstr "QualCoder設定フォルダを使用しないでください。"
+msgstr "QualCoderの設定フォルダは使用しないでください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:905
 msgid "Do not use the QualCoder data folder."
-msgstr "QualCoderデータフォルダを使用しないでください。"
+msgstr "QualCoderのデータフォルダは使用しないでください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:922
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:935
-#, fuzzy
 msgid "New AI profile"
 msgstr "新しいAIプロファイル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:936
-#, fuzzy
 msgid "An AI profile with this name already exists: "
-msgstr "この名前を持つAIプロファイルは既に存在しています。"
+msgstr "同じ名前のAIプロファイルがすでに存在します: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1018
 msgid "Please select an AI profile or disable the AI altogether."
@@ -3249,25 +3224,25 @@ msgstr "AIモデルの有効なAPIキーを入力してください。"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1030
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1036
 msgid "AI model"
-msgstr "人工知能モデル"
+msgstr "AIモデル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1035
 msgid "Please select a \"large\" and a \"fast\" AI model."
-msgstr "大型」と「高速」の人工知能モデルを選択してください。"
+msgstr "「大型」と「高速」のAIモデルを選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1060
 msgid "Restart QualCoder"
-msgstr "QualCoderを再起動する"
+msgstr "QualCoderを再起動"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1060
 msgid "Restart QualCoder to enact some changes"
-msgstr "QualCoderを再起動して、いくつかの変更を実行する。"
+msgstr "一部の変更を反映するには、QualCoderを再起動してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1065
 msgid ""
 "It seems that you have made changes to the coder names. These changes will "
 "be lost as well. Do you really want to cancel?"
-msgstr "コーダー名の変更を行ったようですが、これらの変更も失われます。本当にキャンセルしますか？"
+msgstr "コーダー名を変更したようです。キャンセルすると、これらの変更も失われます。本当にキャンセルしますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:1066
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/information.py:284
@@ -3345,7 +3320,7 @@ msgstr "メモ"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/speakers.py:336
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_relations.py:1027
 msgid "Count"
-msgstr "カウント"
+msgstr "件数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:363
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:366
@@ -3360,114 +3335,96 @@ msgstr "カウント"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1634
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1638
 msgid "Show coded files"
-msgstr "コード化されたファイルの表示"
+msgstr "コーディングされたファイルを表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:369
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes_by_segments.py:594
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1027
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1628
-#, fuzzy
 msgid "Expand names"
-msgstr "名前の拡大"
+msgstr "名前をすべて表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:372
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes_by_segments.py:597
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1030
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1631
-#, fuzzy
 msgid "Truncate names"
-msgstr "名前の実行"
+msgstr "名前を省略して表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:429
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:436
-#, fuzzy
 msgid "CODE: "
-msgstr "コード:"
+msgstr "コード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:430
-#, fuzzy
 msgid "COLOUR: "
-msgstr "色:"
+msgstr "色: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:430
-#, fuzzy
 msgid "CREATED BY: "
-msgstr "作成:"
+msgstr "作成者: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:457
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:429
-#, fuzzy
 msgid "CODERS: "
-msgstr "コードRS:"
+msgstr "コーダー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:464
-#, fuzzy
 msgid "FILES: "
-msgstr "繊維:"
+msgstr "ファイル: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:470
 msgid ""
 "Report code summary. Code_text, code_image or code_av had a coding to a "
 "deleted file"
-msgstr "レポートコードの要約。code_text、code_image、またはcode_avに削除されたファイルへのコーディングがありました。"
+msgstr "コードの要約レポート：code_text、code_image、code_avのいずれかに、削除されたファイルへのコーディングがありました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:485
-#, fuzzy
 msgid "TEXT CODINGS: "
-msgstr "TEXT CODINGSの特長"
+msgstr "テキストのコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:542
-#, fuzzy
 msgid ""
 "Word calculations: Words use alphabet characters and include the apostrophe."
 " All other characters are word separators."
-msgstr "単語の計算: 単語はアルファベット文字を使用し、アポストロフィーを含みます。 他の文字はすべて単語区切り文字です。"
+msgstr "単語の集計：アルファベットとアポストロフィーは、単語を構成する文字として扱い、それ以外の文字は、単語の区切り文字として扱います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:578
-#, fuzzy
 msgid "IMAGE CODINGS: "
-msgstr "使用法:"
+msgstr "画像のコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:648
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_image.py:989
-#, fuzzy
 msgid "Image: "
-msgstr "イメージ:"
+msgstr "画像: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:649
-#, fuzzy
 msgid "Average coded area: "
-msgstr "平均的なコードされた区域:"
+msgstr "コーディングされた領域の平均面積: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:650
-#, fuzzy
 msgid "Average area of image: "
-msgstr "画像の平均面積:"
+msgstr "画像に占める平均面積の割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:659
-#, fuzzy
 msgid "A/V CODINGS: "
-msgstr "A/Vのコンデンサー:"
+msgstr "音声・動画のコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:699
-#, fuzzy
 msgid "Media: "
-msgstr "メディア:"
+msgstr "メディア: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:701
-#, fuzzy
 msgid "Average coded duration: "
-msgstr "平均コードされた持続期間:"
+msgstr "コーディング区間の平均時間: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:701
-#, fuzzy
 msgid " secs"
-msgstr "ログイン"
+msgstr " 秒"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:703
-#, fuzzy
 msgid "Average percent of media: "
-msgstr "メディアの平均パーセント:"
+msgstr "メディアに占める平均割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_image.py:122
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_image.py:859
