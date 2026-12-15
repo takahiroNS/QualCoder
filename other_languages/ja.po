@@ -5950,9 +5950,8 @@ msgid "Media coding: "
 msgstr "音声・動画のコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1955
-#, fuzzy
 msgid "Sync coding"
-msgstr "文章のコーディング:"
+msgstr "文字起こしと音声・動画のコーディングを連動"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1956
 #, fuzzy
