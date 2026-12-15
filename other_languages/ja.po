@@ -5557,71 +5557,66 @@ msgid "Code organiser - applied changes:"
 msgstr "コードオーガナイザー - 適用した変更:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1709
-#, fuzzy
 msgid "Applying changes failed. Nothing was changed."
-msgstr "変更の適用に失敗しました。 何も変更されない。"
+msgstr "変更の適用に失敗しました。何も変更されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1722
 msgid "Code tree re-organised."
-msgstr "コードツリーを再編成。"
+msgstr "コードツリーを再編成しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1724
 msgid "Changes applied to the codes tree"
-msgstr "コードツリーに適用された変更"
+msgstr "コードツリーに変更を適用しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2216
 msgid "Link code to category"
-msgstr "カテゴリーへのリンクコード"
+msgstr "コードをカテゴリーにリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2217
-#, fuzzy
 msgid "Link code under code"
-msgstr "コードの下のリンク"
+msgstr "別のコードの下にリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2218
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1476
 msgid "Merge code into code"
-msgstr "コードをコードにマージする"
+msgstr "別のコードにマージ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2220
 msgid "Remove code from category"
-msgstr "カテゴリーからコードを削除する"
+msgstr "カテゴリーからコードを外す"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2222
-#, fuzzy
 msgid "Remove code from parent code"
-msgstr "親コードからコードを削除"
+msgstr "親コードからコードを外す"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2223
-#, fuzzy
 msgid "Add sub-code"
 msgstr "サブコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2224
 msgid "Coded text and media"
-msgstr "コード化されたテキストとメディア"
+msgstr "コーディングされたテキストとメディア"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2225
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8774
 msgid "Case text and media"
-msgstr "ケーステキストとメディア"
+msgstr "ケースのテキストとメディア"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2227
 msgid "Link category under category"
-msgstr "カテゴリーの下にカテゴリーをリンク"
+msgstr "別のカテゴリーの下にリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2228
 msgid "Merge category into category"
-msgstr "カテゴリーをカテゴリーに統合"
+msgstr "別のカテゴリーにマージ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2230
 msgid "Remove category from category"
-msgstr "カテゴリーからカテゴリーを削除"
+msgstr "親カテゴリーから外す"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2231
-#, fuzzy
 msgid "Add code to category"
-msgstr "カテゴリにコードを追加する"
+msgstr "カテゴリーにコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2233
 msgid "Rename"
