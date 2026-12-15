@@ -5856,67 +5856,58 @@ msgstr "ブランチを選択して整理(カテゴリ、コード、サブコ�
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:221
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5201
 msgid "Segment menu"
-msgstr "セグメントメニュー"
+msgstr "区間メニュー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:292
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1574
 msgid "Media coding"
-msgstr "メディア・コーディング"
+msgstr "音声・動画のコーディング"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:340
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:359
-#, fuzzy
 msgid "python-vlc is not installed"
-msgstr "python-vlc がインストールされていない"
+msgstr "python-vlc がインストールされていません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:352
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:952
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:403
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:619
-#, fuzzy
 msgid "Detach video to a window"
-msgstr "ビデオをウィンドウにデタッチ"
+msgstr "動画を別ウィンドウで表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:462
-#, fuzzy
 msgid "Memos for transcript: "
-msgstr "エリアのメモ:"
+msgstr "文字起こしのメモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:485
-#, fuzzy
 msgid "Annotations for transcript: "
-msgstr "ファイルの注釈:"
+msgstr "文字起こしの注釈: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:495
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4651
 msgid "No media transcription selected"
-msgstr "メディア転写が選択されていない"
+msgstr "文字起こしが選択されていません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:508
-#, fuzzy
 msgid "Auto code the transcript with the current code for this text:"
-msgstr "このテキストの現在のコードで自動コードファイル："
+msgstr "文字起こしの中で、入力したテキストに一致する箇所を選択中のコードで自動コーディング:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:527
-#, fuzzy
 msgid "Autocode transcript"
-msgstr "転写なし"
+msgstr "文字起こしの自動コーディング"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:564
-#, fuzzy
 msgid "Transcript coding: "
-msgstr "トランスクリプト:"
+msgstr "文字起こしのコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:594
-#, fuzzy
 msgid "codings"
-msgstr "コーディング(s)"
+msgstr "件のコーディング"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:718
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4097
-#, fuzzy
 msgid "No transcript for this file."
-msgstr "トランスクリプト:"
+msgstr "このファイルには文字起こしがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:837
 #, fuzzy
