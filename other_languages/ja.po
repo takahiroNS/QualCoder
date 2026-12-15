@@ -5254,41 +5254,36 @@ msgstr "列名でテキストセグメントを自動コーディング"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:139
 msgid "Select plain text codes file"
-msgstr "プレーンテキストコードファイルを選択"
+msgstr "プレーンテキストのコードファイルを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:145
 msgid "Codes list text file not imported"
-msgstr "コードリストのテキストファイルがインポートされない"
+msgstr "コードリストのテキストファイルはインポートされませんでした"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:148
-#, fuzzy
 msgid "Importing codes from: "
-msgstr "コードのインポート:"
+msgstr "コードのインポート元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:153
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:987
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1018
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:505
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1066
-#, fuzzy
 msgid "Import error"
 msgstr "インポートエラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:195
-#, fuzzy
 msgid "Imported category: "
-msgstr "インポートされたカテゴリ:"
+msgstr "インポートしたカテゴリー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:206
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:217
-#, fuzzy
 msgid "Duplicate code not imported: "
-msgstr "インポートされていない重複コード:"
+msgstr "重複のためインポートしなかったコード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:220
-#, fuzzy
 msgid "Imported code: "
-msgstr "インポートされたコード:"
+msgstr "インポートしたコード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:428
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:447
@@ -5296,13 +5291,12 @@ msgstr "インポートされたコード:"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2195
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3810
 msgid "Codebook exported"
-msgstr "コードブックをエクスポート"
+msgstr "コードブックのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:429
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:448
-#, fuzzy
 msgid "Codebook exported to "
-msgstr "コードブック輸出"
+msgstr "コードブックのエクスポート先: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:87
 #, fuzzy
