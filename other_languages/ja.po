@@ -5681,106 +5681,92 @@ msgid "Nest codes under: Select parent code"
 msgstr "配置先の親コードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2455
-#, fuzzy
 msgid "There is no eligible parent category for this selection."
-msgstr "この選択の対象となる親カテゴリはありません。"
+msgstr "選択したカテゴリーの親にできるカテゴリーがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2457
-#, fuzzy
 msgid "Link categories under: Select category"
-msgstr "下のリンクカテゴリ: カテゴリを選択"
+msgstr "配置先の親カテゴリーを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2482
-#, fuzzy
 msgid " codes will be deleted:"
-msgstr "コードは削除されます:"
+msgstr " 件のコードを削除します:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2483
-#, fuzzy
 msgid ""
 "All codings of these codes will also be deleted when changes are applied."
-msgstr "これらのコードの全てのコードは変更を加えると削除されます。"
+msgstr "変更を適用すると、これらのコードを使用したコーディングもすべて削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2526
-#, fuzzy
 msgid " categories will be deleted:"
-msgstr "カテゴリは削除されます:"
+msgstr " 件のカテゴリーを削除します:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2560
 msgid "Update name"
-msgstr "更新名"
+msgstr "名前の変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2602
 msgid "Link code: Select category"
-msgstr "リンクコード カテゴリーを選択"
+msgstr "リンク先のカテゴリーを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2635
-#, fuzzy
 msgid "Nest under: Select parent code"
-msgstr "ネストアンダー: 親コードの選択"
+msgstr "配置先の親コードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2682
 msgid "Merge into: Select code"
-msgstr "マージする コードを選択"
+msgstr "マージ先のコードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2695
-#, fuzzy
 msgid "Merged from code "
-msgstr "コードから成る"
+msgstr "マージ元のコード "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2768
-#, fuzzy
 msgid "Sub-code"
 msgstr "サブコード"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2768
-#, fuzzy
 msgid "Sub-code name"
 msgstr "サブコード名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2809
 msgid "Link under: Select category"
-msgstr "下のリンク カテゴリーを選択"
+msgstr "配置先の親カテゴリーを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2835
 msgid "Merge into: Select category"
-msgstr "マージする カテゴリーを選択"
+msgstr "マージ先のカテゴリーを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2849
-#, fuzzy
 msgid "Merged from category "
-msgstr "カテゴリからマージ"
+msgstr "マージ元のカテゴリー "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2890
-#, fuzzy
 msgid ""
 "All codings of this code will also be deleted when changes are applied."
-msgstr "変更を加えると、このコードのすべてのコーディングも削除されます。"
+msgstr "変更を適用すると、このコードを使用したコーディングもすべて削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2930
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1411
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:547
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:383
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:631
-#, fuzzy
 msgid "Category: "
-msgstr "カテゴリー:"
+msgstr "カテゴリー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:3124
-#, fuzzy
 msgid "Drag onto a parent code or category to nest this item"
-msgstr "親コードやカテゴリにドラッグして、この項目をネスト"
+msgstr "この項目を親コードまたは親カテゴリーにドラッグすると、その下に配置できます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:3163
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:6159
 msgid "Select code tree branch"
-msgstr "コードツリー分岐を選択"
+msgstr "コードツリーのブランチを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:3170
-#, fuzzy
 msgid ""
 "Select a branch to organise (a category, a code, or a sub-code), or All:"
-msgstr "ブランチを選択して整理(カテゴリ、コード、サブコード)、またはすべてを選択します。"
+msgstr "整理するブランチ（カテゴリー、コード、サブコード）または「すべて」を選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:221
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5201
