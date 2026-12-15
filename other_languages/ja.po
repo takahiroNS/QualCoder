@@ -5299,14 +5299,12 @@ msgid "Codebook exported to "
 msgstr "コードブックのエクスポート先: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:87
-#, fuzzy
 msgid ""
 "Click to fit and center the graph. In the graph, press + or W to zoom in, - "
 "or Q to zoom out."
-msgstr "クリックして、グラフに収まり、集中します。 グラフでは、+またはWを押してズームイン、-またはQを押してズームアウトします。"
+msgstr "クリックするとグラフ全体を表示範囲に合わせて中央に表示します。グラフ内では、+またはWでズームイン、-またはQでズームアウトします。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:128
-#, fuzzy
 msgid ""
 "BACK UP PROJECT before applying changes to the codes tree.\n"
 "The Code organiser is used mainly with grounded theory to help you develop and organise the coding concepts and their hierarchy.\n"
@@ -5318,15 +5316,15 @@ msgid ""
 "Potential for unexpected errors could occur.\n"
 "THERE IS NO UNDO OPTION AFTER APPLYING CHANGES WITH THE APPLY BUTTON."
 msgstr ""
-"コードツリーの変更を適用する前にプロジェクトをバックアップします。\n"
-"コードオーガナイザーは、主に、コーディングの概念と階層を開発し、整理するのを助けるために接地理論で使用されます。\n"
-"コードブランチまたはすべてを選択し、右クリックします。\n"
-"カテゴリを追加し、コードとカテゴリの名前を変更し、メモを更新し、コードをマージし、カテゴリをマージし、コードを削除し、カテゴリを削除します。\n"
-"ゴムバンドまたはCtrl + 複数のノードをクリックし、グループアクション(削除、またはコード/カテゴリの下にリンク)のいずれかを右クリックします。\n"
-"ミドルマウスボタンでドラッグしたり、スペースバーを保持したり、左ボタンでドラッグしてキャンバスをパンします。\n"
+"コードツリーに変更を適用する前に、必ずプロジェクトをバックアップしてください。\n"
+"コードオーガナイザーは、主にグラウンデッド・セオリーで、コーディングの概念とその階層を作り込み、整理するために使います。\n"
+"コードのブランチまたは「すべて」を選び、右クリックして次の操作を行います。\n"
+"カテゴリーの追加、コードとカテゴリーの名前変更、メモの更新、コードのマージ、カテゴリーのマージ、コードの削除、カテゴリーの削除。\n"
+"ドラッグによる範囲選択、または Ctrl+クリックで複数のノードを選び、そのいずれかを右クリックすると、グループ操作（削除、またはコード・カテゴリーの下へのリンク）ができます。\n"
+"キャンバスを移動するには、マウスの中ボタンでドラッグするか、スペースキーを押したまま左ボタンでドラッグします。\n"
 "\n"
-"予期しないエラーが発生する可能性\n"
-"実際には、適用ボタンでCHANGESを適用するときは、選択しないでください。"
+"予期しないエラーが起こる可能性があります。\n"
+"「適用」ボタンで変更を適用した後は、元に戻せません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:158
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:713
@@ -5336,42 +5334,36 @@ msgid "Category name"
 msgstr "カテゴリー名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:188
-#, fuzzy
 msgid "Select branch"
 msgstr "ブランチを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:189
-#, fuzzy
 msgid ""
 "Selecting a different branch will discard unsaved changes to the code tree. "
 "Continue?"
-msgstr "異なるブランチを選択すると、コードツリーに未保存の変更が破棄されます。 お問い合わせ"
+msgstr "別のブランチを選択すると、コードツリーへの未保存の変更は破棄されます。続行しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:218
-#, fuzzy
 msgid "Select a different code tree branch"
-msgstr "異なるコードツリーブランチを選択"
+msgstr "コードツリーの別のブランチを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:684
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8754
 msgid "Add category"
-msgstr "カテゴリーを追加する"
+msgstr "カテゴリーを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:686
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2849
-#, fuzzy
 msgid "Hide frequencies"
-msgstr "頻度を隠す"
+msgstr "頻度を非表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:686
-#, fuzzy
 msgid "Show frequencies"
-msgstr "周波数を表示する"
+msgstr "頻度を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:689
-#, fuzzy
 msgid "Fit and center view"
-msgstr "フィット&センタービュー"
+msgstr "全体を表示して中央に配置"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:814
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:821
@@ -5384,7 +5376,6 @@ msgstr "フィット&センタービュー"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2415
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2454
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:2855
-#, fuzzy
 msgid "Code organiser"
 msgstr "コードオーガナイザー"
 
