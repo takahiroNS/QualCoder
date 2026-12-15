@@ -5910,39 +5910,33 @@ msgid "No transcript for this file."
 msgstr "このファイルには文字起こしがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:837
-#, fuzzy
 msgid "Save frame to project"
-msgstr "同プロジェクト"
+msgstr "動画フレームをプロジェクトに保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:838
-#, fuzzy
 msgid "Export frame to file"
-msgstr "セグメントをファイルにエクスポート"
+msgstr "動画フレームをファイルにエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:923
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:626
-#, fuzzy
 msgid "Dock video back"
-msgstr "ドックビデオバック"
+msgstr "動画を元のウィンドウに戻す"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1563
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2378
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3791
-#, fuzzy
 msgid "Segment:"
-msgstr "セグメント:"
+msgstr "区間:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1627
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:554
-#, fuzzy
 msgid "VLC not available"
 msgstr "VLCは利用できません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1628
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:555
-#, fuzzy
 msgid "python-vlc is not installed. Keeping the Qt player."
-msgstr "python-vlc はインストールされていません。 Qtプレイヤーをキープする"
+msgstr "python-vlc がインストールされていません。Qtプレーヤーを引き続き使用します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1658
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5370
@@ -5952,9 +5946,8 @@ msgid "Media not found"
 msgstr "メディアが見つかりません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1666
-#, fuzzy
 msgid "Media coding: "
-msgstr "媒体のコーディング:"
+msgstr "音声・動画のコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:1955
 #, fuzzy
@@ -5976,31 +5969,28 @@ msgstr ""
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2270
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1015
-#, fuzzy, python-format
+#, python-format
 msgid ""
 "Keyframes in this file are about %s seconds apart, so seeking may stall or "
 "repeat frames. Re-encoding it with denser keyframes gives precise "
 "navigation."
-msgstr ""
-"このファイル内のキーフレームは、約 %s 秒単位なので、フレームをストールまたは繰り返します。 "
-"デンザーキーフレームで再エンコーディングすることで、正確なナビゲーションが可能になります。"
+msgstr "このファイルのキーフレームは約 %s 秒間隔で配置されているため、再生位置を変更すると、再生が一時的に止まったり、同じ動画フレームが繰り返し表示されたりすることがあります。キーフレームの間隔を短くして再エンコードすると、再生位置をより正確に指定できます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2379
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3792
 msgid "Start segment"
-msgstr "開始セグメント"
+msgstr "区間の選択を開始"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2389
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2869
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2890
 msgid "Clear segment"
-msgstr "クリアセグメント"
+msgstr "区間の選択を解除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2392
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2900
-#, fuzzy
 msgid "(click a code to assign)"
-msgstr "(コードを割り当てる)"
+msgstr "（コードをクリックして割り当ててください）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2406
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:852
