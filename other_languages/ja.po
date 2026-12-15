@@ -5380,57 +5380,48 @@ msgid "Code organiser"
 msgstr "コードオーガナイザー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:815
-#, fuzzy
 msgid "A category cannot be nested under a code."
-msgstr "コードの下にカテゴリをネストすることはできません。"
+msgstr "カテゴリーをコードの下に配置することはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:822
-#, fuzzy
 msgid "Cannot nest a code under one of its own sub-codes."
-msgstr "独自のサブコードの下にコードをネストすることはできません。"
+msgstr "コードを、そのコード自身のサブコードの下に配置することはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:840
-#, fuzzy
 msgid "Cannot nest a category under one of its own sub-categories."
-msgstr "独自のサブカテゴリの下にカテゴリをネストすることはできません。"
+msgstr "カテゴリーを、そのカテゴリー自身のサブカテゴリーの下に配置することはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:955
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2743
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:746
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1114
 msgid "Code name"
-msgstr "コードネーム"
+msgstr "コード名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:976
-#, fuzzy
 msgid "Import codebook"
-msgstr "インポートコードブック"
+msgstr "コードブックのインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:994
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1024
-#, fuzzy
 msgid "Codebook import"
-msgstr "コードブック輸入"
+msgstr "コードブックのインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:995
-#, fuzzy
 msgid " names in the codebook already exist in the project."
-msgstr "既にプロジェクトに存在するコードブックの名前。"
+msgstr " 件の名前が、コードブックとプロジェクトで重複しています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:996
-#, fuzzy
 msgid ""
 "Reuse the existing codes and categories (no duplicates), or import them as "
 "copies with a numeric suffix?"
-msgstr "既存のコードとカテゴリ(重複なし)を再利用するか、数値サフィックスでコピーとしてインポートするか?"
+msgstr "既存のコードとカテゴリーを再利用しますか（重複は作りません）？それとも、末尾に数字を付けたコピーとしてインポートしますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:999
-#, fuzzy
 msgid "Reuse existing"
-msgstr "既存の再利用"
+msgstr "既存のものを再利用"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1000
-#, fuzzy
 msgid "Import as copies"
 msgstr "コピーとしてインポート"
 
