@@ -5426,89 +5426,75 @@ msgid "Import as copies"
 msgstr "コピーとしてインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1021
-#, fuzzy
 msgid "No new items were imported."
-msgstr "新製品は輸入しませんでした。"
+msgstr "新しい項目はインポートされませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1023
-#, fuzzy
 msgid " names already exist and were reused."
-msgstr "名前は既に存在し、再使用されました。"
+msgstr " 件は既存の名前を再利用しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1036
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2310
-#, fuzzy
 msgid " codes and "
-msgstr "コードとコード"
+msgstr " 件のコードと "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1037
-#, fuzzy
 msgid " categories imported into canvas."
-msgstr "キャンバスにインポートされたカテゴリ。"
+msgstr " 件のカテゴリーをキャンバスにインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1039
-#, fuzzy
 msgid " existing names reused (not duplicated)."
-msgstr "既存の名前を再利用(重複しない)。"
+msgstr " 件は既存の名前を再利用しました（重複なし）。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1040
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:157
 msgid "Codebook imported"
-msgstr "輸入されたコードブック"
+msgstr "コードブックのインポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1378
-#, fuzzy
 msgid "Nothing to export."
-msgstr "何もエクスポートしません。"
+msgstr "エクスポートする内容がありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1417
-#, fuzzy
 msgid "(no category)"
-msgstr "(カテゴリなし)"
+msgstr "(カテゴリーなし)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1428
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:623
-#, fuzzy
 msgid "(none)"
 msgstr "(なし)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1445
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1488
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1497
-#, fuzzy
 msgid "top level"
-msgstr "トップレベル"
+msgstr "最上位"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1446
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:798
-#, fuzzy
 msgid "New category: "
-msgstr "新しいカテゴリ:"
+msgstr "新しいカテゴリー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1449
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1485
-#, fuzzy
 msgid "sub-code of "
-msgstr "サブコード"
+msgstr "親コード "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1451
-#, fuzzy
 msgid "in category "
-msgstr "カテゴリ"
+msgstr "カテゴリー "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1453
-#, fuzzy
 msgid "unlinked"
-msgstr "非リンク"
+msgstr "リンクなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1454
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:716
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/pdf_utils.py:552
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:768
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1065
-#, fuzzy
 msgid "New code: "
-msgstr "新しいコード:"
+msgstr "新しいコード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1458
 #, fuzzy
