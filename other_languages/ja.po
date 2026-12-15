@@ -5497,79 +5497,64 @@ msgid "New code: "
 msgstr "新しいコード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1458
-#, fuzzy
 msgid "Code deleted: "
-msgstr "コード削除:"
+msgstr "コードの削除: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1459
-#, fuzzy
 msgid "(all its codings will be deleted)"
-msgstr "(全てのコーディングは削除されます)"
+msgstr "（このコードを使用したコーディングもすべて削除されます）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1462
-#, fuzzy
 msgid "Category deleted: "
-msgstr "削除されたカテゴリ:"
+msgstr "カテゴリーの削除: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1467
-#, fuzzy
 msgid "Category merged: "
-msgstr "結合されるカテゴリー:"
+msgstr "カテゴリーのマージ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1470
-#, fuzzy
 msgid "Code merged: "
-msgstr "コードは結合しました:"
+msgstr "コードのマージ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1474
-#, fuzzy
 msgid "Renamed: "
-msgstr "名称:"
+msgstr "名前の変更: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1477
-#, fuzzy
 msgid "Memo updated: "
-msgstr "メモの更新:"
+msgstr "メモの更新: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1487
-#, fuzzy
 msgid "category "
-msgstr "カテゴリー"
+msgstr "カテゴリー "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1496
-#, fuzzy
 msgid "under "
-msgstr "アクセス"
+msgstr "親カテゴリー "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1509
-#, fuzzy
 msgid "Apply changes to code tree"
 msgstr "コードツリーの変更を適用"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1513
-#, fuzzy
 msgid "The following changes will be applied to the database:"
-msgstr "以下の変更は、データベースに適用されるものとします。"
+msgstr "次の変更をデータベースに適用します："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1536
-#, fuzzy
 msgid "No changes to apply."
 msgstr "変更はありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1570
-#, fuzzy
 msgid "Category name already in use: "
-msgstr "既に使用中のカテゴリ名:"
+msgstr "すでに使用されているカテゴリー名: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1632
-#, fuzzy
 msgid "Code name already in use: "
-msgstr "既に使用中のコード名:"
+msgstr "すでに使用されているコード名: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1699
-#, fuzzy
 msgid "Code organiser - applied changes:"
-msgstr "コードオーガナイザー - 適用される変更:"
+msgstr "コードオーガナイザー - 適用した変更:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:1709
 #, fuzzy
