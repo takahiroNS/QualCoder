@@ -5620,78 +5620,65 @@ msgstr "カテゴリーにコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2233
 msgid "Rename"
-msgstr "名前変更"
+msgstr "名前を変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2235
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8767
 msgid "Display memo"
-msgstr "ディスプレイメモ"
+msgstr "メモを表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2239
-#, fuzzy
 msgid "Delete code"
-msgstr "コードの削除"
+msgstr "コードを削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2241
-#, fuzzy
 msgid "Delete category"
-msgstr "カテゴリを削除"
+msgstr "カテゴリーを削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2311
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2315
-#, fuzzy
 msgid " categories selected"
-msgstr "選択したカテゴリ"
+msgstr " 件のカテゴリーを選択中"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2313
-#, fuzzy
 msgid " codes selected"
-msgstr "選択したコード"
+msgstr " 件のコードを選択中"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2327
-#, fuzzy
 msgid "Link codes to category"
-msgstr "カテゴリへのリンクコード"
+msgstr "コードをカテゴリーにリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2328
-#, fuzzy
 msgid "Link codes under code"
-msgstr "コードの下のリンクコード"
+msgstr "選択したコードを別のコードの下にリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2330
-#, fuzzy
 msgid "Link categories under category"
-msgstr "カテゴリをカテゴリ別にリンク"
+msgstr "選択したカテゴリーを別のカテゴリーの下にリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2333
-#, fuzzy
 msgid "Delete codes"
-msgstr "コードの削除"
+msgstr "コードを削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2335
-#, fuzzy
 msgid "Delete categories"
-msgstr "カテゴリを削除"
+msgstr "カテゴリーを削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2377
-#, fuzzy
 msgid "There are no categories to link to."
-msgstr "リンクするカテゴリはありません。"
+msgstr "リンク先にできるカテゴリーがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2379
-#, fuzzy
 msgid "Link codes: Select category"
-msgstr "リンクコード:カテゴリを選択"
+msgstr "リンク先のカテゴリーを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2416
-#, fuzzy
 msgid "There is no eligible parent code for this selection."
-msgstr "この選択の対象となる親コードはありません。"
+msgstr "選択したコードの親にできるコードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2418
-#, fuzzy
 msgid "Nest codes under: Select parent code"
-msgstr "下のネストコード: 親コードの選択"
+msgstr "配置先の親コードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_organiser.py:2455
 #, fuzzy
