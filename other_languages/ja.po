@@ -5993,9 +5993,8 @@ msgstr "（コードをクリックして割り当ててください）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2406
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:852
-#, fuzzy
 msgid "Play selection"
-msgstr "チャット選択"
+msgstr "選択範囲を再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2413
 msgid "Mark with new code"
@@ -6003,15 +6002,14 @@ msgstr "新しいコードでマーク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2414
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:854
-#, fuzzy
 msgid "Clear selection"
-msgstr "Coder 選択"
+msgstr "選択を解除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2418
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4744
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5254
 msgid "Play segment"
-msgstr "プレイセグメント"
+msgstr "区間を再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2419
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4742
@@ -6019,7 +6017,7 @@ msgstr "プレイセグメント"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5252
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5543
 msgid "Memo for segment"
-msgstr "セグメントメモ"
+msgstr "区間のメモ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2420
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4745
@@ -6028,20 +6026,18 @@ msgstr "重要マーク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2421
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4746
-#, fuzzy
 msgid "Add code to segment"
-msgstr "選択したコードをセグメントに追加"
+msgstr "区間にコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2422
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2510
-#, fuzzy
 msgid "Add additional code"
-msgstr "追加コード"
+msgstr "別のコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2425
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4748
 msgid "Edit start position"
-msgstr "スタート位置の編集"
+msgstr "開始位置の編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2426
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4749
@@ -6052,7 +6048,7 @@ msgstr "終了位置の編集"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4743
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5253
 msgid "Delete segment"
-msgstr "セグメント削除"
+msgstr "区間の削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2476
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:451
@@ -6060,20 +6056,17 @@ msgid "Mark"
 msgstr "マーク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2476
-#, fuzzy
 msgid "Select a code in the tree first."
-msgstr "リストの最初のコードを選択します。"
+msgstr "先にツリーでコードを選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2510
-#, fuzzy
 msgid "No other codes available."
-msgstr "新しいリリース:"
+msgstr "追加できるほかのコードはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2512
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:2894
-#, fuzzy
 msgid "Select additional code"
-msgstr "追加コードを選択"
+msgstr "追加するコードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2597
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2634
@@ -6081,15 +6074,13 @@ msgstr "追加コードを選択"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:643
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:670
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:676
-#, fuzzy
 msgid "Waveform could not be generated"
-msgstr "ファイルが保存できません。"
+msgstr "波形を生成できませんでした"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2613
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:654
-#, fuzzy
 msgid "Generating waveform..."
-msgstr "波形を生成する..."
+msgstr "波形を生成中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2721
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:433
@@ -6099,11 +6090,11 @@ msgstr "ボリューム"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2882
 msgid "End segment"
-msgstr "セグメント終了"
+msgstr "区間の終了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3179
 msgid "Memo for Segment"
-msgstr "セグメント別メモ"
+msgstr "区間のメモ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3272
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2920
@@ -6124,15 +6115,13 @@ msgstr "スクリーンショット"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3389
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3404
-#, fuzzy
 msgid "Could not capture the video frame. Try while the video is playing."
-msgstr "ビデオフレームをキャプチャできません。 ビデオが再生されている間試してみてください。"
+msgstr "動画のフレームを取り込めませんでした。動画を再生している状態でもう一度お試しください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3392
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:824
-#, fuzzy
 msgid "Frame saved"
-msgstr "フレーム保存"
+msgstr "フレームの保存完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3393
 #, fuzzy
