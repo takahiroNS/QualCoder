@@ -7626,80 +7626,67 @@ msgid "Export graph summary"
 msgstr "グラフ概要のエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1659
-#, fuzzy
 msgid "Undo last change"
-msgstr "undo 最後の変更"
+msgstr "直前の変更を元に戻す"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1717
 msgid "Are you sure you want to clear the graph?"
-msgstr "本当にグラフを消去しますか？"
+msgstr "グラフ上の項目をすべて消去しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1737
-#, fuzzy
 msgid "No items selected to remove."
-msgstr "削除する項目はありません。"
+msgstr "取り除く項目が選択されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1739
-#, fuzzy
 msgid "Remove selected items from the graph?"
-msgstr "選択した項目をグラフから削除しますか?"
+msgstr "選択した項目をグラフから取り除きますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1868
-#, fuzzy
 msgid "Nothing to undo"
-msgstr "何もしない"
+msgstr "元に戻せる変更なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1868
-#, fuzzy
 msgid "No previous changes to undo."
-msgstr "前の変更は行いません。"
+msgstr "元に戻せる変更はありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2091
-#, fuzzy
 msgid "No coded segments"
-msgstr "コードされたセグメントなし"
+msgstr "コーディングされた箇所なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2092
-#, fuzzy
 msgid "There are no coded segments in the graph."
-msgstr "グラフにコードされたセグメントはありません。"
+msgstr "グラフにコーディングされた箇所はありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2097
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2198
-#, fuzzy
 msgid "No code nodes"
 msgstr "コードノードなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2098
-#, fuzzy
 msgid "There are no code nodes in the graph to connect co-occurrences to."
-msgstr "グラフ内のコードノードは、コ・オククルレンスに接続できません。"
+msgstr "グラフ内に、共起の線を接続するコードノードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2103
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2205
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:1520
-#, fuzzy
 msgid "No co-occurrences"
-msgstr "同時通訳なし"
+msgstr "共起なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2104
-#, fuzzy
 msgid "No co-occurring codes found for the segments in the graph."
-msgstr "グラフのセグメントのコ・オククルコードが見つかりません。"
+msgstr "グラフ内の箇所について、共起するコードは見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2199
-#, fuzzy
 msgid "At least two code nodes are needed to show co-occurrence lines."
-msgstr "グラフ内のコードノードは、コ・オククルレンスに接続できません。"
+msgstr "共起の線を表示するには、コードノードが2つ以上必要です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2206
-#, fuzzy
 msgid "The code nodes in the graph have no overlapping segments."
-msgstr "グラフ内のコードノードは、コ・オククルレンスに接続できません。"
+msgstr "グラフ内のコード間で、コーディングされた箇所に重なりはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2218
 msgid "Radial"
-msgstr "ラジアル"
+msgstr "放射状"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2219
 msgid "Top to Bottom"
