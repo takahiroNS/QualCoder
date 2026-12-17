@@ -8097,7 +8097,7 @@ msgstr "オレンジ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3952
 msgid "white"
-msgstr "白い"
+msgstr "白"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3953
 msgid "black"
@@ -8105,19 +8105,19 @@ msgstr "黒"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3954
 msgid "Colour"
-msgstr "色彩"
+msgstr "色を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4210
 msgid "Text object"
-msgstr "テキストオブジェクト"
+msgstr "フリーテキストの追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4210
 msgid "Enter text:"
-msgstr "テキストを入力する："
+msgstr "テキストを入力してください："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4216
 msgid "Another item has this exact text"
-msgstr "別の項目にはこのような文章がある。"
+msgstr "同じテキストの項目がすでに存在します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4279
 msgid "Free text item"
@@ -8125,7 +8125,7 @@ msgstr "フリーテキスト項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4281
 msgid "Case item"
-msgstr "ケースアイテム"
+msgstr "ケース項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4283
 msgid "File item"
@@ -8133,44 +8133,36 @@ msgstr "ファイル項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4554
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5178
-#, fuzzy
 msgid "Export successful"
-msgstr "輸出成功"
+msgstr "エクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4555
-#, fuzzy
 msgid "Graph exported natively for Draw.io at:"
-msgstr "グラフは、Draw.io でネイティブにエクスポートしました。"
+msgstr "グラフのエクスポート先（draw.io形式）:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4558
-#, fuzzy
 msgid "The file could not be saved:"
-msgstr "ファイルが保存できません。"
+msgstr "ファイルを保存できませんでした："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4587
-#, fuzzy
 msgid "PDF exported (cropped)"
-msgstr "PDFのエクスポート(刻印)"
+msgstr "PDFのエクスポート完了（余白をトリミング）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4655
-#, fuzzy
 msgid "Graph analytical summary"
-msgstr "グラフ分析要約"
+msgstr "グラフの分析概要"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4659
-#, fuzzy
 msgid "Generated on: "
-msgstr "生成:"
+msgstr "作成日時: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4664
-#, fuzzy
 msgid "Loaded graph: "
-msgstr "ロードされたグラフ:"
+msgstr "読み込んだグラフ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4666
-#, fuzzy
 msgid "Description: "
-msgstr "説明:"
+msgstr "説明: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4708
 #, fuzzy
