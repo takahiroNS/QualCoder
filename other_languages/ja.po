@@ -6952,145 +6952,128 @@ msgstr "項目をクリックすると元のデータを確認できます"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:288
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:248
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_exact_matches.py:183
-#, fuzzy
 msgid "Text file\n"
-msgstr "テキストファイル"
+msgstr "テキストファイル\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:399
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1225
 msgid "No coders selected"
-msgstr "選ばれたコーダーはいない"
+msgstr "コーダーが選択されていません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:429
 msgid "CODER COMPARISON FOR FILE"
-msgstr "ファイルのコーダー比較"
+msgstr "ファイル別コーダー間比較"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:431
 msgid "(YELLOW CODER 0)"
-msgstr "(イエローコーダー0)"
+msgstr "（コーダー0・黄色）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:433
 msgid "(BLUE CODER 1)"
-msgstr "（ブルーコーダー1）"
+msgstr "（コーダー1・青色）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:435
-#, fuzzy
 msgid "FILE: "
-msgstr "マイル:"
+msgstr "ファイル: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:488
-#, fuzzy
 msgid "A/V Duration: "
-msgstr "A/Vの持続期間:"
+msgstr "音声・動画の再生時間: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:488
-#, fuzzy
 msgid "msecs: "
-msgstr "ミリ秒："
+msgstr "ミリ秒: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:492
 msgid "A/V Error"
-msgstr "Audio/Video Error"
+msgstr "音声・動画エラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:497
 msgid "A/V Duration: Unknown, Set at 1 millisecond"
-msgstr "オーディオ/ビデオの継続時間： 不明、1ミリ秒に設定"
+msgstr "音声・動画の再生時間: 不明（1ミリ秒に設定）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:498
 msgid "Statistical comparisons will be incorrect. VLC not installed."
-msgstr "統計的な比較は正しくありません。VLCがインストールされていません。"
+msgstr "VLCがインストールされていないため、統計的な比較結果は不正確になります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:552
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:699
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:828
 msgid "ZeroDivisionError. unique_codings:"
-msgstr "ゼロ除算エラー："
+msgstr "ゼロ除算エラー。unique_codings:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:555
-#, fuzzy
 msgid "Total msecs: "
-msgstr "総msecs:"
+msgstr "総再生時間（ミリ秒）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:556
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:704
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:832
-#, fuzzy
 msgid "Dual coded: "
-msgstr "二重コード:"
+msgstr "両者がコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:557
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:705
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:833
-#, fuzzy
 msgid "Single coded: "
-msgstr "シングルコード:"
+msgstr "一方のみがコーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:558
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:706
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:834
-#, fuzzy
 msgid "Uncoded: "
-msgstr "符号化されていない:"
+msgstr "両者とも未コーディング: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:559
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:707
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:835
-#, fuzzy
 msgid "Coder 0: "
-msgstr "コード 0:"
+msgstr "コーダー0: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:560
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:708
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:836
-#, fuzzy
 msgid "Coder 1: "
-msgstr "コードラー1:"
+msgstr "コーダー1: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:561
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:709
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:837
-#, fuzzy
 msgid "Agreement between coders: "
-msgstr "コーダー間の合意:"
+msgstr "コーダー間の一致率: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:562
-#, fuzzy
 msgid "Total msecs dual coded: "
-msgstr "総msecsの二重コード:"
+msgstr "両者がコーディングした割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:563
-#, fuzzy
 msgid "Total msecs uncoded: "
-msgstr "総msecsは符号化しました:"
+msgstr "両者とも未コーディングの割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:564
-#, fuzzy
 msgid "Total msecs disagreement (single coded): "
-msgstr "総msecsの不一致(単一コードされた):"
+msgstr "不一致率（一方のみがコーディング）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:565
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:713
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:841
-#, fuzzy
 msgid "Kappa: "
-msgstr "カプア:"
+msgstr "κ係数（カッパ係数）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:567
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:577
-#, fuzzy
 msgid "Overlaps Coder: "
-msgstr "オーバーラップコーダ:"
+msgstr "コーディング区間の重なり（コーダー）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:571
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:581
 msgid "No overlap"
-msgstr "重複なし"
+msgstr "重なりなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:573
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:583
-#, fuzzy
 msgid "Count of overlaps: "
-msgstr "重複のカウント:"
+msgstr "重なりの件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:574
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:584
@@ -7098,9 +7081,8 @@ msgstr "重複のカウント:"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:732
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av_waveform.py:1074
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av_waveform.py:1102
-#, fuzzy
 msgid "Total: "
-msgstr "合計:"
+msgstr "合計: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:703
 #, fuzzy
