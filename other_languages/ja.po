@@ -6415,93 +6415,79 @@ msgstr "REFI-QDAファイルを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:104
 msgid "Select REFI-QDA qdpx file"
-msgstr "REFI-QDA qdpxファイルを選択する。"
+msgstr "REFI-QDAプロジェクトファイル（.qdpx）を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:128
-#, fuzzy
 msgid "Starting codebook import from: "
-msgstr "コードブックのインポートの開始:"
+msgstr "コードブックのインポートを開始: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:153
-#, fuzzy
 msgid " categories and codes imported from "
-msgstr "から輸入される部門そしてコード"
+msgstr " 件のカテゴリーとコードをインポートしました。インポート元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:160
-#, fuzzy
 msgid "Codebook not imported. "
-msgstr "コードブックは輸入していません。"
+msgstr "コードブックはインポートされませんでした。 "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:161
 msgid "Codebook importation"
 msgstr "コードブックのインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:161
-#, fuzzy
 msgid " NOT imported"
-msgstr "輸入しないで下さい"
+msgstr " はインポートされませんでした"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:309
-#, fuzzy
 msgid "Reading from: "
-msgstr "から読む:"
+msgstr "読み込み元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:310
-#, fuzzy
 msgid "Creating temporary directory: "
-msgstr "一時的なディレクトリを作成する:"
+msgstr "一時フォルダを作成: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:330
 msgid "Project Import"
-msgstr "プロジェクトインポート"
+msgstr "プロジェクトのインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:368
-#, fuzzy
 msgid "Parse users. Loaded: "
-msgstr "ユーザを解析します。 ローディング:"
+msgstr "ユーザーを解析しました。読み込み件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:375
-#, fuzzy
 msgid "Parse codes and categories. Loaded: "
-msgstr "コードとカテゴリをパースします。 ローディング:"
+msgstr "コードとカテゴリーを解析しました。読み込み件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:378
-#, fuzzy
 msgid "Parse variables. Loaded: "
-msgstr "変数をパースします。 ローディング:"
+msgstr "変数を解析しました。読み込み件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:380
 msgid "Parsing and loading project memo"
 msgstr "プロジェクトメモの解析と読み込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:394
-#, fuzzy
 msgid "Parsed cases for file variables. Loaded: "
-msgstr "ファイル変数のパースされた例。 ローディング:"
+msgstr "ケースからファイル変数を読み込みました。件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:402
-#, fuzzy
 msgid "Parsing sources. Loaded: "
-msgstr "ソースを解析する。 ローディング:"
+msgstr "ソースを解析しました。読み込み件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:409
-#, fuzzy
 msgid "Parsing Notes. Journals loaded: "
-msgstr "ノートを解析する。 読み込まれた研究日誌:"
+msgstr "ノートを解析しました。研究日誌の読み込み件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:421
-#, fuzzy
 msgid "Parsing cases. Loaded: "
-msgstr "ケースをパースします。 ローディング:"
+msgstr "ケースを解析しました。読み込み件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:430
 msgid "Parsing sets."
-msgstr "解析セット。"
+msgstr "セットを解析しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:432
-#, fuzzy
 msgid " loaded."
-msgstr "ロードされる。"
+msgstr " を読み込みました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:447
 #, fuzzy
@@ -6514,22 +6500,27 @@ msgid ""
 "Audio/video transcripts: transcript codings and synchpoints not tested.\n"
 msgstr "音声/ビデオのトランスクリプト:トランスクリプトのコーディングとテストされていない同期。"
 
+#: src/qualcoder/refi.py:434
+msgid "REFI-QDA PROJECT IMPORT - NOT GUARANTEED TO IMPORT CORRECTLY\n"
+msgstr "REFI-QDAプロジェクトが正しくインポートされる保証はありません。\n"
+
+#: src/qualcoder/refi.py:435
+msgid "Duplicate category or code names will have a suffix added during import.\n"
+msgstr "カテゴリー名またはコード名が重複する場合は、インポート時に名前の末尾に識別用の文字列が追加されます。\n"
+
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:449
-#, fuzzy
 msgid "Set components may be imported as file attributes.\n"
-msgstr "コンポーネントはファイル属性としてインポートされる場合があります。"
+msgstr "セットの構成要素は、ファイル属性としてインポートされる場合があります。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:450
-#, fuzzy
 msgid "Graphs not imported as QualCoder does not have this functionality.\n"
-msgstr "QualCoderとしてインポートされていないグラフは、この機能を持っていません。"
+msgstr "QualCoderはグラフのインポートに対応していません。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:451
-#, fuzzy
 msgid ""
 "Boolean variables treated as character (text). Integer variables treated as "
 "floating point. \n"
-msgstr "文字(テキスト)として扱われるブール変数。 フローティングポイントとして扱われる整数変数。"
+msgstr "ブール型の変数は文字列型（テキスト）として、整数型の変数は浮動小数点数として扱われます。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:452
 #, fuzzy
