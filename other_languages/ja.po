@@ -7918,7 +7918,7 @@ msgstr "オレンジ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3952
 msgid "white"
-msgstr "白い"
+msgstr "白"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3953
 msgid "black"
@@ -7926,19 +7926,19 @@ msgstr "黒"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3954
 msgid "Colour"
-msgstr "色彩"
+msgstr "色を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4210
 msgid "Text object"
-msgstr "テキストオブジェクト"
+msgstr "フリーテキスト項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4210
 msgid "Enter text:"
-msgstr "テキストを入力する："
+msgstr "テキストを入力してください："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4216
 msgid "Another item has this exact text"
-msgstr "別の項目にはこのような文章がある。"
+msgstr "同じテキストの項目がすでにあります"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4279
 msgid "Free text item"
