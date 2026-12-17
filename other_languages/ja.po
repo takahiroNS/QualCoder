@@ -7273,11 +7273,11 @@ msgstr " 箇所を新たに割り当てました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:142
 msgid "Top categories by case"
-msgstr "ケース別トップカテゴリー"
+msgstr "ケース別最上位カテゴリー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:143
 msgid "Top categories by file"
-msgstr "ファイル別トップカテゴリー"
+msgstr "ファイル別最上位カテゴリー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:144
 msgid "Categories by case"
@@ -7301,15 +7301,15 @@ msgstr "なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:150
 msgid "Also code memos"
-msgstr "コードメモも"
+msgstr "コードのメモも含める"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:151
 msgid "Also coded memos"
-msgstr "コードメモも"
+msgstr "コーディングのメモも含める"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:151
 msgid "Also all memos"
-msgstr "また、すべてのメモ"
+msgstr "すべてのメモを含める"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:152
 msgid "Only memos"
@@ -7317,42 +7317,39 @@ msgstr "メモのみ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:152
 msgid "Only coded memos"
-msgstr "コード化されたメモのみ"
+msgstr "コーディングのメモのみ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:153
 msgid "Codebook memos"
-msgstr "コードブック・メモ"
+msgstr "コードブック（メモ付き）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:753
 msgid "No matrix"
-msgstr "行列なし"
+msgstr "マトリックスなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:753
 msgid "No matrix results to export"
-msgstr "エクスポートする行列の結果がない"
+msgstr "エクスポートできるマトリックスがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:787
-#, fuzzy
 msgid "Matrix exported: "
-msgstr "輸出されるマトリックス:"
+msgstr "マトリックスのエクスポート先: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:788
 msgid "Matrix exported"
-msgstr "マトリックスがエクスポートされた"
+msgstr "マトリックスのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:800
 msgid "Save Text File"
 msgstr "テキストファイルの保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:826
-#, fuzzy
 msgid "Save IRaMuTeQ File"
-msgstr "IRaMuTeQファイルを保存する"
+msgstr "IRaMuTeQファイルの保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:874
-#, fuzzy
 msgid "Report exported in IRaMuTeQ format: "
-msgstr "IRaMuTeQ形式でエクスポートされたレポート:"
+msgstr "レポートのエクスポート先（IRaMuTeQ形式）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:886
 msgid "Save Open Document Text File"
@@ -7360,16 +7357,16 @@ msgstr "ODTファイルの保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:998
 msgid "Save CSV File"
-msgstr "CSVファイル保存"
+msgstr "CSVファイルの保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1011
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1126
 msgid "Each row contains filename, coder, coded, codename and categories."
-msgstr "各行には、ファイル名、コーダー、コード、コードネーム、カテゴリーが含まれる。"
+msgstr "各行には、ファイル名、コーダー、コーディングされた内容、コード名、カテゴリーが含まれます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1013
 msgid "And file and case variables"
-msgstr "ファイル変数とケース変数"
+msgstr "ファイルとケースの属性も含まれます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1249
 msgid "Save HTML File"
