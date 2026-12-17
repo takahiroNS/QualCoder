@@ -7848,130 +7848,110 @@ msgstr "グラフ内に、共起の線を接続するコードノードがあり
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2103
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2205
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:1520
-#, fuzzy
 msgid "No co-occurrences"
-msgstr "同時通訳なし"
+msgstr "共起なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2104
-#, fuzzy
 msgid "No co-occurring codes found for the segments in the graph."
-msgstr "グラフのセグメントのコ・オククルコードが見つかりません。"
+msgstr "グラフ上のコーディング済みの箇所に、共起するコードは見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2199
-#, fuzzy
 msgid "At least two code nodes are needed to show co-occurrence lines."
-msgstr "グラフ内のコードノードは、コ・オククルレンスに接続できません。"
+msgstr "共起関係を示す線を表示するには、コードノードが2つ以上必要です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2206
-#, fuzzy
 msgid "The code nodes in the graph have no overlapping segments."
-msgstr "グラフ内のコードノードは、コ・オククルレンスに接続できません。"
+msgstr "グラフ上のコード間で、コーディング箇所の重なりはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2218
 msgid "Radial"
-msgstr "ラジアル"
+msgstr "放射状"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2219
 msgid "Top to Bottom"
-msgstr "上から下まで"
+msgstr "上から下"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2220
 msgid "Left to Right"
-msgstr "左から右へ"
+msgstr "左から右"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2221
-#, fuzzy
 msgid "Right to Left"
-msgstr "左へ"
+msgstr "右から左"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2223
-#, fuzzy
 msgid "Select organization model"
-msgstr "組織モデルを選択"
+msgstr "レイアウトを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2243
-#, fuzzy
 msgid ""
 "Are you sure you want to generate an analytical model?\n"
 "\n"
 "This action will clear the current graph view and all unsaved nodes will be lost."
 msgstr ""
-"分析モデルを生成したいですか?\n"
+"分析モデルを生成してもよろしいですか？\n"
 "\n"
-"このアクションは、現在のグラフビューをクリアし、未保存ノードが失われます。"
+"現在のグラフ表示は消去され、保存していないノードはすべて失われます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2605
-#, fuzzy
 msgid "Link: "
-msgstr "リンク:"
+msgstr "線: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2608
 msgid "Reveal hidden items"
-msgstr "隠されたアイテムを明らかにする"
+msgstr "非表示の項目を再表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2835
-#, fuzzy
 msgid "Insert"
-msgstr "インサート"
+msgstr "挿入"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2836
-#, fuzzy
 msgid "Free text"
-msgstr "無料テキスト"
+msgstr "フリーテキスト"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2837
-#, fuzzy
 msgid "Relationship line"
 msgstr "関係線"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2838
-#, fuzzy
 msgid "Coded text segments"
-msgstr "コードされたテキストセグメント"
+msgstr "コーディング済みのテキスト箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2839
-#, fuzzy
 msgid "Coded image segments"
-msgstr "コードされたイメージの区分"
+msgstr "コーディング済みの画像領域"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2840
-#, fuzzy
 msgid "Coded A/V segments"
-msgstr "コード化された A/V の区分"
+msgstr "コーディング済みの音声・動画区間"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2841
-#, fuzzy
 msgid "Memos of coded segments"
-msgstr "コードされたセグメントのメモ"
+msgstr "コーディング済みの箇所のメモ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2843
-#, fuzzy
 msgid "Fit and Center View"
-msgstr "フィット&センタービュー"
+msgstr "全体を画面に収めて中央に表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2845
-#, fuzzy
 msgid "Organize graph"
-msgstr "グラフの整理"
+msgstr "グラフのレイアウトを変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2846
 msgid "Refresh view"
-msgstr "ページを更新"
+msgstr "表示を更新"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2851
-#, fuzzy
 msgid "Display frequencies"
-msgstr "周波数の表示"
+msgstr "コーディング件数を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2890
-#, fuzzy
 msgid "Connect to..."
-msgstr "接続する..."
+msgstr "接続先を選択…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2896
-#, fuzzy
 msgid "Add co-occurring segments"
-msgstr "選択したコードをセグメントに追加"
+msgstr "共起する箇所を追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2899
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7199
