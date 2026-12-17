@@ -8007,29 +8007,24 @@ msgstr "(カテゴリーなし)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4846
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4855
-#, fuzzy
 msgid "(Category not shown in graph)"
-msgstr "(グラフに表示されていない項目)"
+msgstr "(グラフに表示されていないカテゴリー)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4886
-#, fuzzy
 msgid "Category to code hierarchy (graph subset)"
-msgstr "階層コード(グラフサブセット)のカテゴリ"
+msgstr "カテゴリーとコードの階層構造（グラフ内のみ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4897
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5154
-#, fuzzy
 msgid "Hierarchy Path"
 msgstr "階層パス"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4902
-#, fuzzy
 msgid "Labelled relations"
-msgstr "ラベル付き関係"
+msgstr "ラベル付きの関係"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4907
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5101
-#, fuzzy
 msgid "Source"
 msgstr "ソース"
 
@@ -8039,52 +8034,43 @@ msgid "Relation"
 msgstr "関係"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4907
-#, fuzzy
 msgid "Direction"
-msgstr "アクセス"
+msgstr "方向"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4907
-#, fuzzy
 msgid "Target"
 msgstr "ターゲット"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4911
-#, fuzzy
 msgid "No labelled relations were defined in this graph."
-msgstr "このグラフでは、ラベル付きリレーションは定義されていません。"
+msgstr "このグラフには、ラベル付きの関係が定義されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4915
-#, fuzzy
 msgid "Coded segments in the graph"
-msgstr "グラフのコードされたセグメント"
+msgstr "グラフに表示されたコーディング箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4978
-#, fuzzy
 msgid "Segment / Range"
-msgstr "区分/範囲"
+msgstr "箇所・範囲"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4982
-#, fuzzy
 msgid "No coded segments are currently displayed in the graph."
-msgstr "グラフにコードされたセグメントは表示されません。"
+msgstr "現在、グラフにはコーディングされた箇所が表示されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4986
-#, fuzzy
 msgid "Memos in the graph"
 msgstr "グラフ内のメモ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5018
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5064
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:153
-#, fuzzy
 msgid "Coded text"
-msgstr "コードテキスト"
+msgstr "コーディングされたテキスト"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5030
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5076
-#, fuzzy
 msgid "Coded image"
-msgstr "コードされたイメージ"
+msgstr "コーディングされた画像"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5039
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5085
