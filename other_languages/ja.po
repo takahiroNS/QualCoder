@@ -6809,24 +6809,21 @@ msgid "Perspective: "
 msgstr "色覚タイプ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/external_mcp.py:194
-#, python-brace-format, fuzzy
+#, python-brace-format
 msgid "The external MCP server could not be started at {endpoint}."
-msgstr "外部MCPサーバは{endpoint}で起動できません。"
+msgstr "外部MCPサーバーを起動できませんでした（{endpoint}）。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/external_mcp.py:198
-#, fuzzy
 msgid ""
 "The port may already be in use by another QualCoder instance, or server "
 "initialization failed."
-msgstr "ポートは別の QualCoder インスタンスで既に使用しているか、サーバーの初期化が失敗した可能性があります。"
+msgstr "別に起動しているQualCoderがすでにこのポートを使用しているか、サーバーの初期化に失敗した可能性があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/external_mcp.py:203
-#, fuzzy
 msgid ""
 "MCP access to this QualCoder instance is unavailable. You can continue using"
 " QualCoder. See the log for details."
-msgstr ""
-"このQualCoderインスタンスへのMCPアクセスは利用できません。 QualCoder を使い続けることができます。 詳細はログを参照してください。"
+msgstr "現在起動しているQualCoderにはMCP経由でアクセスできません。QualCoderは引き続き使用できます。詳細はログを参照してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:200
 #, fuzzy
