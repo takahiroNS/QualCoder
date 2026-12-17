@@ -6782,32 +6782,31 @@ msgstr "レポートのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:61
 msgid "Normal vision"
-msgstr "通常の視力"
+msgstr "通常の色覚（Normal vision）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:61
 msgid "Red weak"
-msgstr "赤が弱い"
+msgstr "1型3色覚（Red weak）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:61
 msgid "Red blind"
-msgstr "赤いブラインド"
+msgstr "1型2色覚（Red blind）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:61
 msgid "Green weak"
-msgstr "グリーン・ウィーク"
+msgstr "2型3色覚（Green weak）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:61
 msgid "Green blind"
-msgstr "グリーンブラインド"
+msgstr "2型2色覚（Green blind）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:207
 msgid "Codes tree"
 msgstr "コードツリー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_color_scheme.py:351
-#, fuzzy
 msgid "Perspective: "
-msgstr "視点:"
+msgstr "色覚タイプ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/external_mcp.py:194
 #, python-brace-format, fuzzy
