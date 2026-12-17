@@ -6826,7 +6826,6 @@ msgid ""
 msgstr "現在起動しているQualCoderにはMCP経由でアクセスできません。QualCoderは引き続き使用できます。詳細はログを参照してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:200
-#, fuzzy
 msgid "Select Attribute"
 msgstr "属性を選択"
 
@@ -6858,7 +6857,7 @@ msgstr "選択されたファイル"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_relations.py:138
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:196
 msgid "All files selected"
-msgstr "すべてのファイルを選択"
+msgstr "すべてのファイルが選択されました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:456
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4343
@@ -6869,9 +6868,8 @@ msgid "Select cases"
 msgstr "ケースを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:475
-#, fuzzy
 msgid "Selection"
-msgstr "セレクション"
+msgstr "選択内容"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:498
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:507
@@ -6888,64 +6886,55 @@ msgstr "選択されたコード"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:334
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:294
 msgid "All codes selected"
-msgstr "すべてのコードを選択"
+msgstr "すべてのコードが選択されました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:520
-#, fuzzy
 msgid "Select one category"
-msgstr "1つのカテゴリを選択"
+msgstr "カテゴリーを1つ選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:527
-#, fuzzy
 msgid "Everything selected"
-msgstr "全て選択"
+msgstr "すべて選択済み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:669
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:921
-#, fuzzy
 msgid "Co-occurrence exported: "
-msgstr "輸出されるCo-occurrence:"
+msgstr "共起表のエクスポート先: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:670
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:922
 msgid "Co-occurrence exported"
-msgstr "共起語をエクスポート"
+msgstr "共起表のエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:688
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1035
-#, fuzzy
 msgid "Merge into new code"
 msgstr "新しいコードにマージ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:696
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1046
-#, fuzzy
 msgid "New code"
 msgstr "新しいコード"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:697
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1046
-#, fuzzy
 msgid "Edit name:"
-msgstr "名前の編集:"
+msgstr "コード名:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:699
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1048
-#, fuzzy
 msgid "Merged: "
-msgstr "マージ:"
+msgstr "マージ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:705
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1054
-#, fuzzy
 msgid "Code name exists"
-msgstr "コード名が存在します"
+msgstr "同じコード名がすでに存在します"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:705
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_cooccurrence.py:1054
-#, fuzzy
 msgid "Choose another code name"
-msgstr "別のコード名を選択してください"
+msgstr "別のコード名を指定してください"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:794
 #, fuzzy
@@ -6958,7 +6947,7 @@ msgstr ""
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_comparison_table.py:855
 msgid "Click item for context"
-msgstr "項目をクリックするとコンテキストが表示されます"
+msgstr "項目をクリックすると元のデータを確認できます"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:288
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:248
