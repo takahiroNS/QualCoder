@@ -6523,31 +6523,28 @@ msgid ""
 msgstr "ブール型の変数は文字列型（テキスト）として、整数型の変数は浮動小数点数として扱われます。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:452
-#, fuzzy
 msgid ""
 "All variables are stored as text. Cast as text or float for SQL "
 "operations.\n"
-msgstr "すべての変数はテキストとして保存されます。 テキストとしてキャストするか、SQL 操作のためにフロートします。"
+msgstr "すべての変数はテキストとして保存されます。SQLで演算する場合は、テキストまたは浮動小数点数に変換（キャスト）してください。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:453
-#, fuzzy
 msgid "Relative paths to external files are untested.\n"
-msgstr "外部ファイルへの相対パスは未テストです。"
+msgstr "外部ファイルへの相対パスはテストされていません。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:454
 msgid ""
 "Select a coder name in Settings dropbox, otherwise coded text and media may "
 "appear uncoded."
-msgstr "そうしないと、コード化されたテキストやメディアがコード化されずに表示されることがあります。"
+msgstr "設定画面でコーダー名を選択してください。選択しないと、コーディング済みのテキストやメディアが未コーディングとして表示されることがあります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:455
 msgid "REFI-QDA Project import"
 msgstr "REFI-QDAプロジェクトのインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:494
-#, fuzzy
 msgid "Cannot read text source from Note: "
-msgstr "Note からテキストソースを読み込むことはできません。"
+msgstr "ノートからテキストソースを読み込めません: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:630
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1931
@@ -6556,104 +6553,88 @@ msgstr "変数のインポートエラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:630
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1931
-#, fuzzy
 msgid "Variable name already exists: "
-msgstr "既に存在する変数名:"
+msgstr "同じ名前の変数がすでに存在します: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:694
 msgid "Error entering Case into database"
-msgstr "ケースをデータベースに入力する際のエラー"
+msgstr "ケースをデータベースに登録する際にエラーが発生しました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:912
-#, fuzzy
 msgid "Cannot copy Image file from: "
-msgstr "イメージファイルをコピーできません。"
+msgstr "画像ファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:923
-#, fuzzy
 msgid "Cannot copy image file from: "
-msgstr "画像ファイルをコピーできません。"
+msgstr "画像ファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1014
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1025
-#, fuzzy
 msgid "Cannot copy Audio file from: "
-msgstr "オーディオファイルをコピーできません。"
+msgstr "音声ファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1081
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1092
-#, fuzzy
 msgid "Cannot copy Video file from: "
-msgstr "ビデオファイルをコピーできません。"
+msgstr "動画ファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1192
-#, fuzzy
 msgid "Cannot copy transcript file from: "
-msgstr "トランスクリプトファイルをコピーできません。"
+msgstr "文字起こしファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1367
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1378
-#, fuzzy
 msgid "Cannot copy PDF file from: "
-msgstr "PDFファイルをコピーできません。"
+msgstr "PDFファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1560
-#, fuzzy
 msgid "Cannot read from TextSource: "
-msgstr "テキストソースから読み込むことはできません。"
+msgstr "テキストソースを読み込めません: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1570
-#, fuzzy
 msgid "Cannot copy text file from: "
-msgstr "テキストファイルをコピーできません。"
+msgstr "テキストファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1582
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1596
-#, fuzzy
 msgid "Cannot copy TextSource file from: "
-msgstr "テキストソースファイルをコピーできません。"
+msgstr "テキストソースファイルをコピーできません。コピー元: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1714
 msgid "Duplicated text coding for code and coder. Only one loaded."
-msgstr "コードとコーダーのテキストコーディングが重複している。1つだけ読み込まれる。"
+msgstr "同じコーダーによる同じ箇所へのコードの付与が重複しています。1件のみ読み込みました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1715
-#, fuzzy
 msgid " Positions:"
-msgstr "ポジション:"
+msgstr " 位置:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:1804
-#, fuzzy
 msgid "Trying to read Note element: "
-msgstr "Note要素を読んでみる:"
+msgstr "ノート要素を読み込めませんでした: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2080
-#, fuzzy
 msgid "Project export error "
-msgstr "プロジェクトのエクスポートエラー"
+msgstr "プロジェクトのエクスポートエラー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2081
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2087
-#, fuzzy
 msgid "Project not exported. Exiting. "
-msgstr "輸出されないプロジェクト。 出口。"
+msgstr "プロジェクトはエクスポートされませんでした。処理を中止します。 "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2170
-#, fuzzy
 msgid "REFI-QDA PROJECT EXPORT EXPERIMENTAL FUNCTION.\n"
-msgstr "「REFI-QDA PROJECT EXPORT EXPERIMENTAL FUNCTION」を出展"
+msgstr "REFI-QDAプロジェクトのエクスポートは実験的な機能です。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2171
-#, fuzzy
 msgid ""
 "This project exchange is not guaranteed compliant with the exchange "
 "standard.\n"
-msgstr "本プロジェクトの交換は、交換規格に準ずる保証はありません。"
+msgstr "エクスポートしたファイルがREFI-QDA規格に準拠している保証はありません。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2175
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2176
 msgid "Project exported"
-msgstr "プロジェクトのエクスポート"
+msgstr "プロジェクトのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2192
 #, fuzzy
