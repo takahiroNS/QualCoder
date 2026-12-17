@@ -7207,74 +7207,69 @@ msgid "ANNOTATED"
 msgstr "注釈"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:157
-#, fuzzy
 msgid "Files linked: "
-msgstr "関連するファイル:"
+msgstr "割り当て済みのファイル: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:165
 msgid "Add files to case"
-msgstr "ケースにファイルを追加する"
+msgstr "ファイルをケースに割り当て"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:166
 msgid "Remove files from case"
-msgstr "ケースからファイルを削除する"
+msgstr "ケースへのファイルの割り当てを解除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:194
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:676
 msgid "File added to case"
-msgstr "ファイルをケースに追加"
+msgstr "ケースへの割り当て結果"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:220
-#, fuzzy
 msgid "This file has already been linked to this case "
-msgstr "このファイルは既にこのケースにリンクされています"
+msgstr "このファイルはすでにこのケースに割り当てられています: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:228
-#, fuzzy
 msgid "added to case."
-msgstr "ファイルをケースに追加"
+msgstr "をケースに割り当てました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:354
-#, fuzzy
 msgid "Displayed file: "
-msgstr "表示されたファイル:"
+msgstr "表示中のファイル: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:552
 msgid "Already Linked"
-msgstr "すでにリンク済み"
+msgstr "すでに割り当て済み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:553
 msgid "This segment has already been linked to this case"
-msgstr "このセグメントはすでに本件とリンクしている"
+msgstr "この箇所はすでにこのケースに割り当てられています"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:625
-#, fuzzy
 msgid "Auto assign text to case: "
-msgstr "テキストを自動割り当てる:"
+msgstr "テキストをケースに自動割り当て: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:626
-#, fuzzy
 msgid ""
 "\n"
 "In files:\n"
-msgstr "ファイル:"
+msgstr ""
+"\n"
+"対象ファイル:\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:648
-#, fuzzy
 msgid "Auto assign. Could not find an end mark: "
-msgstr "自動割り当て。 エンドマークが見つかりませんでした。"
+msgstr "自動割り当てで終了の文字列が見つかりませんでした: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:666
-#, fuzzy
 msgid ""
 "\n"
 "Already assigned."
-msgstr "既に割り当てられる。"
+msgstr ""
+"\n"
+"すでに割り当て済みです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:675
-#, fuzzy
 msgid " sections found."
-msgstr "セクションが見つかりました。"
+msgstr " 箇所を新たに割り当てました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:142
 msgid "Top categories by case"
