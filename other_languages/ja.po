@@ -7946,7 +7946,7 @@ msgstr "フリーテキスト項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4281
 msgid "Case item"
-msgstr "ケースアイテム"
+msgstr "ケース項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4283
 msgid "File item"
@@ -7954,69 +7954,56 @@ msgstr "ファイル項目"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4554
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5178
-#, fuzzy
 msgid "Export successful"
-msgstr "輸出成功"
+msgstr "エクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4555
-#, fuzzy
 msgid "Graph exported natively for Draw.io at:"
-msgstr "グラフは、Draw.io でネイティブにエクスポートしました。"
+msgstr "Draw.io形式でグラフをエクスポートしました。保存先："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4558
-#, fuzzy
 msgid "The file could not be saved:"
-msgstr "ファイルが保存できません。"
+msgstr "ファイルを保存できませんでした："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4587
-#, fuzzy
 msgid "PDF exported (cropped)"
-msgstr "PDFのエクスポート(刻印)"
+msgstr "PDFをエクスポートしました（余白をトリミング）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4655
-#, fuzzy
 msgid "Graph analytical summary"
-msgstr "グラフ分析要約"
+msgstr "グラフの分析概要"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4659
-#, fuzzy
 msgid "Generated on: "
-msgstr "生成:"
+msgstr "作成日時: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4664
-#, fuzzy
 msgid "Loaded graph: "
-msgstr "ロードされたグラフ:"
+msgstr "読み込んだグラフ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4666
-#, fuzzy
 msgid "Description: "
-msgstr "説明:"
+msgstr "説明: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4708
-#, fuzzy
 msgid "[Notice: graph image could not be embedded in the report.]"
-msgstr "[通知:報告書にグラフイメージを埋め込むことができません。]"
+msgstr "[注：グラフ画像をレポートに埋め込めませんでした。]"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4711
-#, fuzzy
 msgid "[Notice: graph image could not be generated on this system.]"
-msgstr "[通知:このシステムではグラフ画像が生成できません。]"
+msgstr "[注：このシステムではグラフ画像を生成できませんでした。]"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4720
-#, fuzzy
 msgid "Graph description"
 msgstr "グラフの説明"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4828
-#, fuzzy
 msgid "Node counts by type"
-msgstr "ノードはタイプによってカウントされます"
+msgstr "タイプ別のノード数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4844
-#, fuzzy
 msgid "(No category)"
-msgstr "(カテゴリなし)"
+msgstr "(カテゴリーなし)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4846
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4855
