@@ -7552,50 +7552,42 @@ msgid "Right click to view"
 msgstr "右クリックで表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:341
-#, fuzzy
 msgid "Memo already imported"
-msgstr "すでにインポートしたメモ"
+msgstr "すでにグラフにあるメモ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:342
-#, fuzzy
 msgid "This memo is already displayed in the graph."
 msgstr "このメモはグラフに表示されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:546
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:553
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:1635
-#, fuzzy
 msgid "No categories"
 msgstr "カテゴリーなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:547
-#, fuzzy
 msgid "No categories linked to codes in this item."
-msgstr "この項目のコードにリンクされているカテゴリはありません。"
+msgstr "この項目のコードにリンクされているカテゴリーはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:554
-#, fuzzy
 msgid "All linked categories are already in the graph."
-msgstr "すべてのリンクされたカテゴリは、すでにグラフにあります。"
+msgstr "リンクされているカテゴリーはすべてグラフに追加済みです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:564
-#, fuzzy
 msgid "Select categories to add"
-msgstr "追加するカテゴリを選択"
+msgstr "追加するカテゴリーを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:808
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3861
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5676
-#, fuzzy
 msgid "Memo for: "
-msgstr "メモ:"
+msgstr "メモの対象: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:820
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3818
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5695
-#, fuzzy
 msgid "Memo for area: "
-msgstr "エリアのメモ:"
+msgstr "領域のメモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:820
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3818
@@ -7608,36 +7600,30 @@ msgstr "幅:"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3819
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:4955
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5696
-#, fuzzy
 msgid "height:"
 msgstr "高さ:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:832
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3834
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5716
-#, fuzzy
 msgid "Memo for duration: "
-msgstr "期限のメモ:"
+msgstr "区間のメモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1530
-#, fuzzy
 msgid "Co-occurring codes: "
-msgstr "共同配置コード"
+msgstr "共起するコード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1602
-#, fuzzy
 msgid "Add relationship line"
 msgstr "関係線の追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1651
-#, fuzzy
 msgid "Remove selected items from the graph"
-msgstr "選択した項目をグラフから削除する"
+msgstr "選択した項目をグラフから取り除く"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1655
-#, fuzzy
 msgid "Export graph summary"
-msgstr "エクスポートグラフのまとめ"
+msgstr "グラフ概要のエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1659
 #, fuzzy
