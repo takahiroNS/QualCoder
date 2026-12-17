@@ -7166,14 +7166,13 @@ msgid ""
 "Alt+Left Arrow, Alt+Right Arrow\n"
 "Shift+LeftArrow, Shift+Right Arrow"
 msgstr ""
-"リサイズコーディング\n"
-"Alt+左矢印、Alt+右矢印\n"
-"Shift+左矢印、Shift+右矢印"
+"コーディング範囲の変更\n"
+"Alt+左矢印、Alt+右矢印：縮小\n"
+"Shift+左矢印、Shift+右矢印：拡大"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:804
-#, fuzzy
 msgid "Co-occurring:"
-msgstr "共同配置コード"
+msgstr "共起するコード:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:896
 msgid ""
@@ -7184,16 +7183,16 @@ msgid ""
 msgstr ""
 "L 時計回りに回転\n"
 "R 反時計回りに回転\n"
-"+ 拡大・縮小\n"
+"+ 拡大、- 縮小\n"
 "E 画像のエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:1053
 msgid "Rotate clockwise R"
-msgstr "時計回りに回転 R"
+msgstr "時計回りに回転 L"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:1054
 msgid "Rotate counter-clockwise L"
-msgstr "反時計回りに回す L"
+msgstr "反時計回りに回転 R"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:1058
 msgid "Export image E"
@@ -7201,12 +7200,11 @@ msgstr "画像のエクスポート E"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:1521
 msgid "Press O to cycle overlapping codes"
-msgstr "Oを押して重複コードを循環させる"
+msgstr "Oキーで重なり合うコードを切り替え"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/helpers.py:1572
-#, fuzzy
 msgid "ANNOTATED"
-msgstr "リリース"
+msgstr "注釈"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:157
 #, fuzzy
