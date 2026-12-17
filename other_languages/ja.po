@@ -7690,81 +7690,69 @@ msgstr "放射状"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2219
 msgid "Top to Bottom"
-msgstr "上から下まで"
+msgstr "上から下へ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2220
 msgid "Left to Right"
 msgstr "左から右へ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2221
-#, fuzzy
 msgid "Right to Left"
-msgstr "左へ"
+msgstr "右から左へ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2223
-#, fuzzy
 msgid "Select organization model"
-msgstr "組織モデルを選択"
+msgstr "レイアウトを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2243
-#, fuzzy
 msgid ""
 "Are you sure you want to generate an analytical model?\n"
 "\n"
 "This action will clear the current graph view and all unsaved nodes will be lost."
 msgstr ""
-"分析モデルを生成したいですか?\n"
+"分析モデルを生成してもよろしいですか？\n"
 "\n"
-"このアクションは、現在のグラフビューをクリアし、未保存ノードが失われます。"
+"現在のグラフ表示は消去され、保存していないノードはすべて失われます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2605
-#, fuzzy
 msgid "Link: "
-msgstr "リンク:"
+msgstr "線: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2608
 msgid "Reveal hidden items"
-msgstr "隠されたアイテムを明らかにする"
+msgstr "非表示の項目を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2835
-#, fuzzy
 msgid "Insert"
-msgstr "インサート"
+msgstr "挿入"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2836
-#, fuzzy
 msgid "Free text"
-msgstr "無料テキスト"
+msgstr "フリーテキスト"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2837
-#, fuzzy
 msgid "Relationship line"
 msgstr "関係線"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2838
-#, fuzzy
 msgid "Coded text segments"
-msgstr "コードされたテキストセグメント"
+msgstr "コーディングされたテキストの箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2839
-#, fuzzy
 msgid "Coded image segments"
-msgstr "コードされたイメージの区分"
+msgstr "コーディングされた画像領域"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2840
-#, fuzzy
 msgid "Coded A/V segments"
-msgstr "コード化された A/V の区分"
+msgstr "コーディングされた音声・動画の区間"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2841
-#, fuzzy
 msgid "Memos of coded segments"
-msgstr "コードされたセグメントのメモ"
+msgstr "コーディングされた箇所のメモ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2843
-#, fuzzy
 msgid "Fit and Center View"
-msgstr "フィット&センタービュー"
+msgstr "全体を画面に収めて中央に表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2845
 #, fuzzy
