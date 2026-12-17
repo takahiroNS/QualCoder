@@ -8141,9 +8141,8 @@ msgstr "上書き保存"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5222
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references_import.py:208
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references_import.py:225
-#, fuzzy
 msgid "New"
-msgstr "ニュース"
+msgstr "新規"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5223
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/merge_projects.py:55
@@ -8159,36 +8158,32 @@ msgid "Cancel"
 msgstr "キャンセル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5249
-#, fuzzy
 msgid ""
 "The graph has no nodes or elements.\n"
 "\n"
 "Updating now will overwrite '"
 msgstr ""
-"グラフにはノードや要素はありません。\n"
+"グラフにノードや要素がありません。\n"
 "\n"
-"今の更新は上書きされます '"
+"このまま保存すると、グラフ「"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5251
-#, fuzzy
 msgid ""
 "' with an empty graph.\n"
 "\n"
 "Proceed anyway?"
 msgstr ""
-"'空のグラフで。\n"
+"」が空のグラフで上書きされます。\n"
 "\n"
-"とにかく?"
+"それでも続行しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5264
-#, fuzzy
 msgid "Update error"
-msgstr "エラーの更新"
+msgstr "上書き保存エラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5265
-#, fuzzy
 msgid "Could not delete previous graph:\n"
-msgstr "前のグラフを削除できません。"
+msgstr "上書き前のグラフを削除できませんでした：\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5272
 msgid "Save graph"
@@ -8200,13 +8195,13 @@ msgstr "グラフ名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5279
 msgid "Must have a name"
-msgstr "名前が必要"
+msgstr "グラフ名を入力してください"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5280
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_sql.py:530
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_sql.py:541
 msgid "Cannot save"
-msgstr "保存できない"
+msgstr "保存できません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5296
 msgid "Name error"
@@ -8214,12 +8209,12 @@ msgstr "名前エラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5296
 msgid "This name already used. Choose another name."
-msgstr "この名前はすでに使われています。別の名前を選択してください。"
+msgstr "この名前はすでに使われています。別の名前を入力してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5476
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5773
 msgid "Changing to another report will lose unsaved graph."
-msgstr "他のレポートに変更すると、保存されていないグラフが失われます。"
+msgstr "別のグラフに切り替えると、保存していない変更内容が失われます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5496
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5504
@@ -8244,57 +8239,49 @@ msgstr "新しい順"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5511
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5735
 msgid "Load graph"
-msgstr "負荷グラフ"
+msgstr "グラフの読み込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5745
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:2852
-#, fuzzy
 msgid "The graph has unsaved changes."
-msgstr "グラフは変更を中止しました。"
+msgstr "グラフに未保存の変更があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5746
-#, fuzzy
 msgid "Load another graph and lose the unsaved changes?"
-msgstr "別のグラフをロードし、保存されていない変更を失う?"
+msgstr "変更を破棄して、別のグラフを読み込みますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5747
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:2851
-#, fuzzy
 msgid "Unsaved graph"
-msgstr "グラフの保存"
+msgstr "未保存のグラフ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5772
 msgid "Load graph errors"
-msgstr "ロードグラフエラー"
+msgstr "グラフ読み込みエラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:6093
-#, fuzzy
 msgid " does not exist: "
-msgstr "存在しない:"
+msgstr " は存在しません: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:6105
 msgid "Delete stored graphs"
-msgstr "保存されたグラフの削除"
+msgstr "保存済みグラフの削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:6167
-#, fuzzy
 msgid "Select branches to display (categories, codes or sub-codes), or All:"
-msgstr "ブランチを選択して表示(カテゴリ、コード、サブコード)、またはすべてを選択します。"
+msgstr "表示するブランチ（カテゴリー、コード、サブコード）を選択するか、「すべて」を選択してください："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:6999
-#, fuzzy
 msgid "(empty memo)"
-msgstr "(空のメモ)"
+msgstr "（空のメモ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7016
-#, fuzzy
 msgid "Memo for "
-msgstr "メモ:"
+msgstr "メモの対象 "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7055
-#, fuzzy
 msgid "Refresh memo"
-msgstr "リフレッシュメモ"
+msgstr "メモを再読み込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7057
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7236
@@ -8304,7 +8291,7 @@ msgstr "リフレッシュメモ"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8305
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8534
 msgid "Remove"
-msgstr "削除"
+msgstr "グラフから取り除く"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7066
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7293
@@ -8312,9 +8299,8 @@ msgstr "削除"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7839
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8339
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8565
-#, fuzzy
 msgid "Remove this item from the graph?"
-msgstr "この項目をグラフから削除しますか?"
+msgstr "この項目をグラフから取り除きますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7198
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7319
