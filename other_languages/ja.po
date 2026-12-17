@@ -8427,79 +8427,69 @@ msgstr "カテゴリーを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7706
 msgid "Update text"
-msgstr "更新テキスト"
+msgstr "テキストを更新"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7710
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7713
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7716
-#, fuzzy
 msgid "Segment in context"
-msgstr "コンテキスト内のセグメント"
+msgstr "前後の文脈を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7726
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8291
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8532
-#, fuzzy
 msgid "Add and link memo"
-msgstr "メモの追加とリンク"
+msgstr "メモを追加してリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7730
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8794
-#, fuzzy
 msgid "Toggle co-occurrence lines"
-msgstr "共存ラインをトグル"
+msgstr "共起の線の表示／非表示を切り替え"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7775
 msgid "Update text to"
-msgstr "テキストを次のように更新する"
+msgstr "次のテキストに更新"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7799
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8554
 msgid "Cannot find image coding in database"
-msgstr "データベースで画像コーディングが見つからない"
+msgstr "データベースに画像のコーディングが見つかりません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7814
 msgid "Cannot find A/V coding in database"
-msgstr "データベースにオーディオ/ビデオ・コーディングが見つからない"
+msgstr "データベースに音声・動画のコーディングが見つかりません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7832
 msgid "Cannot find text coding in database"
-msgstr "データベースでテキストコーディングが見つからない"
+msgstr "データベースにテキストのコーディングが見つかりません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7985
-#, fuzzy
 msgid "Edit label"
-msgstr "ラベルの編集"
+msgstr "ラベルを編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7987
-#, fuzzy
 msgid "Arrow"
-msgstr "ログイン"
+msgstr "矢印"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7988
-#, fuzzy
 msgid "Forward"
-msgstr "ミッション"
+msgstr "順方向"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7989
-#, fuzzy
 msgid "Backward"
-msgstr "バックワード"
+msgstr "逆方向"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7990
-#, fuzzy
 msgid "Both directions"
-msgstr "両方の方向"
+msgstr "双方向"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7991
-#, fuzzy
 msgid "No arrow"
 msgstr "矢印なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7992
-#, fuzzy
 msgid "Circle end"
-msgstr "サークルエンド"
+msgstr "終点に円を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7994
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9355
