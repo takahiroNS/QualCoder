@@ -8561,98 +8561,81 @@ msgid "Co-occurrences"
 msgstr "共起するコード"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8747
-#, fuzzy
 msgid "Add parent code"
-msgstr "親コードを追加する"
+msgstr "親コードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8750
-#, fuzzy
 msgid "Add child codes"
-msgstr "子コードを追加する"
+msgstr "子コードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8760
-#, fuzzy
 msgid "View Memo"
-msgstr "メモを見る"
+msgstr "メモを表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8765
-#, fuzzy
 msgid "Hide memo"
-msgstr "メモを隠す"
+msgstr "メモを非表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8772
-#, fuzzy
 msgid "Coding"
 msgstr "コーディング"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8773
-#, fuzzy
 msgid "View text and media"
-msgstr "テキストとメディアの表示"
+msgstr "テキストとメディアを表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8776
-#, fuzzy
 msgid "Appearance"
-msgstr "インフォメーション"
+msgstr "外観の設定"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8778
 msgid "Toggle: Ellipse/Rectangle"
-msgstr "切り替え：楕円／長方形"
+msgstr "形状を切り替え（楕円／長方形）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8789
-#, fuzzy
 msgid "Expand"
-msgstr "プロモーション"
+msgstr "展開"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8791
-#, fuzzy
 msgid "Collapse"
-msgstr "ログイン"
+msgstr "折りたたみ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8795
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9374
 msgid "Hide"
-msgstr "隠す"
+msgstr "非表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8866
-#, fuzzy
 msgid "Hide this item?"
-msgstr "この項目を非表示にしますか?"
+msgstr "この項目を非表示にしますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8971
-#, fuzzy
 msgid "All child codes of this category are already in the graph."
-msgstr "このカテゴリのすべての子コードは、すでにグラフにあります。"
+msgstr "このカテゴリーの子コードは、すべてグラフに追加済みです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8973
-#, fuzzy
 msgid "Select codes to add"
 msgstr "追加するコードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9142
-#, fuzzy
 msgid "There are no new coded segments for this code."
-msgstr "このコードには新しいコード化されたセグメントはありません。"
+msgstr "このコードのコーディング箇所で、新たにグラフに追加できるものはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9165
-#, fuzzy
 msgid "No overlapping codes for this code."
-msgstr "重複コードを表示する"
+msgstr "このコードと共起するコードはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9210
-#, fuzzy
 msgid "Memo for Code "
-msgstr "コードのメモ"
+msgstr "コードのメモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9221
-#, fuzzy
 msgid "Memo for Category "
-msgstr "カテゴリーのメモ"
+msgstr "カテゴリーのメモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9416
-#, fuzzy
 msgid "Hide this line?"
-msgstr "この行を非表示にする?"
+msgstr "この線を非表示にしますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/pdf_utils.py:408
 #, fuzzy
