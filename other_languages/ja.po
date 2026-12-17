@@ -8309,14 +8309,13 @@ msgstr "この項目をグラフから取り除きますか？"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7707
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7894
 msgid "Edit text"
-msgstr "テキストを編集する"
+msgstr "テキストを編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7208
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7454
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7740
-#, fuzzy
 msgid "Text color"
-msgstr "テキストカラー"
+msgstr "文字色"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7209
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7455
@@ -8409,23 +8408,22 @@ msgstr "黒"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7751
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8303
 msgid "White"
-msgstr "白い"
+msgstr "白"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7222
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7468
 msgid "Hide attributes"
-msgstr "属性を隠す"
+msgstr "属性を非表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7224
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7470
 msgid "Show attributes"
-msgstr "属性を表示する"
+msgstr "属性を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7234
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7479
-#, fuzzy
 msgid "Add categories"
-msgstr "カテゴリを追加"
+msgstr "カテゴリーを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7706
 msgid "Update text"
