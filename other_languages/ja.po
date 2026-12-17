@@ -7085,56 +7085,47 @@ msgid "Total: "
 msgstr "合計: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:703
-#, fuzzy
 msgid "Total pixels: "
-msgstr "総ピクセル:"
+msgstr "総ピクセル数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:710
-#, fuzzy
 msgid "Total pixels dual coded: "
-msgstr "合計ピクセル 二重コード:"
+msgstr "両者がコーディングした割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:711
-#, fuzzy
 msgid "Total pixels uncoded: "
-msgstr "総ピクセル uncoded:"
+msgstr "両者とも未コーディングの割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:712
-#, fuzzy
 msgid "Total pixels disagreement (single coded): "
-msgstr "合計ピクセルの不一致(単一コード):"
+msgstr "不一致率（一方のみがコーディング）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:715
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:725
-#, fuzzy
 msgid "Intersections Coder: "
-msgstr "断面コーダ:"
+msgstr "コーディング領域の重なり（コーダー）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:719
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:729
 msgid "No intersections"
-msgstr "交差点なし"
+msgstr "領域の重なりなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:721
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:731
-#, fuzzy
 msgid "Count of intersections: "
-msgstr "交差点のカウント:"
+msgstr "領域の重なりの件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:838
-#, fuzzy
 msgid "Total text dual coded: "
-msgstr "合計テキストの二重コード:"
+msgstr "両者がコーディングした割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:839
-#, fuzzy
 msgid "Total text uncoded: "
-msgstr "テキストの合計:"
+msgstr "両者とも未コーディングの割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:840
-#, fuzzy
 msgid "Total text disagreement (single coded): "
-msgstr "総テキストの不一致(単一コード):"
+msgstr "不一致率（一方のみがコーディング）: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:949
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_exact_matches.py:687
@@ -7146,19 +7137,16 @@ msgid "Code Tree"
 msgstr "コードツリー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:1106
-#, fuzzy
 msgid "Intersections: "
-msgstr "セクション:"
+msgstr "重なりの件数: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:1107
-#, fuzzy
 msgid "Intersecting: "
-msgstr "インターセッティング:"
+msgstr "重なっている面積: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:1108
-#, fuzzy
 msgid "Proportion: "
-msgstr "証明:"
+msgstr "重なっている面積の割合: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/edit_textfile.py:661
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:449
