@@ -6263,90 +6263,81 @@ msgstr "この区間には、すでにこのコードが付与されています
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4927
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5455
-#, fuzzy
 msgid "Segment start in mseconds"
-msgstr "コンテキスト内のセグメント"
+msgstr "区間の開始位置（ミリ秒）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4928
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4949
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5456
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5477
-#, fuzzy
 msgid ""
 "Edit time in milliseconds\n"
 "1000 msecs = 1 second:"
 msgstr ""
-"ミリ秒単位での編集時間\n"
-"1000msecs = 1秒:"
+"時間をミリ秒で入力\n"
+"1000ミリ秒 = 1秒:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4948
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5476
-#, fuzzy
 msgid "Segment end in mseconds"
-msgstr "コンテキスト内のセグメント"
+msgstr "区間の終了位置（ミリ秒）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5108
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:6894
 msgid "This code already exists at this exact location."
-msgstr "このコードは、まさにこの場所にすでに存在しています。"
+msgstr "この箇所には、すでにこのコードが付与されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5255
 msgid "Edit segment start position"
-msgstr "セグメント開始位置の編集"
+msgstr "区間の開始位置を編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5256
 msgid "Edit segment end position"
-msgstr "セグメント終了位置の編集"
+msgstr "区間の終了位置を編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5257
-#, fuzzy
 msgid "Change code to selected code"
-msgstr "コードを選択したコードに変更する"
+msgstr "選択したコードに変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5258
-#, fuzzy
 msgid "Add selected code to segment"
-msgstr "選択したコードをセグメントに追加"
+msgstr "選択したコードを区間に追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5262
 msgid "Export segment to file"
-msgstr "セグメントをファイルにエクスポート"
+msgstr "区間をファイルにエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5269
 msgid "Link segment to selected text"
-msgstr "選択したテキストにセグメントをリンクする"
+msgstr "区間を選択したテキストにリンク"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5358
 msgid "Export segment"
-msgstr "輸出セグメント"
+msgstr "区間のエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5384
-#, fuzzy
 msgid "Segment export"
-msgstr "輸出セグメント"
+msgstr "区間のエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5384
-#, fuzzy
 msgid "Export failed"
-msgstr "すべてのエクスポート"
+msgstr "エクスポートに失敗しました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5386
-#, fuzzy
 msgid "A/V segment exported: "
-msgstr "輸出されるA/Vの区分:"
+msgstr "エクスポートした音声・動画の区間: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5387
 msgid "Segment exported"
-msgstr "輸出セグメント"
+msgstr "区間のエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5433
 msgid "This segment has already been coded with this code."
-msgstr "このセグメントはすでにこのコードでコーディングされている。"
+msgstr "この箇所には、すでにこのコードが付与されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5571
-#, fuzzy
 msgid "LINKED TEXT: "
-msgstr "リンク集"
+msgstr "リンクされたテキスト: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/memo.py:140
 #, fuzzy
