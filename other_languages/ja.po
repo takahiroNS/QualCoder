@@ -8074,84 +8074,69 @@ msgstr "コーディングされた画像"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5039
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5085
-#, fuzzy
 msgid "Coded A/V"
-msgstr "コード A/V"
+msgstr "コーディングされた音声・動画"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5101
-#, fuzzy
 msgid "Source type"
 msgstr "ソースタイプ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5105
-#, fuzzy
 msgid "Memo nodes are present in the graph but their bodies are empty."
-msgstr "メモノードはグラフに存在しますが、そのオブジェクトは空です。"
+msgstr "グラフにメモノードはありますが、メモの本文が空です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5108
-#, fuzzy
 msgid "No memos are currently displayed in the graph."
-msgstr "グラフに表示されているメモはありません。"
+msgstr "現在、グラフにはメモが表示されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5113
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5162
-#, fuzzy
 msgid "Coding frequencies per code in the graph"
-msgstr "グラフ内のコードごとのコディング周波数"
+msgstr "グラフ内のコード別コーディング件数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5154
-#, fuzzy
 msgid "A/V"
-msgstr "A/Vの"
+msgstr "音声・動画"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5154
-#, fuzzy
 msgid "Total"
-msgstr "合計:"
+msgstr "合計"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5156
-#, fuzzy
 msgid "Total incl. sub-codes"
 msgstr "サブコードを含む合計"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5163
-#, fuzzy
 msgid "No code nodes present in the graph."
-msgstr "グラフに存在するコードノードはありません。"
+msgstr "グラフ内にコードノードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5169
-#, fuzzy
 msgid "Software citation:"
-msgstr "ソフトウェア引用:"
+msgstr "ソフトウェアの引用情報："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5179
-#, fuzzy
 msgid "Analytical summary exported to:\n"
-msgstr "にエクスポートされた分析要約:"
+msgstr "分析概要をエクスポートしました。保存先：\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5213
-#, fuzzy
 msgid "Save Graph"
-msgstr "グラフを保存"
+msgstr "グラフの保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5216
-#, fuzzy
 msgid "Graph '"
-msgstr "グラフ '"
+msgstr "グラフ「"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5217
-#, fuzzy
 msgid ""
 "' is loaded.\n"
 "Do you want to update it or save as a new graph?"
 msgstr ""
-"' が読み込まれます。\n"
-"更新したり、新しいグラフとして保存したいですか?"
+"」は読み込み済みです。\n"
+"上書き保存しますか？それとも新しいグラフとして保存しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5221
-#, fuzzy
 msgid "Update"
-msgstr "ニュース"
+msgstr "上書き保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:5222
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references_import.py:208
