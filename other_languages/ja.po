@@ -6124,40 +6124,34 @@ msgid "Frame saved"
 msgstr "フレームの保存完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3393
-#, fuzzy
 msgid "Screenshot saved: "
-msgstr "保存されたスクリーンショット:"
+msgstr "保存したスクリーンショット: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3422
-#, fuzzy
 msgid "This source name already exists:"
-msgstr "既に存在するソース名:"
+msgstr "このソース名はすでに存在します:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3424
-#, fuzzy
 msgid "Name exists"
-msgstr "名前が存在します"
+msgstr "名前の重複"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3426
 msgid "Screenshot imported"
-msgstr "スクリーンショット"
+msgstr "スクリーンショットのインポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3427
-#, fuzzy
 msgid "Screenshot imports: "
-msgstr "スクリーンショットのインポート:"
+msgstr "インポートしたスクリーンショット: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3736
-#, fuzzy
 msgid "Assign segment to code"
-msgstr "選択したテキストにセグメントをリンクする"
+msgstr "区間にコードを付与"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3752
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4784
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5315
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5319
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:1737
-#, fuzzy
 msgid "No selection"
 msgstr "選択なし"
 
@@ -6165,13 +6159,12 @@ msgstr "選択なし"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4784
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5315
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5319
-#, fuzzy
 msgid "No code selected in tree"
-msgstr "ツリーで選択したコードなし"
+msgstr "ツリーでコードが選択されていません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3940
 msgid "Play text"
-msgstr "プレイテキスト"
+msgstr "テキストに対応する区間を再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3982
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:2729
@@ -6184,16 +6177,16 @@ msgstr "クリップボードにコピー"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3983
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2146
 msgid "Copy with metadata"
-msgstr "メタデータ付きでコピーする"
+msgstr "メタデータ付きでコピー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4002
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2149
 msgid "Set bookmark (B)"
-msgstr "セットのしおり (B)"
+msgstr "ブックマークを設定 (B)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4017
 msgid "Video position to timestamp"
-msgstr "動画の位置からタイムスタンプへ"
+msgstr "再生位置をこのタイムスタンプへ移動"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4133
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4212
@@ -6212,30 +6205,27 @@ msgid "Select codes"
 msgstr "コードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4167
-#, fuzzy
 msgid "Replace code"
-msgstr "リネームコード"
+msgstr "コードの置換"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4168
-#, fuzzy
 msgid "Cannot replace: this text is already coded with the selected code."
-msgstr "その領域は、選択したコードで既にコードされています。"
+msgstr "置換できません。このテキストには、選択したコードがすでに付与されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4251
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2483
 msgid "Select code to memo"
-msgstr "メモするコードを選択"
+msgstr "メモを付けるコードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4260
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:969
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2492
-#, fuzzy
 msgid "Memo for Coded text: "
-msgstr "コードテキストのメモ:"
+msgstr "コーディングされたテキストのメモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4420
 msgid "No transcription"
-msgstr "転写なし"
+msgstr "文字起こしがありません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4445
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5433
@@ -6243,16 +6233,14 @@ msgid "Already Coded"
 msgstr "すでにコーディング済み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4446
-#, fuzzy
 msgid "This segment has already been coded with this code by "
-msgstr "このセグメントは既にこのコードでコード化されています"
+msgstr "この箇所には、すでに次のコーダーがこのコードを付与しています: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4689
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:1049
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5193
-#, fuzzy
 msgid "Annotation added at position: "
-msgstr "位置で注釈を追加:"
+msgstr "注釈を追加した位置: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4690
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4720
@@ -6260,21 +6248,18 @@ msgstr "位置で注釈を追加:"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:1079
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5194
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5226
-#, fuzzy
 msgid " for: "
-msgstr "で:"
+msgstr " 対象: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4719
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:1078
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5225
-#, fuzzy
 msgid "Annotation removed from position "
-msgstr "位置から削除されたアノテーション"
+msgstr "注釈を削除した位置: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4793
-#, fuzzy
 msgid "This segment is already coded with this code."
-msgstr "このセグメントはすでにこのコードでコーディングされている。"
+msgstr "この区間には、すでにこのコードが付与されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4927
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:5455
