@@ -8493,9 +8493,8 @@ msgstr "終点に円を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7994
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9355
-#, fuzzy
 msgid "Line style"
-msgstr "ラインスタイル"
+msgstr "線の種類と太さ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7995
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9356
@@ -8510,7 +8509,7 @@ msgstr "通常（2px）"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7997
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9358
 msgid "Thick (4px)"
-msgstr "太字（4px）"
+msgstr "太い（4px）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7998
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9359
@@ -8525,48 +8524,41 @@ msgstr "点線"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8001
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9362
 msgid "Solid"
-msgstr "ソリッド"
+msgstr "実線"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8003
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9364
-#, fuzzy
 msgid "Line color"
-msgstr "ラインカラー"
+msgstr "線の色"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8026
-#, fuzzy
 msgid "Relation label"
 msgstr "関係のラベル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8026
-#, fuzzy
 msgid "Label for this line:"
-msgstr "この行のラベル:"
+msgstr "この線のラベルを入力してください："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8096
-#, fuzzy
 msgid "Remove this line from the graph?"
-msgstr "この行をグラフから削除しますか?"
+msgstr "この線をグラフから取り除きますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8294
-#, fuzzy
 msgid "Color"
-msgstr "カラー"
+msgstr "色"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8329
 msgid "Cannot find audio/video coding in database"
-msgstr "データベースにオーディオ/ビデオ・コーディングが見つからない"
+msgstr "データベースに音声・動画のコーディングが見つかりません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8728
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:487
-#, fuzzy
 msgid "Add"
-msgstr "追加する"
+msgstr "追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8737
-#, fuzzy
 msgid "Co-occurrences"
-msgstr "コオククルレンス"
+msgstr "共起するコード"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8747
 #, fuzzy
