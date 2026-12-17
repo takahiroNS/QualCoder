@@ -6637,22 +6637,21 @@ msgid "Project exported"
 msgstr "プロジェクトのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2192
-#, fuzzy
 msgid "Codebook has been exported to "
-msgstr "コードブックをエクスポート"
+msgstr "コードブックのエクスポート先: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2198
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:2199
 msgid "Codebook NOT exported"
-msgstr "コードブックはエクスポートされない"
+msgstr "コードブックをエクスポートできませんでした"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:3121
 msgid "A/V Media not found"
-msgstr "オーディオ/ビデオメディアが見つかりません"
+msgstr "音声・動画ファイルが見つかりません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:3124
 msgid "VLC not installed, final end character timepoint will be inaccurate"
-msgstr "VLCがインストールされていない場合、最終的な終了文字のタイムポイントが不正確になります。"
+msgstr "VLCがインストールされていないため、文字起こしの末尾に対応する再生時刻が不正確になります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/refi.py:3125
 msgid "VLC not found"
