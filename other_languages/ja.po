@@ -7373,68 +7373,63 @@ msgid "Save HTML File"
 msgstr "HTMLファイルの保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1278
-#, fuzzy
 msgid "html folder creation error "
-msgstr "htmlフォルダ作成エラー"
+msgstr "HTMLフォルダの作成エラー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1279
 msgid "Folder creation"
-msgstr "フォルダ作成"
+msgstr "フォルダの作成"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1279
-#, fuzzy
 msgid "error "
-msgstr "エラー"
+msgstr "エラー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1285
 msgid "html file reading error:"
-msgstr "htmlファイル読み込みエラー："
+msgstr "HTMLファイルの読み込みエラー:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1348
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_exact_matches.py:615
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_relations.py:869
-#, fuzzy
 msgid "Report exported to: "
-msgstr "エクスポートされたレポート:"
+msgstr "レポートのエクスポート先: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1350
 msgid "Media folder:"
-msgstr "メディアフォルダー："
+msgstr "メディアフォルダ:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1400
-#, fuzzy
 msgid ""
 "Codebook with memos\n"
 "=================\n"
 msgstr ""
-"メモとコードブック\n"
-"================================================================================================================================================================================================================================================================"
+"コードブック（メモ付き）\n"
+"=================\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1452
 msgid "No files selected for annotations"
-msgstr "注釈用に選択されたファイルがない"
+msgstr "注釈を検索するファイルが選択されていません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1483
 msgid "Annotation search parameters"
-msgstr "注釈検索パラメータ"
+msgstr "注釈の検索条件"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1485
 msgid "Coder: All coders"
-msgstr "コーダー すべてのコーダー"
+msgstr "コーダー: すべてのコーダー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1489
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1659
-#, fuzzy
 msgid "Search text: "
-msgstr "テキスト検索:"
+msgstr "検索文字列: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1490
 msgid "Files:"
-msgstr "ファイル："
+msgstr "ファイル:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1501
 msgid "DATE:"
-msgstr "日付："
+msgstr "日付:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1503
 msgid "TEXT"
@@ -7447,60 +7442,59 @@ msgstr "注釈"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1578
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_exact_matches.py:317
 msgid "No codes have been selected."
-msgstr "コードが選択されていない。"
+msgstr "コードが選択されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1582
 msgid "No files, cases found."
-msgstr "ファイル、ケースが見つかりません。"
+msgstr "ファイルもケースも選択されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1583
 msgid "Nothing selected"
-msgstr "なし"
+msgstr "選択なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1587
 msgid "Searching"
-msgstr "検索"
+msgstr "検索中"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1605
 msgid "Only memos shown. Coded data not shown."
-msgstr "メモのみ表示。コード化されたデータは表示されない。"
+msgstr "メモのみを表示しています。コーディング済みのデータは表示されません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1607
 msgid "Coded memos shown if available. Coded data not shown."
-msgstr "コード化されたメモがあれば表示。コード化されたデータは表示されない。"
+msgstr "コーディングのメモがある場合は、そのメモのみを表示します。コーディング済みのデータは表示されません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1608
 msgid "Search parameters"
-msgstr "検索パラメータ"
+msgstr "検索条件"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1611
 msgid "Coding by: All coders"
-msgstr "コーディング すべてのコーダー"
+msgstr "コーダー: すべてのコーダー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1613
-#, fuzzy
 msgid "Coding by: "
-msgstr "コーディング"
+msgstr "コーダー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1614
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1620
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:3902
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_relations.py:263
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_relations.py:264
-#, fuzzy
 msgid "Codes: "
-msgstr "コード:"
+msgstr "コード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:1652
-#, fuzzy
 msgid ""
 "\n"
 "Cases:\n"
-msgstr "ケース:"
+msgstr ""
+"\n"
+"ケース:\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:2084
 msgid "Text code statistics:"
-msgstr "テキストコードの統計："
+msgstr "テキストのコーディング統計:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:2087
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:2169
