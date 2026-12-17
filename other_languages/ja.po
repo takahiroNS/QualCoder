@@ -7959,11 +7959,10 @@ msgstr "共起する箇所を追加"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7732
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8777
 msgid "Bold toggle"
-msgstr "ボールド・トグル"
+msgstr "太字の切り替え"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2900
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8780
-#, fuzzy
 msgid "Font size"
 msgstr "文字サイズ"
 
@@ -7973,88 +7972,76 @@ msgid "No co-ocurrences"
 msgstr "共起なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2931
-#, fuzzy
 msgid "The selected codes have no overlapping segments."
-msgstr "選択されたすべてのコードが正確に重なっている必要がある。"
+msgstr "選択したコード間で、コーディング箇所の重なりはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2944
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9141
-#, fuzzy
 msgid "No segments"
-msgstr "セグメントなし"
+msgstr "追加できる箇所なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2945
-#, fuzzy
 msgid "The co-occurring segments are already in the graph."
-msgstr "すべてのリンクされたカテゴリは、すでにグラフにあります。"
+msgstr "共起する箇所はすべてグラフに追加済みです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2947
-#, fuzzy
 msgid "Co-occurring segments"
-msgstr "共同配置コード"
+msgstr "共起する箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3005
-#, fuzzy
 msgid "Connect to"
-msgstr "つながる"
+msgstr "接続先"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3006
-#, fuzzy
 msgid "There is no unselected node to connect to."
-msgstr "接続する未選択のノードはありません。"
+msgstr "接続先として選択できるノードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3009
-#, fuzzy
 msgid "Connect selected items to"
-msgstr "選択した項目を接続して、"
+msgstr "選択した項目の接続先を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3565
 msgid "Select audio/video files"
-msgstr "オーディオ/ビデオファイルの選択"
+msgstr "音声・動画ファイルを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3606
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3680
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3743
 msgid "No coded segments for selection"
-msgstr "選択用のコード化されたセグメントがない"
+msgstr "選択できるコーディング済みの箇所がありません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3608
 msgid "Select coded segment"
-msgstr "コード化されたセグメントを選択"
+msgstr "コーディング済みの区間を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3637
 msgid "Select image files"
-msgstr "画像ファイルの選択"
+msgstr "画像ファイルを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3674
-#, fuzzy
 msgid " width"
-msgstr "アクセス"
+msgstr " 幅:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3682
 msgid "Select coded area"
-msgstr "コード化されたエリアを選択"
+msgstr "コーディング済みの領域を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3711
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1450
-#, fuzzy
 msgid "No text files in this project."
-msgstr "このプロジェクトではテキストファイルはありません。"
+msgstr "このプロジェクトにはテキストファイルがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3713
-#, fuzzy
 msgid "Step 1/3: Select text files"
-msgstr "ステップ1/3:テキストファイルを選択します"
+msgstr "ステップ1/3：テキストファイルを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3720
-#, fuzzy
 msgid "Step 2/3: Select codes"
-msgstr "ステップ2/3:コードの選択"
+msgstr "ステップ2/3：コードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3745
-#, fuzzy
 msgid "Step 3/3: Select coded text segments"
-msgstr "ステップ3/3: コード化されたテキストセグメントを選択"
+msgstr "ステップ3/3：コーディング済みのテキスト箇所を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3839
 msgid "No memos"
@@ -8062,19 +8049,19 @@ msgstr "メモなし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3839
 msgid "No memos for selection"
-msgstr "選考メモなし"
+msgstr "選択できるメモがありません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3841
 msgid "Select coding memo"
-msgstr "コーディングメモを選択"
+msgstr "コーディングのメモを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3872
 msgid "Line start item"
-msgstr "行頭項目"
+msgstr "線の始点を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3892
 msgid "Line end item(s)"
-msgstr "行末項目"
+msgstr "線の終点を選択（複数選択可）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3947
 msgid "gray"
