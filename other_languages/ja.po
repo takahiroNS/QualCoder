@@ -7755,28 +7755,24 @@ msgid "Fit and Center View"
 msgstr "全体を画面に収めて中央に表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2845
-#, fuzzy
 msgid "Organize graph"
 msgstr "グラフの整理"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2846
 msgid "Refresh view"
-msgstr "ページを更新"
+msgstr "表示を更新"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2851
-#, fuzzy
 msgid "Display frequencies"
-msgstr "周波数の表示"
+msgstr "出現頻度を表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2890
-#, fuzzy
 msgid "Connect to..."
-msgstr "接続する..."
+msgstr "接続先を選択…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2896
-#, fuzzy
 msgid "Add co-occurring segments"
-msgstr "選択したコードをセグメントに追加"
+msgstr "共起する箇所を追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2899
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7199
@@ -7784,11 +7780,10 @@ msgstr "選択したコードをセグメントに追加"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:7732
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8777
 msgid "Bold toggle"
-msgstr "ボールド・トグル"
+msgstr "太字の切り替え"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2900
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:8780
-#, fuzzy
 msgid "Font size"
 msgstr "文字サイズ"
 
@@ -7798,40 +7793,33 @@ msgid "No co-ocurrences"
 msgstr "共起なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2931
-#, fuzzy
 msgid "The selected codes have no overlapping segments."
-msgstr "選択されたすべてのコードが正確に重なっている必要がある。"
+msgstr "選択したコード間で、コーディングされた箇所に重なりはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2944
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:9141
-#, fuzzy
 msgid "No segments"
-msgstr "セグメントなし"
+msgstr "該当箇所なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2945
-#, fuzzy
 msgid "The co-occurring segments are already in the graph."
-msgstr "すべてのリンクされたカテゴリは、すでにグラフにあります。"
+msgstr "共起する箇所は、グラフに追加済みです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:2947
-#, fuzzy
 msgid "Co-occurring segments"
-msgstr "共同配置コード"
+msgstr "共起する箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3005
-#, fuzzy
 msgid "Connect to"
-msgstr "つながる"
+msgstr "接続先"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3006
-#, fuzzy
 msgid "There is no unselected node to connect to."
-msgstr "接続する未選択のノードはありません。"
+msgstr "接続先にできる未選択のノードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3009
-#, fuzzy
 msgid "Connect selected items to"
-msgstr "選択した項目を接続して、"
+msgstr "選択した項目の接続先"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph.py:3565
 msgid "Select audio/video files"
