@@ -11443,57 +11443,54 @@ msgid ""
 msgstr "\nファイルが空でないか確認してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:555
-#, fuzzy
 msgid "(unnamed category)"
-msgstr "(カテゴリー名無し)"
+msgstr "名前なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:556
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Creating category \"{name}\"..."
-msgstr "カテゴリ \"{name}\" を作成する..."
+msgstr "カテゴリー「{name}」を作成中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:560
-#, fuzzy
 msgid "(unnamed code)"
-msgstr "(非名称コード)"
+msgstr "名前なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:561
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Creating code \"{name}\"..."
-msgstr "コードの作成 \"{name}\"..."
+msgstr "コード「{name}」を作成中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:570
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:579
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:646
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:656
-#, fuzzy
 msgid "Document"
-msgstr "ドキュメント"
+msgstr "文書ファイル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:571
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Creating text coding for code \"{code}\" in document \"{document}\"..."
-msgstr "ドキュメント \"{document}\" のコード \"{code}\" のテキストコーディングを作成する..."
+msgstr "文書ファイル「{document}」のテキストにコード「{code}」を付与中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:580
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Creating annotation in document \"{name}\"..."
-msgstr "ドキュメントの更新 \"{name}\"..."
+msgstr "文書ファイル「{name}」に注釈を追加中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:584
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Updating annotation #{anid}..."
-msgstr "テキストのコーディングの更新 #{ctid}..."
+msgstr "注釈 #{anid} を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:585
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Deleting annotation #{anid}..."
-msgstr "テキストのコーディングを削除 #{ctid}..."
+msgstr "注釈 #{anid} を削除中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:592
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing impact of deleting category \"{name}\"..."
-msgstr "削除カテゴリ \"{name}\"の影響を確認する..."
+msgstr "カテゴリー「{name}」を削除した場合の影響を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:594
 #, fuzzy, python-brace-format
