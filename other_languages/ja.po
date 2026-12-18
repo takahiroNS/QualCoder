@@ -12675,14 +12675,13 @@ msgstr ""
 "研究者の再帰性（リフレクシビティ）と、テーマを生成する過程における研究者の能動的な役割を重視します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:277
-#, fuzzy
 msgid ""
 "Relations for Critical Discourse Analysis (Fairclough) and Foucauldian "
 "discourse analysis. Focus on how language constructs social reality, power "
 "relations, and subject positions."
 msgstr ""
-"クリティカル・ディスコース分析(Fairclough)とフォカルディアン・ディスコースの分析に関する関係。 "
-"社会的な現実、パワーリレーション、被写体の位置をいかに構築するかに焦点を当てます。"
+"批判的ディスコース分析（Fairclough）とフーコー派のディスコース分析のための関係です。"
+"言語が社会的現実、権力関係、主体の位置をどのように構築するかに焦点を当てます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:280
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:959
