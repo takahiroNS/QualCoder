@@ -12343,130 +12343,118 @@ msgstr "マージ元のコード："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:116
 msgid "No survey selected."
-msgstr "アンケートは選択されていない。"
+msgstr "質問紙ファイルが選択されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:145
 msgid "Select survey file"
-msgstr "調査ファイルの選択"
+msgstr "質問紙ファイルの選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:151
-#, fuzzy
 msgid "Survey not imported. Survey not a csv or xlsx file: "
-msgstr "輸入されない調査。 csv や xlsx ファイルではない調査:"
+msgstr "質問紙をインポートできませんでした。CSV形式またはXLSX形式のファイルを選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:208
 msgid "A column delimiter has not been set."
-msgstr "列の区切り文字が設定されていない。"
+msgstr "列の区切り文字が設定されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:250
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:255
 msgid "Survey not imported."
-msgstr "調査はインポートされていない。"
+msgstr "質問紙をインポートできませんでした： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:257
-#, fuzzy
 msgid "Importing from: "
-msgstr "輸入から:"
+msgstr "インポート元： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:312
 msgid ""
 "There are duplicated identifiers in the first column.\n"
 "File not imported"
-msgstr ""
-"最初の列に重複した識別子があります。\n"
-"ファイルがインポートされない"
+msgstr "1列目の識別子が重複しています。\nファイルをインポートできませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:315
 msgid "Survey file:"
-msgstr "調査ファイル："
+msgstr "質問紙ファイル："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:316
 msgid "Fields:"
-msgstr "フィールド："
+msgstr "フィールド数："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:331
 msgid "Attribute name error"
-msgstr "属性名エラー"
+msgstr "属性名のエラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:332
-#, fuzzy
 msgid "Survey Not Imported. Attribute duplicate name error: "
-msgstr "調査 インポートされていない。 重複した名前のエラー:"
+msgstr "属性名が重複しているため、質問紙をインポートできませんでした： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:343
 msgid ""
 "Number of fields does not match header\n"
 "Possible wrong quote format"
-msgstr ""
-"フィールド数がヘッダと一致しない\n"
-"引用符の形式が間違っている可能性がある"
+msgstr "フィールド数がヘッダーの項目数と一致しません。\n引用符の形式が正しくない可能性があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:345
-#, fuzzy
 msgid "Survey not loaded: "
-msgstr "調査は荷を積まれていません:"
+msgstr "質問紙を読み込めませんでした： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:346
 msgid "Survey not loaded"
-msgstr "アンケートが読み込まれません"
+msgstr "質問紙を読み込めませんでした"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:366
-#, fuzzy
 msgid "Inserting cases: "
-msgstr "インサート例:"
+msgstr "ケースを登録中： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:379
-#, fuzzy
 msgid ""
 " Duplicate case names, either in the file, or with existing project cases"
-msgstr "ケース名、ファイル内、または既存のプロジェクトケースで重複する"
+msgstr " 件のケース名がファイル内で重複しているか、プロジェクトに登録済みのケース名と重複しています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:380
 msgid "Duplicate case names warning"
-msgstr "ケース名の重複警告"
+msgstr "ケース名の重複に関する警告"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:381
-#, fuzzy
 msgid "Survey import warning: "
-msgstr "調査の輸入の警告:"
+msgstr "質問紙のインポートに関する警告： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:415
-#, fuzzy
 msgid "Inserting attributes to cases: "
-msgstr "ケースに属性をインサートする:"
+msgstr "ケースに属性を登録中： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:443
 msgid "Creating qualitative text file(s)"
-msgstr "定性的テキストファイルの作成"
+msgstr "質的データのテキストファイルを作成中"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:539
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:544
 msgid "Survey imported"
-msgstr "輸入調査"
+msgstr "質問紙をインポートしました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:540
 msgid "Survey imported."
-msgstr "輸入調査"
+msgstr "質問紙をインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:591
 msgid "Number of fields in row error."
-msgstr "行エラーのフィールド数。"
+msgstr "フィールド数が一致しない行があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:592
 msgid "Use another quote format OR another delimiter"
-msgstr "別の引用書式を使うか、別の区切り文字を使う"
+msgstr "引用符の形式または区切り文字を変更してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:606
 msgid "Change fieldname"
-msgstr "フィールド名の変更"
+msgstr "フィールド名を変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:609
 msgid "Change to Qualitative"
-msgstr "定性的に変更"
+msgstr "質的データに変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:612
 msgid "Change to Character"
-msgstr "キャラクターへの変更"
+msgstr "文字列型に変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:638
 msgid "Change field name"
@@ -12474,22 +12462,21 @@ msgstr "フィールド名の変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:638
 msgid "New name:"
-msgstr "新しい名前だ："
+msgstr "新しい名前："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:645
 msgid ""
 "Name must contain only letters and numbers or '_' and must not start with a "
 "number"
-msgstr "名前はアルファベットと数字、または'_'のみで構成され、数字で始まってはならない。"
+msgstr "名前には半角英数字、アンダースコア（_）、空白のみ使用できます。先頭に数字は使用できません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:646
 msgid "Field name invalid"
-msgstr "フィールド名が無効"
+msgstr "フィールド名が無効です"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:649
-#, fuzzy
 msgid " Already in use"
-msgstr "使用の既に"
+msgstr " は既に使用されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:650
 msgid "Field name invalid."
