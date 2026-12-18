@@ -12057,108 +12057,90 @@ msgstr "カテゴリーに新しいコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:297
 msgid "Add a new category to category"
-msgstr "カテゴリーに新しいカテゴリーを追加する"
+msgstr "新しいサブカテゴリーを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:298
-#, fuzzy
 msgid "Create new code"
-msgstr "新しいコードを作成する"
+msgstr "新しいコードを作成"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:299
-#, fuzzy
 msgid "Create new category"
-msgstr "新しいカテゴリを作成する"
+msgstr "新しいカテゴリーを作成"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:302
-#, fuzzy
 msgid "Add a new sub-code to code"
-msgstr "コードに新しいサブコードを追加"
+msgstr "新しいサブコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:305
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:309
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1038
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/reports.py:1639
 msgid "Expand or collapse branch"
-msgstr "ブランチを展開または折りたたむ"
+msgstr "下位項目の展開・折りたたみ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:310
-#, fuzzy
 msgid "Modify"
-msgstr "変更する"
+msgstr "変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:311
-#, fuzzy
 msgid "Rename F2"
-msgstr "名称 F2"
+msgstr "名前を変更（F2）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:312
-#, fuzzy
 msgid "View or edit memo F3"
-msgstr "memo F3の表示または編集"
+msgstr "メモの表示・編集（F3）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:316
-#, fuzzy
 msgid "Merge category into category F8"
-msgstr "カテゴリにカテゴリをマージ F8"
+msgstr "別のカテゴリーにマージ（F8）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:317
-#, fuzzy
 msgid "Move category under category F6"
-msgstr "カテゴリの下にカテゴリを移動する F6"
+msgstr "別のカテゴリーの下に移動（F6）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:320
-#, fuzzy
 msgid "Delete DEL"
-msgstr "DELの削除"
+msgstr "削除（DEL）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:324
-#, fuzzy
 msgid "Delete category branch DEL"
-msgstr "カテゴリブランチDELを削除します"
+msgstr "カテゴリーとすべての下位項目を削除（DEL）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:331
-#, fuzzy
 msgid "Change code color F5"
-msgstr "コードの色を変更 F5"
+msgstr "コードの色を変更（F5）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:334
-#, fuzzy
 msgid "Move code to F6"
-msgstr "コードを F6 に移動する"
+msgstr "コードを移動（F6）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:335
-#, fuzzy
 msgid "Move multiple codes F7"
-msgstr "複数のコードを移動する F7"
+msgstr "複数のコードを移動（F7）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:336
-#, fuzzy
 msgid "Merge code into code F8"
-msgstr "コードをコードにマージする F8"
+msgstr "別のコードにマージ（F8）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:339
-#, fuzzy
 msgid "Find code"
-msgstr "コードを探す"
+msgstr "コードを検索"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:343
-#, fuzzy
 msgid "Filter"
 msgstr "フィルター"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:351
-#, fuzzy
 msgid "Sort ascending F11"
-msgstr "並べ替え F11"
+msgstr "昇順に並べ替え（F11）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:352
-#, fuzzy
 msgid "Sort descending F12"
-msgstr "ソート降下 F12"
+msgstr "降順に並べ替え（F12）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:353
 msgid "Sort category then code ascending"
-msgstr "カテゴリー、コードを昇順に並べる"
+msgstr "カテゴリーを先に表示し、それぞれ昇順に並べ替え"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:569
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1369
