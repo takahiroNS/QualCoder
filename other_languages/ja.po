@@ -11569,46 +11569,40 @@ msgid "Add fields to reference"
 msgstr "文献に項目を追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:789
-#, fuzzy
 msgid "References exported: "
-msgstr "輸入される参照:"
+msgstr "文献をエクスポートしました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:790
-#, fuzzy
 msgid "References exported"
-msgstr "輸入される参照:"
+msgstr "文献のエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:803
-#, fuzzy
 msgid "Import references from:"
-msgstr "輸入の参照から:"
+msgstr "文献のインポート元を選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:806
-#, fuzzy
 msgid "RIS, TXT or PubMed NBIB file"
-msgstr "RIS、TXT、PubMed NBIBファイル"
+msgstr "RIS、TXT、またはPubMed NBIB形式のファイル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:807
-#, fuzzy
 msgid "Zotero"
-msgstr "ゾテロ"
+msgstr "Zotero"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:808
-#, fuzzy
 msgid "Local Zotero install (experimental)"
-msgstr "ローカルZoteroインストール(実験)"
+msgstr "このコンピューターにインストールされているZotero（試験的機能）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:1275
 msgid "Reference edited."
-msgstr "参考編集"
+msgstr "文献を編集しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:1289
 msgid "Delete this reference."
-msgstr "このリファレンスを削除する。"
+msgstr "この文献を削除しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:1314
 msgid "Reference deleted."
-msgstr "参考文献は削除された。"
+msgstr "文献を削除しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:79
 #, fuzzy
