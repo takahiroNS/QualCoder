@@ -11694,150 +11694,125 @@ msgid "Overlaps exported"
 msgstr "コーディングの重なりのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:166
-#, fuzzy
 msgid ""
 "F4 play/pause  F3 rewind 5s  F5 forward 5s | Ctrl+T timestamp  Ctrl+N new "
 "speaker  Ctrl+1-8 speaker  Alt+Enter next speaker"
-msgstr ""
-"文字起こしエリア: Ctrl+T (タイムスタンプの挿入) Ctrl+N (新しい話者) Ctrl+1-8 (話者の選択) Ctrl+D (話者の削除)"
+msgstr "F4 再生/一時停止  F3 5秒戻る  F5 5秒進む | Ctrl+T タイムスタンプ挿入  Ctrl+N 発言者追加  Ctrl+1〜8 発言者挿入  Alt+Enter 次の発言者を挿入"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:167
-#, fuzzy
 msgid "It is best to edit text before ANY coding has been applied."
-msgstr "ANY コーディングが適用される前にテキストを編集するのが最善です。"
+msgstr "コーディングを始める前に、テキストの編集を済ませておくことをお勧めします。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:169
-#, fuzzy
 msgid ""
 "Avoid selecting sections of text with a combination of not underlined (not "
 "coded) and underlined (coded)."
-msgstr "インライン化されていない(コード化されていない)と下線(コード化されていない)の組み合わせでテキストのセクションを選択しないでください。"
+msgstr "下線のない箇所（未コーディング）と下線のある箇所（コーディング済み）をまたいでテキストを選択しないでください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:171
-#, fuzzy
 msgid ""
 "Positions of the underlying codes / annotations / case-assigned may be "
 "incorrect if text is typed over or deleted."
-msgstr "テキストが入力または削除されている場合は、アンダーリングコード/アノテーション/ケースアサインのポジションが間違っている可能性があります。"
+msgstr "テキストを上書きまたは削除すると、コードや注釈、ケースの割り当て位置がずれる場合があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:172
-#, fuzzy
 msgid "Auto-save: Text changes are automatically saved every 20 seconds."
-msgstr "自動保存: 20秒ごとにテキスト変更が自動的に保存されます。"
+msgstr "自動保存：テキストの変更は20秒ごとに保存されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:272
-#, fuzzy
 msgid "Add speaker (Ctrl+N)"
-msgstr "スピーカーの追加(Ctrl+N)"
+msgstr "発言者を追加（Ctrl+N）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:275
-#, fuzzy
 msgid "Remove speaker (Ctrl+D)"
-msgstr "スピーカーを削除(Ctrl+D)"
+msgstr "発言者を削除（Ctrl+D）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:688
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:701
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:710
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:726
-#, fuzzy
 msgid "Load transcription"
-msgstr "転写なし"
+msgstr "文字起こしの読み込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:723
-#, fuzzy
 msgid "Replace the current transcription with the loaded file?"
-msgstr "読み込まれたファイルで現在のトランスクリプションを置換しますか?"
+msgstr "現在の文字起こしを、読み込んだファイルの内容で置き換えますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:725
-#, fuzzy
 msgid "Replacing it may shift or remove existing codings and annotations."
-msgstr "それを置き換えると、既存のコーディングや注釈をシフトまたは削除することができます。"
+msgstr "置き換えると、既存のコーディングや注釈の位置がずれたり、削除されたりする場合があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:826
-#, fuzzy
 msgid "Not saved"
-msgstr "保存しない"
+msgstr "スクリーンショットを保存できませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:853
-#, fuzzy
 msgid "Loop selection"
-msgstr "選択なし"
+msgstr "選択範囲をループ再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:856
-#, fuzzy
 msgid "Play from here"
-msgstr "詳しくはこちら"
+msgstr "ここから再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:857
-#, fuzzy
 msgid "Insert timestamp here"
-msgstr "フォーマットのインサートタイムスタンプ"
+msgstr "ここにタイムスタンプを挿入"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:860
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:893
-#, fuzzy
 msgid "Stop segment playback"
-msgstr "セグメント再生を停止する"
+msgstr "区間の再生を停止"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:884
-#, fuzzy
 msgid "Insert timestamp (Ctrl+T)"
-msgstr "フォーマットのインサートタイムスタンプ"
+msgstr "タイムスタンプを挿入（Ctrl+T）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:890
-#, fuzzy
 msgid "Play selected segment"
-msgstr "セグメント削除"
+msgstr "選択した区間を再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:891
-#, fuzzy
 msgid "Loop selected segment"
-msgstr "セグメント削除"
+msgstr "選択した区間をループ再生"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1310
 msgid "Select name to delete"
-msgstr "削除する名前を選択"
+msgstr "削除する発言者を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1392
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/speakers.py:329
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/speakers.py:1572
-#, fuzzy
 msgid "Speakers"
-msgstr "スピーカー"
+msgstr "発言者"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1408
-#, fuzzy
 msgid "Double click inserts the speaker at the cursor."
-msgstr "ダブルクリックすると、スピーカーをカーソルでインサートします。"
+msgstr "ダブルクリックすると、カーソル位置に発言者名を挿入します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1410
-#, fuzzy
 msgid "Shortcut:"
-msgstr "メニューのショートカット"
+msgstr "ショートカット："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1411
-#, fuzzy
 msgid "Right click to edit."
-msgstr "右クリックで表示"
+msgstr "右クリックすると編集できます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1426
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1510
-#, fuzzy
 msgid "Edit speaker"
-msgstr "スピーカー"
+msgstr "発言者の編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1461
 msgid "Speaker name"
-msgstr "スピーカー名"
+msgstr "発言者名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1465
 msgid "Name:"
-msgstr "名称:"
+msgstr "名前："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:1474
-#, fuzzy
 msgid "Identifier:"
-msgstr "識別子の選択"
+msgstr "表記形式："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:118
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:136
