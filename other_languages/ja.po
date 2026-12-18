@@ -11136,36 +11136,35 @@ msgstr " 文字)。"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5575
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6131
 msgid "Delete Chat"
-msgstr "チャット削除"
+msgstr "チャットの削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5577
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Do you really want to delete {count} selected chats?"
-msgstr "{count}選択したチャットを削除したいですか?"
+msgstr "選択した{count}件のチャットを削除してもよろしいですか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5578
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6141
-#, fuzzy
 msgid "Delete Chats"
 msgstr "チャットの削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5610
 msgid "Send your question to the AI"
-msgstr "人工知能への質問を送る"
+msgstr "AIに質問を送信"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5616
 msgid "Cancel AI generation"
-msgstr "人工知能世代の中止"
+msgstr "AIの回答生成を中止"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5798
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5802
 msgid "Type:"
-msgstr "タイプ："
+msgstr "種類:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5798
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5802
 msgid "Summary:"
-msgstr "要約:"
+msgstr "概要:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5866
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:263
@@ -11174,11 +11173,11 @@ msgstr "ユーザー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5880
 msgid "Info:"
-msgstr "インフォメーション:"
+msgstr "情報:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5897
 msgid "Thinking..."
-msgstr "考え..."
+msgstr "思考中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5977
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6003
