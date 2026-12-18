@@ -10583,9 +10583,8 @@ msgstr ""
 "- [ヘルプ:AIセットアップ](qualcoder://help/2.3.-AI-Setup/)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av_waveform.py:36
-#, fuzzy
 msgid "-"
-msgstr "- - -"
+msgstr "-"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:44
 msgid "Select RQDA file"
@@ -10593,73 +10592,61 @@ msgstr "RQDAファイルを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:51
 msgid "Beginning import from RQDA"
-msgstr "RQDAからのインポート開始"
+msgstr "RQDAからのインポートを開始しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:54
-#, fuzzy
 msgid "Data imported from "
-msgstr "から輸入されるデータ"
+msgstr "次のファイルからデータをインポートしました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:55
 msgid "File categories are not imported from RQDA"
-msgstr "ファイルカテゴリがRQDAからインポートされない"
+msgstr "RQDAからはファイルカテゴリーをインポートできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:59
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/sonal_import.py:76
-#, fuzzy
 msgid "Data import unsuccessful from "
-msgstr "データのインポートから失敗"
+msgstr "次のファイルからのデータのインポートに失敗しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:123
-#, fuzzy
 msgid "Duplicate filename: "
-msgstr "重複ファイル名:"
+msgstr "重複するファイル名: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:123
-#, fuzzy
 msgid " --> Replaced with: "
-msgstr "-->-> 置換:"
+msgstr " → 変更後の名前: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:126
-#, fuzzy
 msgid " files imported"
-msgstr "輸入されたファイル"
+msgstr " 件のファイルをインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:135
-#, fuzzy
 msgid " annotations imported"
-msgstr "輸入されたアノテーション"
+msgstr " 件の注釈をインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:144
-#, fuzzy
 msgid " journals imported"
-msgstr "輸入された研究日誌"
+msgstr " 件の研究日誌をインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:155
-#, fuzzy
 msgid " cases imported"
-msgstr "輸入事例"
+msgstr " 件のケースをインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:167
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/sonal_import.py:271
-#, fuzzy
 msgid " code categories imported"
-msgstr "コードカテゴリ インポート"
+msgstr " 件のコードカテゴリーをインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:202
-#, fuzzy
 msgid " duplicated codings found and ignored"
-msgstr "重複したコーディングが見つかり、無視される"
+msgstr " 件のコーディングが重複していたため、スキップしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:216
-#, fuzzy
 msgid " codings imported from coding2 table"
-msgstr "コーディング2テーブルからインポートされた"
+msgstr " 件のコーディングをcoding2テーブルからインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:218
-#, fuzzy
 msgid " duplicated codings found and ignored from coding2 table"
-msgstr "重複したコーディングが見つかり、コーディング2テーブルから無視"
+msgstr " 件のコーディングがcoding2テーブルで重複していたため、スキップしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:238
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/sonal_import.py:323
