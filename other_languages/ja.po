@@ -11010,7 +11010,7 @@ msgid "Preparing coded segments..."
 msgstr "コードが付けられたデータを準備中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4425
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid ""
 "The selected coded material is too large for a meaningful first-pass code "
 "analysis in one bootstrap step. Only {loaded} of {total} coded segments "
@@ -11019,9 +11019,10 @@ msgid ""
 " still want to continue, send a follow-up message such as \"Analyze "
 "anyway\"."
 msgstr ""
-"選択したコードされた素材は、1つのブートストラップステップで意味のある最初のパスコード分析のために大きすぎます。 {total} "
-"のコードされたセグメントの {loaded} のみ ({coverage:.1f}%) は、文字の制限に達する前にロードできます。 "
-"コード、ファイル、ケース、属性、コーダでスコープを絞り込みます。 続行したい場合は、「とにかく分析」などのフォローアップメッセージを送ってください。"
+"選択したデータの量が多すぎるため、一度に十分なコード分析を行うことができません。"
+"文字数の上限により、コードが付けられたデータ全{total}件のうち、{loaded}件（{coverage:.1f}%）のみを読み込みました。"
+"コード、ファイル、ケース、属性、コーダーで分析対象を絞り込んでください。"
+"それでも分析を続ける場合は、「そのまま分析を続けてください」などのメッセージを送信してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4680
 #, fuzzy
