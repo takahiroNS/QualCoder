@@ -12144,135 +12144,113 @@ msgstr "カテゴリーを先に表示し、それぞれ昇順に並べ替え"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:569
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1369
-#, fuzzy
 msgid "Cannot move category"
-msgstr "カテゴリを移動することはできません"
+msgstr "カテゴリーを移動できません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:570
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1370
-#, fuzzy
 msgid "Cannot move a category under one of its own sub-categories."
-msgstr "独自のサブカテゴリのカテゴリを移動することはできません。"
+msgstr "カテゴリーを自身のサブカテゴリーの下に移動することはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:606
-#, fuzzy
 msgid "Cannot nest code"
-msgstr "ネストコードはできない"
+msgstr "コードを移動できません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:607
-#, fuzzy
 msgid "Cannot move a code under one of its own sub-codes."
-msgstr "独自のサブコードの下にコードを移動することはできません。"
+msgstr "コードを自身のサブコードの下に移動することはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:746
 msgid "Add new code"
-msgstr "新しいコードを追加する"
+msgstr "新しいコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:849
-#, fuzzy
 msgid "sub-codes will also be deleted."
-msgstr "サブコードも削除されます。"
+msgstr "件のサブコードも削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:850
-#, fuzzy
 msgid "Move the sub-codes first. If they are needed."
-msgstr "サブコードを最初に動かします。 必要な場合。"
+msgstr "残しておきたいサブコードは、削除する前に別の場所へ移動してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:886
-#, fuzzy
 msgid "Code(s) deleted: "
-msgstr "コード削除:"
+msgstr "コードを削除しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:958
-#, fuzzy
 msgid "Category branch"
-msgstr "カテゴリー ブランチ"
+msgstr "削除対象のカテゴリー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:959
-#, fuzzy
 msgid "All categories and codes under this category will also be deleted."
-msgstr "このカテゴリのカテゴリとコードはすべて削除されます。"
+msgstr "このカテゴリーに含まれるすべてのサブカテゴリーとコードも削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:960
-#, fuzzy
 msgid "All codings made with these codes across all files will be deleted."
-msgstr "すべてのファイルにこれらのコードで作られたすべてのコーディングは削除されます。"
+msgstr "すべてのファイルを対象に、これらのコードを使用したコーディングがすべて削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:961
-#, fuzzy
 msgid "Categories to delete"
-msgstr "削除するカテゴリ"
+msgstr "削除するカテゴリー数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:962
-#, fuzzy
 msgid "Codes to delete"
-msgstr "削除するコード"
+msgstr "削除するコード数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:963
-#, fuzzy
 msgid "Codings to delete"
-msgstr "削除するコーディング"
+msgstr "削除するコーディング件数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:964
-#, fuzzy
 msgid "Make a project backup first. This action cannot be undone."
-msgstr "プロジェクトバックアップを最初に作成します。 このアクションは元に戻すことができません。"
+msgstr "この操作は元に戻せません。削除する前にプロジェクトのバックアップを作成してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1027
-#, fuzzy
 msgid "Category branch deleted"
-msgstr "カテゴリ ブランチ 削除"
+msgstr "カテゴリーとすべての下位項目を削除しました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1028
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:95
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:96
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:225
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:253
-#, fuzzy
 msgid "Categories"
 msgstr "カテゴリー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1051
-#, fuzzy
 msgid "Memo for Code: "
-msgstr "コードのメモ:"
+msgstr "コードのメモ： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1076
-#, fuzzy
 msgid "Memo for Category: "
-msgstr "カテゴリーのメモ:"
+msgstr "カテゴリーのメモ： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1092
-#, fuzzy
 msgid "Memo for category: "
-msgstr "カテゴリのメモ:"
+msgstr "カテゴリーのメモ： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1114
 msgid "Rename code"
-msgstr "リネームコード"
+msgstr "コード名の変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1129
 msgid "Name in use"
-msgstr "使用中の名称"
+msgstr "名前の重複"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1129
-#, fuzzy
 msgid "is already in use"
-msgstr "使用の既に"
+msgstr "は既に使用されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1135
-#, fuzzy
 msgid "Code renamed from: "
-msgstr "コードの名前を変更:"
+msgstr "コード名を変更しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1149
 msgid "Rename category"
 msgstr "カテゴリー名の変更"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1161
-#, fuzzy
 msgid "Category renamed from: "
-msgstr "名称:"
+msgstr "カテゴリー名を変更しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1226
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1282
