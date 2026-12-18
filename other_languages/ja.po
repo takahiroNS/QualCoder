@@ -10667,24 +10667,21 @@ msgstr " 件のテキストとケースの関連付けをインポートしま�
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:616
 msgid "<your question>"
-msgstr "<ご質問"
+msgstr "<質問を入力>"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:895
-#, fuzzy
 msgid "Prompt category: "
-msgstr "プロンプトカテゴリ:"
+msgstr "プロンプトのフォルダ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:905
-#, fuzzy
 msgid "Prompt description: "
-msgstr "プロンプトの説明:"
+msgstr "プロンプトの説明: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:1014
-#, fuzzy
 msgid ""
 "Start a new chat with the AI Agent first with the \"New\" button on the "
 "left."
-msgstr "左側の「新規」ボタンでAIエージェントと新しいチャットを開始します。"
+msgstr "まず、左側の「新規」ボタンをクリックして、AIエージェントとのチャットを開始してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:1015
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2094
@@ -10707,34 +10704,28 @@ msgstr "左側の「新規」ボタンでAIエージェントと新しいチャ�
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:4118
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:4129
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:4133
-#, fuzzy
 msgid "AI Agent"
 msgstr "AIエージェント"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:1618
-#, fuzzy
 msgid "AI Permissions:"
-msgstr "AIの許可:"
+msgstr "AIのアクセス権:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2011
-#, fuzzy
 msgid "New Chat with the AI Agent"
-msgstr "AIエージェントの新しいチャット"
+msgstr "AIエージェントと新規チャット"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2012
-#, fuzzy
 msgid "Analyze your data together with an AI Agent."
-msgstr "データをAIエージェントとともに分析します。"
+msgstr "AIエージェントと一緒にデータを分析します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2016
-#, fuzzy
 msgid "New topic exploration"
-msgstr "新しいトピック探査"
+msgstr "新規トピック探索"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2017
-#, fuzzy
 msgid "Explore a free-search topic together with the AI agent."
-msgstr "人工知能エージェントとの無料検索トピックを一緒に探しましょう。"
+msgstr "AIエージェントと一緒に、フリー検索でトピックを探索します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2021
 #, fuzzy
