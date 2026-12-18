@@ -12659,12 +12659,11 @@ msgid ""
 msgstr "Mayring の質的内容分析における体系的な手順に基づき、演繹的・帰納的にカテゴリー体系を構築するための関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:271
-#, fuzzy
 msgid ""
 "Relations for articulating the structure of lived experience, following "
 "Moustakas' transcendental phenomenology and van Manen's hermeneutic "
 "phenomenology."
-msgstr "Moustakasの経常現象とヴァン・マネンの解釈現象を追って、生きた経験の構造を芸術化するための関係。"
+msgstr "Moustakas の超越論的現象学と van Manen の解釈学的現象学に基づき、生きられた経験の構造を明らかにするための関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:274
 #, fuzzy
