@@ -11493,54 +11493,52 @@ msgid "Reviewing impact of deleting category \"{name}\"..."
 msgstr "カテゴリー「{name}」を削除した場合の影響を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:594
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Moving category \"{name}\"..."
-msgstr "移動カテゴリ \"{name}\"..."
+msgstr "カテゴリー「{name}」を移動中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:595
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Deleting category \"{name}\"..."
-msgstr "カテゴリ \"{name}\"を削除..."
+msgstr "カテゴリー「{name}」を削除中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:602
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing impact of deleting code \"{name}\"..."
-msgstr "削除コード \"{name}\"の影響を確認する..."
+msgstr "コード「{name}」を削除した場合の影響を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:604
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Moving code \"{name}\"..."
-msgstr "移動コード \"{name}\"..."
+msgstr "コード「{name}」を移動中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:605
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Deleting code \"{name}\"..."
-msgstr "削除コード \"{name}\"..."
+msgstr "コード「{name}」を削除中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:609
-#, fuzzy
 msgid "Updating category \"error: missing category id\"..."
-msgstr "更新カテゴリ「エラー:カテゴリIDを欠落」..."
+msgstr "カテゴリーの更新エラー：カテゴリーIDが指定されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:613
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Updating category \"{name}\"..."
-msgstr "更新カテゴリ \"{name}\"..."
+msgstr "カテゴリー「{name}」を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:617
-#, fuzzy
 msgid "Updating code \"error: missing code id\"..."
-msgstr "更新コード \"error: 行方不明コード id\"..."
+msgstr "コードの更新エラー：コードIDが指定されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:621
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Updating code \"{name}\"..."
-msgstr "更新コード \"{name}\"..."
+msgstr "コード「{name}」を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:624
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Updating text coding #{ctid}..."
-msgstr "テキストのコーディングの更新 #{ctid}..."
+msgstr "テキストのコーディング #{ctid} を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:627
 #, fuzzy, python-brace-format
