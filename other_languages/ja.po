@@ -11065,31 +11065,30 @@ msgstr ""
 "この情報は、AIに送信されるすべてのプロンプトに含まれるため、研究内容に即した回答が得られやすくなります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4817
-#, fuzzy
 msgid "Exploring the free topic \"{}\" in the data."
-msgstr "データの「{}」の無料トピックを探ります。"
+msgstr "フリー検索で、データ内のトピック「{}」を探索します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4879
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9249
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9442
 msgid "Chat has been canceled by the user."
-msgstr "チャットはユーザーによってキャンセルされました。"
+msgstr "ユーザーがチャットを中止しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4884
 msgid "Sorry, the AI could could not find any data related to \""
-msgstr "申し訳ありませんが、AIは「」に関連するデータを見つけることができませんでした。"
+msgstr "次のトピックに関連するデータが見つかりませんでした: \""
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4891
 msgid "Found related data. Analyzing the most relevant segments closer."
-msgstr "関連データを発見。最も関連性の高いセグメントを詳しく分析"
+msgstr "関連するデータが見つかりました。最も関連性の高い箇所を詳しく分析します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4961
 msgid "Analyze more data..."
-msgstr "より多くのデータを分析する"
+msgstr "追加のデータを分析…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4986
 msgid "Error: There is no more data to analyze."
-msgstr "エラー：分析するデータがなくなりました。"
+msgstr "エラー：これ以上分析できるデータはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4991
 msgid "Expanding the analysis with more data."
