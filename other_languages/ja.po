@@ -11232,61 +11232,56 @@ msgid "Loaded prompt: {name}"
 msgstr "読み込んだプロンプト: {name}"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6965
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Loaded prompts: {names}"
-msgstr "ロードされたプロンプト: {names}"
+msgstr "読み込んだプロンプト: {names}"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7193
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7314
-#, fuzzy
 msgid "Invalid MCP response."
-msgstr "無効な MCP 応答。"
+msgstr "MCPの応答が無効です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7206
-#, fuzzy
 msgid "Unknown MCP error."
-msgstr "不明なMCPエラー。"
+msgstr "原因不明のMCPエラーが発生しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7240
-#, fuzzy
 msgid "Tool execution failed."
-msgstr "ツールの実行が失敗しました。"
+msgstr "ツールの実行に失敗しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7709
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7778
-#, fuzzy
 msgid "Internal step"
-msgstr "内部ステップ"
+msgstr "内部処理"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7712
-#, python-brace-format, fuzzy
+#, python-brace-format
 msgid ""
 "{step} has reached QualCoder's time limit. Do you want to stop the "
 "reflection and generate a provisional answer from the results collected so "
 "far?"
-msgstr "{step} が QualCoder の時刻制限に達しました。 ここまで収集した結果から反射を止めて暫定的な回答を生成したいですか?"
+msgstr "{step}がQualCoderの制限時間に達しました。自己評価を中止し、これまでに得られた結果をもとに暫定的な回答を生成しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7716
-#, python-brace-format, fuzzy
+#, python-brace-format
 msgid ""
 "{step} has reached QualCoder's time limit. Do you want to abort the AI "
 "process?"
-msgstr "{step} が QualCoder の時刻制限に達しました。 AIプロセスを中止したいですか?"
+msgstr "{step}がQualCoderの制限時間に達しました。AIの処理を中止しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7765
-#, fuzzy
 msgid "Analyzing..."
-msgstr "考え..."
+msgstr "分析中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7841
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "{step} is taking longer than expected..."
-msgstr "{step} は期待以上に時間がかかる..."
+msgstr "{step}に予想以上の時間がかかっています…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:7866
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "{step} is continuing at your request..."
-msgstr "{step} は期待以上に時間がかかる..."
+msgstr "ユーザーの指示により、{step}を続行しています…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8580
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8607
