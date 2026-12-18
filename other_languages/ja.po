@@ -11817,91 +11817,84 @@ msgstr "表記形式："
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:118
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:136
 msgid "Code frequency"
-msgstr "コード頻度"
+msgstr "コードの頻度"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:119
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:137
 msgid "Code by characters"
-msgstr "文字によるコード"
+msgstr "コード別の文字数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:120
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:138
 msgid "Code by image area"
-msgstr "画像領域別コード"
+msgstr "コード別の画像面積"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:121
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:139
 msgid "Code by audio/video segments"
-msgstr "オーディオ/ビデオセグメントによるコード"
+msgstr "コード別の音声・動画の合計時間"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:125
 msgid "Code frequency sunburst"
-msgstr "コード周波数サンバースト"
+msgstr "コードの頻度（サンバースト）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:126
 msgid "Code frequency treemap"
-msgstr "コード頻度ツリーマップ"
+msgstr "コードの頻度（ツリーマップ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:127
 msgid "Code by characters sunburst"
-msgstr "サンバースト"
+msgstr "コード別の文字数（サンバースト）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:128
 msgid "Code by characters treemap"
-msgstr "文字別コード・トレマップ"
+msgstr "コード別の文字数（ツリーマップ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:129
 msgid "Code by image area sunburst"
-msgstr "画像領域別コード サンバースト"
+msgstr "コード別の画像面積（サンバースト）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:130
 msgid "Code by image area treemap"
-msgstr "イメージ・エリア・トレマップによるコード"
+msgstr "コード別の画像面積（ツリーマップ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:131
 msgid "Code by A/V sunburst"
-msgstr "コード・バイ・オーディオ/ビデオ・サンバースト"
+msgstr "コード別の音声・動画の合計時間（サンバースト）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:132
 msgid "Code by A/V treemap"
-msgstr "コード・バイ・オーディオ/ビデオ・トレマップ"
+msgstr "コード別の音声・動画の合計時間（ツリーマップ）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:142
-#, fuzzy
 msgid "Files by codes"
-msgstr "コードによるファイル"
+msgstr "コードごとのファイル別内訳"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:143
-#, fuzzy
 msgid "Codes by files"
-msgstr "ファイルによるコード"
+msgstr "ファイルごとのコード別内訳"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:144
-#, fuzzy
 msgid "Cases by codes"
-msgstr "コードによるケース"
+msgstr "コードごとのケース別内訳"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:145
-#, fuzzy
 msgid "Codes by cases"
-msgstr "症例によるコード"
+msgstr "ケースごとのコード別内訳"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:154
 msgid "Word cloud made from coded text segments"
-msgstr "コード化されたテキストセグメントから作られたワードクラウド"
+msgstr "コーディングされたテキストからワードクラウドを作成"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:250
-#, fuzzy
 msgid "File filter"
-msgstr "ファイル フィルター"
+msgstr "ファイル名の絞り込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:271
-#, fuzzy
 msgid "Case filter"
-msgstr "ケースフィルタ"
+msgstr "ケース名の絞り込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:419
-#, fuzzy
 msgid "Select stopwords file"
 msgstr "ストップワードファイルの選択"
 
