@@ -11508,12 +11508,12 @@ msgstr ""
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:246
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:657
 msgid "Show value like"
-msgstr "のような値を表示する。"
+msgstr "指定した文字を含む値を表示…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:276
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:696
 msgid "Show value like:"
-msgstr "のような価値を示す："
+msgstr "値に含まれる文字列："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:344
 msgid "VLC not installed cannot play audio or video."
@@ -11524,26 +11524,25 @@ msgid "View AV error"
 msgstr "AVエラーの表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:422
-#, fuzzy
 msgid "Matches: "
-msgstr "マッチ:"
+msgstr "一致件数： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:423
 msgid "Files linked to references"
-msgstr "リファレンスにリンクされたファイル"
+msgstr "文献とファイルのリンク結果"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:431
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references_import.py:158
 msgid "Reference"
-msgstr "参考"
+msgstr "参考文献"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:431
 msgid "Year"
-msgstr "年"
+msgstr "出版年"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:431
 msgid "Authors"
-msgstr "著者紹介"
+msgstr "著者"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:432
 msgid "Journal or Publication Title"
@@ -11551,7 +11550,7 @@ msgstr "雑誌名または出版物名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:433
 msgid "Issue"
-msgstr "問題"
+msgstr "号"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:433
 msgid "Keywords"
@@ -11559,17 +11558,15 @@ msgstr "キーワード"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:662
 msgid "Copy to clipboard.  APA style"
-msgstr "クリップボードにコピーする  APAスタイル"
+msgstr "クリップボードにコピー（APA形式）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:664
-#, fuzzy
 msgid "Add fields"
-msgstr "子コードを追加する"
+msgstr "項目を追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:746
-#, fuzzy
 msgid "Add fields to reference"
-msgstr "参考文献を編集する"
+msgstr "文献に項目を追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:789
 #, fuzzy
