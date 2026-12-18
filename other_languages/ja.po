@@ -10981,40 +10981,33 @@ msgid "Coders: {}; "
 msgstr "コーダー: {}、"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4180
-#, fuzzy
 msgid "(no memo provided)"
-msgstr "(メモなし)"
+msgstr "(no memo provided)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4181
-#, fuzzy
 msgid "one selected code"
-msgstr "1つの選択したコード"
+msgstr "one selected code"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4183
-#, fuzzy
 msgid "{} selected codes"
-msgstr "{} 選択したコード"
+msgstr "{} selected codes"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4240
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4739
-#, fuzzy
 msgid "The selected code analysis prompt could not be loaded."
-msgstr "選択したコード解析プロンプトが読み込まれることができません。"
+msgstr "選択したコード分析のプロンプトを読み込めませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4251
-#, fuzzy
 msgid "No codes are available for this code analysis."
-msgstr "このコード解析ではコードが利用できません。"
+msgstr "分析対象となるコードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4294
-#, fuzzy
 msgid "Prepared the selected coded segments for analysis."
-msgstr "分析用に選択したコードセグメントを用意しました。"
+msgstr "選択したコードが付けられたデータを分析用に準備しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4405
-#, fuzzy
 msgid "Preparing coded segments..."
-msgstr "コードされたセグメントの準備..."
+msgstr "コードが付けられたデータを準備中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4425
 #, fuzzy, python-brace-format
