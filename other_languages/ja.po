@@ -11092,53 +11092,46 @@ msgstr "エラー：これ以上分析できるデータはありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4991
 msgid "Expanding the analysis with more data."
-msgstr "より多くのデータで分析を拡大する。"
+msgstr "データを追加して分析を続けます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5157
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5511
-#, fuzzy
 msgid "The selected text analysis prompt could not be loaded."
-msgstr "選択したテキスト分析プロンプトが読み込まれることができません。"
+msgstr "選択したテキスト分析のプロンプトを読み込めませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5159
-#, fuzzy
 msgid "No text passage is available for this text analysis."
-msgstr "このテキスト解析ではテキストパスは使用できません。"
+msgstr "分析対象となるテキストがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5181
-#, fuzzy
 msgid "Prepared the selected text passage for analysis."
-msgstr "分析のために選択したテキストパスを用意しました。"
+msgstr "選択したテキストを分析用に準備しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5240
-#, fuzzy
 msgid "Preparing selected text passage..."
-msgstr "選択したテキスト通路を準備する..."
+msgstr "選択したテキストを準備中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5490
-#, fuzzy
 msgid "Error during MCP-based text analysis bootstrap: "
-msgstr "MCP ベースのテキスト解析ブートストラップのエラー:"
+msgstr "MCPによるテキスト分析の初期処理でエラーが発生しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5520
 msgid ""
 "The text is too long to be analyzed in one go. Please select a shorter "
 "passage."
-msgstr "文章が長すぎて一度に分析できません。もっと短い文章を選んでください。"
+msgstr "選択したテキストが長すぎるため、一度に分析できません。選択範囲を短くしてください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5521
 msgid "AI text analysis"
-msgstr "人工知能によるテキスト分析"
+msgstr "AIテキスト分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5528
-#, fuzzy
 msgid "Analyzing text from "
-msgstr "テキストの分析"
+msgstr "次の文書ファイルのテキストを分析します: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5531
-#, fuzzy
 msgid " characters)."
-msgstr "文字)"
+msgstr " 文字)。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5575
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6131
