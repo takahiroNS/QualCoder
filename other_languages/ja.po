@@ -11605,64 +11605,56 @@ msgid "Reference deleted."
 msgstr "文献を削除しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:79
-#, fuzzy
 msgid "Coded files "
-msgstr "コードファイル"
+msgstr "コーディングされたファイル "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:81
-#, fuzzy
 msgid "Coded cases "
-msgstr "コードケース"
+msgstr "コーディングされたケース "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:83
-#, fuzzy
 msgid " of category: "
-msgstr "カテゴリ:"
+msgstr " ｜カテゴリー： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:115
-#, fuzzy
 msgid "Codes under category: "
-msgstr "カテゴリ内のコード:"
+msgstr "カテゴリー内のコード： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:117
 msgid "Left click on heading for coding in context"
-msgstr "見出しを左クリックすると、文脈に沿ったコーディングが可能"
+msgstr "見出しを左クリックすると、元のファイルでコーディング箇所を確認できます"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:118
 msgid "Right click on heading to unmark or to add codes"
-msgstr "見出しを右クリックしてマークを外すか、コードを追加する。"
+msgstr "見出しを右クリックすると、コードの解除や追加ができます"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:194
-#, fuzzy
 msgid "Coded images"
-msgstr "コードされた画像"
+msgstr "コーディングされた画像"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:237
-#, fuzzy
 msgid "Coded audio / video"
-msgstr "コードされたオーディオ/ビデオ"
+msgstr "コーディングされた音声・動画"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:405
-#, fuzzy
 msgid "Apply more codes to this segment"
-msgstr "このセグメントにより多くのコードを適用"
+msgstr "この箇所にコードを追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:406
 msgid "Remove code"
-msgstr "コードを削除する"
+msgstr "コードを解除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:409
 msgid "Remove important flag"
-msgstr "重要なフラグを外す"
+msgstr "重要フラグを外す"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:411
-#, fuzzy
 msgid "Add important flag"
-msgstr "重要なフラグを追加"
+msgstr "重要フラグを付ける"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:412
 msgid "Export to ODT file"
-msgstr "ODTファイルへのエクスポート"
+msgstr "ODTファイルにエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:481
 #, fuzzy
