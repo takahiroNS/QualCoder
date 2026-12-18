@@ -12666,12 +12666,13 @@ msgid ""
 msgstr "Moustakas の超越論的現象学と van Manen の解釈学的現象学に基づき、生きられた経験の構造を明らかにするための関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:274
-#, fuzzy
 msgid ""
 "Relations for reflexive thematic analysis following Braun & Clarke's six-"
 "phase approach. Emphasizes researcher reflexivity and the active role of the"
 " researcher in generating themes."
-msgstr "ブラウン&クラークの6相アプローチによる反射性テーマ分析のための関係。 研究者の反射とテーマを生成する研究者の積極的な役割を強調する。"
+msgstr ""
+"Braun & Clarke の6つのフェーズに基づくリフレクシブ・テーマ分析のための関係です。"
+"研究者の再帰性（リフレクシビティ）と、テーマを生成する過程における研究者の能動的な役割を重視します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:277
 #, fuzzy
