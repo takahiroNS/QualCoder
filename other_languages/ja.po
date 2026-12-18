@@ -11630,50 +11630,46 @@ msgid "Reviewing text segments for case \"{name}\"..."
 msgstr "ケース「{name}」に関連付けられたテキストを確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:705
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing case details for \"{name}\"..."
-msgstr "\"{name}\" のケース詳細を確認する..."
+msgstr "ケース「{name}」の詳細を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:712
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing coded text segments for \"{name}\"..."
-msgstr "\"{name}\" のコード化されたテキストセグメントを確認する..."
+msgstr "コード「{name}」が付けられたテキストを確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:715
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing annotation #{anid}..."
-msgstr "ケーステキストリンクの削除 #{id}..."
+msgstr "注釈 #{anid} を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:722
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing passages from \"{name}\"..."
-msgstr "\"{name}\" からの通路の見直し"
+msgstr "文書ファイル「{name}」のテキストを確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:724
-#, fuzzy
 msgid "Reviewing project material..."
-msgstr "プロジェクト材料のレビュー..."
+msgstr "プロジェクトのデータを確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:2400
-#, fuzzy
 msgid ""
 "Deleting this category removes the full subtree, including descendant "
 "categories, codes, and codings."
-msgstr "このカテゴリを削除すると、子孫のカテゴリ、コード、およびコーディングを含む全サブツリーを削除します。"
+msgstr "このカテゴリーを削除すると、その下にあるすべてのカテゴリー、コード、およびコーディングも削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:2405
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:2437
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Warning: {count} affected coding(s) are not owned by 'AI Agent'."
-msgstr "警告: {count} の影響を受けたコーディングは 'AI エージェント' が所有していません。"
+msgstr "警告：削除対象のコーディングのうち、{count}件は「AI Agent」以外の所有者によるものです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:2432
-#, fuzzy
 msgid ""
 "Deleting this code removes the full subcode tree, including descendant "
 "subcodes and all codings that use any code in the subtree."
-msgstr ""
-"このコードを削除すると、サブツリー内の任意のコードを使用する子孫サブコードとすべてのコーディングを含む、完全なサブコードツリーを削除します。"
+msgstr "このコードを削除すると、すべての下位コードと、このコードおよび下位コードを使用したすべてのコーディングも削除されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:246
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references.py:657
