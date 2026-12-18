@@ -10650,24 +10650,20 @@ msgstr " 件のコーディングがcoding2テーブルで重複していたた�
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:238
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/sonal_import.py:323
-#, fuzzy
 msgid " attribute types imported"
-msgstr "インポートされた属性タイプ"
+msgstr " 件の属性定義をインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:249
-#, fuzzy
 msgid " case attribute values imported"
-msgstr "case 属性値 インポート"
+msgstr " 件のケース属性値をインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:260
-#, fuzzy
 msgid " file attribute values imported"
-msgstr "file 属性値 インポート"
+msgstr " 件のファイル属性値をインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/rqda.py:271
-#, fuzzy
 msgid " case linked texts imported"
-msgstr "輸入される場合のリンクされたテキスト"
+msgstr " 件のテキストとケースの関連付けをインポートしました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:616
 msgid "<your question>"
