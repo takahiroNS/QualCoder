@@ -10776,9 +10776,8 @@ msgid "Code analysis"
 msgstr "コード分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2196
-#, fuzzy
 msgid "Code analysis (legacy)"
-msgstr "コード解析(レガシー)"
+msgstr "コード分析（旧形式）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2198
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5536
@@ -10786,31 +10785,26 @@ msgid "Text analysis"
 msgstr "テキスト分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2200
-#, fuzzy
 msgid "Text analysis (legacy)"
-msgstr "テキスト解析(レガシー)"
+msgstr "テキスト分析（旧形式）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2202
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4793
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4824
-#, fuzzy
 msgid "Topic exploration"
 msgstr "トピック探索"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2204
-#, fuzzy
 msgid "Topic exploration (legacy)"
-msgstr "トピック探査(レガシー)"
+msgstr "トピック探索（旧形式）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2208
-#, fuzzy
 msgid "New Agent Chat"
-msgstr "新しいエージェントチャット"
+msgstr "新規AIエージェントチャット"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2370
-#, fuzzy
 msgid "Please enter a chat title."
-msgstr "チャットタイトルを入力してください。"
+msgstr "チャットのタイトルを入力してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2512
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2536
@@ -10819,7 +10813,7 @@ msgstr "チャットタイトルを入力してください。"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4796
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5502
 msgid "No project open."
-msgstr "プロジェクトが開かれていない。"
+msgstr "プロジェクトが開かれていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2537
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2541
@@ -10832,7 +10826,7 @@ msgstr "プロジェクトが開かれていない。"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5503
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5507
 msgid "AI not enabled"
-msgstr "人工知能は使用不可"
+msgstr "AIが無効です"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2540
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4695
@@ -10840,7 +10834,7 @@ msgstr "人工知能は使用不可"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4800
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5506
 msgid "The AI is disabled. Go to \"AI > Setup Wizard\" first."
-msgstr "人工知能が無効になっています。まず「人工知能 > セットアップウィザード」に進んでください。"
+msgstr "AIは無効になっています。まず「AI > セットアップウィザード」を開いてください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2570
 #, fuzzy
