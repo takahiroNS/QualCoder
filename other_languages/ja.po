@@ -12643,14 +12643,14 @@ msgid "Discourse Analysis"
 msgstr "ディスコース分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:266
-#, fuzzy
 msgid ""
 "Relations derived from Strauss & Corbin's axial coding paradigm model. Used "
 "during open, axial, and selective coding to articulate the structure around "
 "a central phenomenon."
 msgstr ""
-"ストラウス&コルビンの軸コーディングパラダイムモデルから得られた関係。 "
-"中央現象のまわりの構造を連結するために開いた、軸および選択的なコーディングの間に使用される。"
+"Strauss & Corbin の軸足コーディングのパラダイムモデルに基づく関係です。"
+"オープン・コーディング、軸足コーディング、選択的コーディングの各段階で、"
+"中心となる現象を取り巻く構造を明確にするために使います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:269
 #, fuzzy
