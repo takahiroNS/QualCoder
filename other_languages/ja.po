@@ -11589,54 +11589,45 @@ msgid "Reviewing the list of text documents..."
 msgstr "文書ファイルの一覧を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:674
-#, fuzzy
 msgid "Reviewing the list of cases..."
-msgstr "ケースのリストを確認する..."
+msgstr "ケースの一覧を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:676
-#, fuzzy
 msgid "Reviewing text annotations..."
-msgstr "ケースのリストを確認する..."
+msgstr "テキストの注釈を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:678
-#, fuzzy
 msgid "Reviewing the current code structure..."
-msgstr "現在のコード構造を確認する..."
+msgstr "現在のコードの階層構造を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:680
-#, fuzzy
 msgid "Running semantic search in the project data..."
-msgstr "プロジェクトデータでセマンティック検索を実行..."
+msgstr "プロジェクト内のデータを対象にセマンティック検索を実行中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:682
-#, fuzzy
 msgid "Running keyword search in empirical data (BM25)..."
-msgstr "一時的なデータ(BM25)でキーワード検索を実行..."
+msgstr "収集したデータを対象にキーワード検索（BM25）を実行中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:684
-#, fuzzy
 msgid "Running keyword search in empirical data (Regex)..."
-msgstr "キーワード検索を空中データ(Regex)で実行する..."
+msgstr "収集したデータを対象にキーワード検索（正規表現）を実行中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:686
-#, fuzzy
 msgid "Reviewing available QualCoder help pages..."
-msgstr "利用可能なQualCoderヘルプページのレビュー..."
+msgstr "QualCoderのヘルプページの一覧を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:688
-#, fuzzy
 msgid "Searching the QualCoder help..."
-msgstr "QualCoderヘルプを検索..."
+msgstr "QualCoderのヘルプを検索中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:691
-#, fuzzy
 msgid "Reviewing a QualCoder help page..."
-msgstr "QualCoderヘルプページのレビュー..."
+msgstr "QualCoderのヘルプページを確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:698
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Reviewing text segments for case \"{name}\"..."
-msgstr "\"{name}\" の場合のテキストセグメントを確認する..."
+msgstr "ケース「{name}」に関連付けられたテキストを確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:705
 #, fuzzy, python-brace-format
