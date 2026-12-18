@@ -11384,75 +11384,63 @@ msgid "AI Prompt Library"
 msgstr "AIプロンプトライブラリ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:70
-#, fuzzy
 msgid ""
 "PDF files cannot be replaced: their stored text must match the text "
 "extracted from the pages. Use Manage Files > 'Extract pdf text to new file' "
 "to work with an editable copy."
-msgstr ""
-"PDFファイルは置換できません。保存されたテキストは、ページから抽出されたテキストと一致しなければなりません。 [ファイルの管理] > "
-"[PDFテキストを新しいファイルに抽出] を使用して、編集可能なコピーで動作します。"
+msgstr "PDFファイルは置換できません。保存されているテキストがPDFの各ページから抽出したテキストと一致している必要があるためです。テキストを編集するには、「管理 > ファイル」で「PDFのテキストを新しいファイルに抽出」を選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:83
-#, fuzzy
 msgid " New file name matches another existing file name"
-msgstr "新しいファイル名は別の既存のファイル名にマッチします"
+msgstr "同じ名前のファイルがすでに存在します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:99
-#, fuzzy
 msgid ""
 "Reload the other tabs.\n"
 "Check accuracy of codings and annotations.\n"
-msgstr ""
-"他のタブをリロードします。\n"
-"コーディングとアノテーションの正確さを確認してください。"
+msgstr "他のタブを再読み込みしてください。\nコーディングと注釈の位置が正しいか確認してください。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:100
 msgid ""
 "Function works by identifying the first matching text segment for each "
 "coding and annotation."
-msgstr "関数は、各コーディングと注釈に対して最初に一致するテキスト セグメントを識別することによって機能します。"
+msgstr "各コーディングと注釈の位置は、置換後のテキストで最初に一致した箇所に更新されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:102
-#, fuzzy
 msgid "File replaced"
-msgstr "置換ファイル"
+msgstr "ファイルを置換しました"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:131
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:156
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:183
-#, fuzzy
 msgid ""
 "\n"
 "Found "
-msgstr "新着情報"
+msgstr "\n同じテキストが見つかった箇所: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:131
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:156
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:183
 msgid " of "
-msgstr "の"
+msgstr " か所、対象テキスト: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:166
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:193
-#, fuzzy
 msgid ""
 "\n"
 "Deleted "
-msgstr "削除された"
+msgstr "\n一致するテキストが見つからず削除された項目: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:166
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:193
-#, fuzzy
 msgid " unmatched codings"
-msgstr "比類のないコーディング"
+msgstr " 件"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/text_file_replacement.py:339
-#, fuzzy
 msgid ""
 "\n"
 "Please check if the file is empty."
-msgstr "ファイルが空いているかご確認ください。"
+msgstr "\nファイルが空でないか確認してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:555
 #, fuzzy
