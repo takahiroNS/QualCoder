@@ -10927,68 +10927,58 @@ msgstr "AIが検索手順をスキップしたため、処理計画を立て直�
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3788
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8867
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9119
-#, fuzzy
 msgid "Internal replanning"
-msgstr "内部再計画"
+msgstr "内部処理の再計画"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3540
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8873
-#, fuzzy
 msgid "Internal replanning timed out. Please try again."
-msgstr "内部再計画はタイムアウトしました。 お問い合わせ"
+msgstr "内部処理の再計画中にタイムアウトしました。もう一度お試しください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3590
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8923
-#, fuzzy
 msgid ""
 "Error: The AI returned an inconsistent retrieval plan without executable "
 "steps. Please try again or choose a different model."
-msgstr "エラー:AIは、実行可能なステップなしで、一貫性のある検索計画を返しました。 別のモデルを選んでください。"
+msgstr "エラー：AIが生成した検索計画に矛盾があり、実行可能な手順が含まれていません。もう一度お試しいただくか、別のモデルを選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3700
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4496
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5306
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9030
-#, fuzzy
 msgid "Internal reflection"
-msgstr "内部反射"
+msgstr "AIによる自己評価"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3706
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4502
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5312
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9036
-#, fuzzy
 msgid "Internal reflection timed out; proceeding with the collected evidence."
-msgstr "内部反射タイムアウト; 収集された証拠に進む."
+msgstr "AIによる自己評価がタイムアウトしました。収集済みの根拠資料をもとに処理を続行します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3794
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9125
-#, fuzzy
 msgid "Internal replanning timed out; proceeding with the current results."
-msgstr "内部再計画時間外; 現在の結果に進みます。"
+msgstr "内部処理の再計画中にタイムアウトしました。現在の結果をもとに処理を続行します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3857
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4640
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5450
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9189
-#, fuzzy
 msgid "Preparing response..."
-msgstr "応答の準備..."
+msgstr "回答を準備中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3897
-#, fuzzy
 msgid "Error during MCP-based topic exploration bootstrap: "
-msgstr "MCP ベースのトピック探索ブートストラップのエラー:"
+msgstr "MCPによるトピック探索の初期処理でエラーが発生しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4070
-#, fuzzy
 msgid "Visible coders; "
-msgstr "可視コーダ;"
+msgstr "表示中のコーダー、"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4071
-#, fuzzy
 msgid "Coders: {}; "
-msgstr "コード: {};"
+msgstr "コーダー: {}、"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4180
 #, fuzzy
