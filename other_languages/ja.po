@@ -11060,8 +11060,9 @@ msgid ""
 "information will accompany every prompt sent to the AI, resulting in much "
 "more targeted results."
 msgstr ""
-"プロジェクト・メモ（メニュー「プロジェクト > プロジェクト・メモ」）を使って、プロ "
-"ジェクトの研究テーマ、質問、目的、収集した実証データについて簡単に説明することを強くお勧めします。この情報は、AIに送信されるすべてのプロンプトに添付され、より的を絞った結果をもたらします。"
+"プロジェクトメモ（メニュー「プロジェクト > プロジェクトメモ」）に、"
+"研究テーマ、リサーチクエスチョン、研究目的、収集したデータの概要を簡潔に記入しておくことを強くお勧めします。"
+"この情報は、AIに送信されるすべてのプロンプトに含まれるため、研究内容に即した回答が得られやすくなります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4817
 #, fuzzy
