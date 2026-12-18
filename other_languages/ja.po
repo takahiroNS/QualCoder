@@ -10728,51 +10728,43 @@ msgid "Explore a free-search topic together with the AI agent."
 msgstr "AIエージェントと一緒に、フリー検索でトピックを探索します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2021
-#, fuzzy
 msgid "New text analysis"
-msgstr "新しいテキスト解析"
+msgstr "新規テキスト分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2022
 msgid "Analyse a piece of text from your empirical data together with the AI."
-msgstr "人工知能を使って、経験的データからテキストの一部を分析します。"
+msgstr "収集したデータからテキストの一部を選び、AIと一緒に分析します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2026
-#, fuzzy
 msgid "New code analysis"
-msgstr "新しいコード解析"
+msgstr "新規コード分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2027
-#, fuzzy
 msgid ""
 "Analyze the data collected under a certain code together with the AI agent."
-msgstr "特定のコードで収集したデータをAIエージェントとともに分析します。"
+msgstr "特定のコードが付けられたデータを、AIエージェントと一緒に分析します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2100
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2156
-#, fuzzy
 msgid "Unknown AI Agent New-menu target: "
-msgstr "未知のAIエージェント新メニューターゲット:"
+msgstr "AIエージェントの「新規」メニューに次の項目はありません: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2123
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:795
-#, fuzzy
 msgid "Cannot open link: "
-msgstr "リンクを開くことができません。"
+msgstr "リンクを開けません: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2146
-#, fuzzy
 msgid ""
 "This menu is shown from the New button. Please use the New button at the "
 "bottom left."
-msgstr "こちらのメニューは、新しいボタンから表示されます。 左下にある「新規」ボタンをご利用ください。"
+msgstr "このメニューを表示するには、左下の「新規」ボタンをクリックしてください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2160
-#, fuzzy
 msgid "Unsupported AI Agent tab link target."
-msgstr "サポートされていないAIエージェントタブリンクターゲット。"
+msgstr "AIエージェントタブでは、このリンク先に対応していません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2192
-#, fuzzy
 msgid "AI Agent Chat"
 msgstr "AIエージェントチャット"
 
@@ -10780,9 +10772,8 @@ msgstr "AIエージェントチャット"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4716
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4746
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4754
-#, fuzzy
 msgid "Code analysis"
-msgstr "コード解析"
+msgstr "コード分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2196
 #, fuzzy
