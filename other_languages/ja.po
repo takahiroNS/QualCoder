@@ -11025,36 +11025,31 @@ msgstr ""
 "それでも分析を続ける場合は、「そのまま分析を続けてください」などのメッセージを送信してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4680
-#, fuzzy
 msgid "Error during MCP-based code analysis bootstrap: "
-msgstr "MCP ベースのコード解析ブートストラップのエラー:"
+msgstr "MCPによるコード分析の初期処理でエラーが発生しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4699
 msgid ""
 "We will now switch to the text coding workspace.\n"
 " There you can open a document, select a piece of text, right click on it and choose \"AI Text Analysis\" from the context menu."
-msgstr ""
-"ここでテキスト・コーディング・ワークスペースに切り替えます。\n"
-" そこでドキュメントを開き、テキストの一部を選択して右クリックし、コンテキストメニューから「AIテキスト分析」を選択します。"
+msgstr "テキストのコーディング画面に切り替えます。\n文書ファイルを開き、分析したいテキストを選択して右クリックし、メニューから「AIテキスト分析」を選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4745
 msgid ""
 "No codings found for this particuar combination of coder, document filter, "
 "and code."
-msgstr "この特定のコーダー、ドキュメントフィルター、およびコードの組み合わせに対応するコーディングは見つかりませんでした。"
+msgstr "指定したコーダー、文書ファイルの絞り込み条件、コードの組み合わせに該当するコーディングが見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4749
-#, fuzzy
 msgid "Analyzing the data coded as \"{}\" ({} matching segments in scope.)"
-msgstr "\"{}\" ({} スコープ内のマッチングセグメント) としてコードされたデータを分析します。"
+msgstr "「{}」のコードが付けられたデータを分析します（分析対象：{}件）。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4752
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4822
-#, fuzzy
 msgid ""
 "\n"
 "Material:"
-msgstr "材料:"
+msgstr "\n分析対象:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4758
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4828
