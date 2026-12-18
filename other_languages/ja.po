@@ -11899,14 +11899,12 @@ msgid "Select stopwords file"
 msgstr "ストップワードファイルの選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:543
-#, fuzzy
 msgid "Coders: all"
-msgstr "コードラー: すべて"
+msgstr "コーダー：すべて"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:618
-#, fuzzy
 msgid "Error loading stopwords or generating wordcloud: "
-msgstr "エラー読み込みの停止ワードまたはwordcloudを生成する:"
+msgstr "ストップワードの読み込みまたはワードクラウドの作成中にエラーが発生しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:623
 #, fuzzy
@@ -11914,13 +11912,12 @@ msgid "Select folder to save Wordcloud"
 msgstr "Wordcloudを保存するフォルダを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:637
-#, fuzzy
 msgid "Wordcloud saved successfully to:\n"
-msgstr "正常に保存されたWordcloud:"
+msgstr "ワードクラウドの保存先：\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:723
 msgid "Cumulative code count in cases by case"
-msgstr "ケースごとの累積コード数"
+msgstr "ケースごとのコーディング件数（コード別内訳）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:779
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:786
@@ -11936,7 +11933,6 @@ msgstr "ケースごとの累積コード数"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:96
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:225
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_models.py:253
-#, fuzzy
 msgid "Codes"
 msgstr "コード"
 
@@ -11948,28 +11944,25 @@ msgstr "コード"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:940
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1010
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1014
-#, fuzzy
 msgid "Counts"
-msgstr "カウント数"
+msgstr "件数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:805
 msgid "Cumulative code count in cases by code"
-msgstr "コードごとのケースの累積コード数"
+msgstr "コードごとのコーディング件数（ケース別内訳）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:887
-#, fuzzy
 msgid "Cumulative code count in files by code"
-msgstr "コードによるファイルの累積コード数"
+msgstr "コードごとのコーディング件数（ファイル別内訳）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:961
-#, fuzzy
 msgid "Cumulative code count in codes by file"
-msgstr "ファイルのコードの累積コード数"
+msgstr "ファイルごとのコーディング件数（コード別内訳）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1047
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1194
 msgid "Code count - text, images and Audio/Video"
-msgstr "コードカウント - テキスト、画像、オーディオ/ビデオ"
+msgstr "コーディング件数（テキスト・画像・音声・動画）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1079
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1108
@@ -11984,64 +11977,59 @@ msgstr "コードカウント - テキスト、画像、オーディオ/ビデ�
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1667
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1754
 msgid "Values"
-msgstr "価値観"
+msgstr "値"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1087
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1233
 msgid "Code text by character count"
-msgstr "文字数別のコードテキスト"
+msgstr "コード別の文字数"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1116
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1262
 msgid "Code volume by image area (pixels)"
-msgstr "画像面積（ピクセル）によるコード量"
+msgstr "コード別の画像面積（ピクセル）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1145
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1291
 msgid "Code volume by audio/video segments (milliseconds)"
-msgstr "オーディオ/ビデオセグメントごとのコードボリューム（ミリ秒）"
+msgstr "コード別の音声・動画の合計時間（ミリ秒）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1413
-#, fuzzy
 msgid " chart of counts of codes and categories"
-msgstr "コードとカテゴリのカウントのグラフ"
+msgstr " グラフ（コード・カテゴリー別のコーディング件数）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1514
-#, fuzzy
 msgid " chart of counts of coded text - total characters"
-msgstr "コードされたテキストのカウントのグラフ - 合計文字"
+msgstr " グラフ（コード・カテゴリー別の文字数）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1601
-#, fuzzy
 msgid " chart of coded image areas - pixels"
-msgstr "コードされた画像領域のグラフ - ピクセル"
+msgstr " グラフ（コード・カテゴリー別の画像面積、ピクセル）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1688
-#, fuzzy
 msgid " chart of coded audio/video segments - milliseconds"
-msgstr "コードされたオーディオ/ビデオセグメントのチャート - ミリ秒"
+msgstr " グラフ（コード・カテゴリー別の音声・動画の合計時間、ミリ秒）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1811
 msgid "Attribute bar chart"
-msgstr "属性棒グラフ"
+msgstr "属性の棒グラフ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1812
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1842
-#, fuzzy
 msgid " attribute: "
-msgstr "属性:"
+msgstr " 属性： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1841
 msgid "Attribute histogram"
-msgstr "属性ヒストグラム"
+msgstr "属性のヒストグラム"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1902
 msgid "Too many codes"
-msgstr "コードが多すぎる"
+msgstr "コードの表示件数の上限"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1902
 msgid "Too many codes for display. Restricted to 40"
-msgstr "表示コードが多すぎる。40個に制限"
+msgstr "表示できるコードは40件までです。先頭の40件を表示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1907
 msgid "Heatmap"
@@ -12049,19 +12037,19 @@ msgstr "ヒートマップ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1934
 msgid "Too many files"
-msgstr "ファイルが多すぎる"
+msgstr "ファイルの表示件数の上限"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1934
 msgid "Too many files for display. Restricted to 40"
-msgstr "ファイル数が多すぎて表示できません。40個に制限"
+msgstr "表示できるファイルは40件までです。先頭の40件を表示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1951
 msgid "Too many cases"
-msgstr "事例が多すぎる"
+msgstr "ケースの表示件数の上限"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_charts.py:1951
 msgid "Too many cases for display. Restricted to 40"
-msgstr "展示ケースが多すぎる 40台に制限"
+msgstr "表示できるケースは40件までです。先頭の40件を表示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:296
 msgid "Add new code to category"
