@@ -12623,27 +12623,22 @@ msgid "Field name invalid."
 msgstr "フィールド名が無効です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:258
-#, fuzzy
 msgid "Grounded Theory (Strauss & Corbin)"
-msgstr "地上理論(ストラウス&コルビン)"
+msgstr "グラウンデッド・セオリー（Strauss & Corbin）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:259
-#, fuzzy
 msgid "Qualitative Content Analysis (Mayring)"
-msgstr "定性コンテンツ解析(Mayring)"
+msgstr "質的内容分析（Mayring）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:260
-#, fuzzy
 msgid "Phenomenology (Moustakas / van Manen)"
-msgstr "現象学(Moustakas/ヴァン・マネン)"
+msgstr "現象学（Moustakas / van Manen）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:261
-#, fuzzy
 msgid "Thematic Analysis (Braun & Clarke)"
-msgstr "テーマ分析(ブラウン&クラーク)"
+msgstr "テーマ分析（Braun & Clarke）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:262
-#, fuzzy
 msgid "Discourse Analysis"
 msgstr "ディスコース分析"
 
