@@ -10879,59 +10879,49 @@ msgid "restricted material selection"
 msgstr "分析対象の絞り込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3109
-#, fuzzy
 msgid "{}; resulting document subset."
-msgstr "{}; ドキュメントのサブセットを取得します。"
+msgstr "{}（絞り込み後の文書ファイル）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3114
-#, fuzzy
 msgid "{}; documents ({}): {}"
-msgstr "{}; 文書 ({}): {}"
+msgstr "{}、文書ファイル（{}件）: {}"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3128
-#, fuzzy
 msgid "(no description provided)"
-msgstr "(説明なし)"
+msgstr "(no description provided)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3321
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:4813
-#, fuzzy
 msgid "The selected topic exploration prompt could not be loaded."
-msgstr "選択したトピックの調査プロンプトがロードできませんでした。"
+msgstr "選択したトピック探索のプロンプトを読み込めませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3343
-#, fuzzy
 msgid "Prepared the initial topic exploration evidence."
-msgstr "最初のトピックの調査証拠を準備しました。"
+msgstr "トピック探索に必要な初期資料を準備しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3429
-#, fuzzy
 msgid "Preparing topic exploration..."
-msgstr "トピックの調査の準備..."
+msgstr "トピック探索を準備中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3452
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8784
-#, fuzzy
 msgid "Working..."
-msgstr "働く..."
+msgstr "処理中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3460
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8792
-#, fuzzy
 msgid "Internal planning"
-msgstr "内部計画"
+msgstr "内部処理の計画"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3466
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8798
-#, fuzzy
 msgid "Internal planning timed out. Please try again."
-msgstr "内部計画はタイムアウトしました。 お問い合わせ"
+msgstr "内部処理の計画中にタイムアウトしました。もう一度お試しください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3514
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8847
-#, fuzzy
 msgid "The AI skipped the retrieval steps; retrying planning."
-msgstr "AI は、検索手順をスキップし、計画を再試行しました。"
+msgstr "AIが検索手順をスキップしたため、処理計画を立て直しています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3534
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3788
