@@ -11337,22 +11337,18 @@ msgid ""
 msgstr "AIの回答生成が途中で中断されました。途中まで生成された回答は保持されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9488
-#, fuzzy
 msgid "Error communicating with "
-msgstr "通信エラー"
+msgstr "次のAIモデルとの通信でエラーが発生しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9506
-#, fuzzy
 msgid "The AI response was interrupted before it was complete."
-msgstr "完了前にAI対応が中断されました。"
+msgstr "AIの回答生成が途中で中断されました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9515
-#, fuzzy
 msgid "Error while handling AI error callback: "
-msgstr "AI エラーコールバックを処理するときにエラー:"
+msgstr "AIのエラー通知を処理中にエラーが発生しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9560
-#, fuzzy
 msgid "Open prompt in library"
 msgstr "ライブラリでプロンプトを開く"
 
@@ -11361,32 +11357,29 @@ msgstr "ライブラリでプロンプトを開く"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9911
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9928
 msgid "Invalid source reference."
-msgstr "ソース参照が無効です。"
+msgstr "参照元が無効です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9837
 msgid "Error retrieving source text"
-msgstr "ソース・テキストの取得エラー"
+msgstr "参照元のテキストを取得できませんでした"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9840
 msgid ""
 "This expands the data basis for the analysis. However, be careful not to "
 "overdo it, as this can also dilute the focus of the analysis."
-msgstr "これにより、分析のためのデータ基盤が広がる。ただし、やり過ぎると分析の焦点が薄れてしまうので注意が必要だ。"
+msgstr "分析対象のデータを追加します。ただし、分析範囲を広げすぎると、分析の焦点がぼやける可能性があるため、注意してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9874
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9879
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9884
-#, fuzzy
 msgid "Invalid help reference."
-msgstr "無効なヘルプ参照。"
+msgstr "ヘルプの参照先が無効です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9954
-#, fuzzy
 msgid "The selected prompt could not be found in the prompt library."
-msgstr "選択したプロンプトはプロンプトライブラリに見つかりませんでした。"
+msgstr "選択したプロンプトがプロンプトライブラリに見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9955
-#, fuzzy
 msgid "AI Prompt Library"
 msgstr "AIプロンプトライブラリ"
 
