@@ -11291,60 +11291,50 @@ msgstr "ユーザーの指示により、{step}を続行しています…"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8627
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:8635
 msgid "(unknown reference)"
-msgstr "(参考文献不明)"
+msgstr "（参照元不明）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9228
-#, fuzzy
 msgid "Error during MCP-based AI agent chat: "
-msgstr "MCP ベースの AI エージェント チャット中のエラー:"
+msgstr "MCPによるAIエージェントチャットでエラーが発生しました: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9238
-#, fuzzy
 msgid "Error: Invalid result from MCP AI agent chat worker."
-msgstr "エラー: MCP AI エージェントのチャットワーカーからの無効な結果。"
+msgstr "エラー：MCPによるAIエージェントチャットで無効な結果が返されました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9301
-#, fuzzy
 msgid "Error: Invalid message stream from MCP AI agent chat worker."
-msgstr "エラー: MCP AI エージェントのチャットワーカーから無効なメッセージストリーム。"
+msgstr "エラー：MCPによるAIエージェントチャットで無効なメッセージストリームが返されました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9336
-#, fuzzy
 msgid "AI timeout"
-msgstr "AIタイムアウト"
+msgstr "AI処理のタイムアウト"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9419
-#, fuzzy
 msgid "Repairing invalid final answer format..."
-msgstr "無効な最終回答フォーマットの修復..."
+msgstr "最終回答の形式に問題があるため、修正しています…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9427
-#, fuzzy
 msgid ""
 "Error: The AI returned an internal control message instead of a final "
 "answer. Please try again."
-msgstr "エラー:AIは、最終的な回答の代わりに内部制御メッセージを返しました。 お問い合わせ"
+msgstr "エラー：AIが最終回答ではなく内部制御用のメッセージを返しました。もう一度お試しください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9432
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9438
-#, fuzzy
 msgid "Chat has been canceled by the user. The partial response was kept."
-msgstr "ユーザーがチャットをキャンセルしました。 部分的な反応が保たれました。"
+msgstr "ユーザーがチャットを中止しました。途中まで生成された回答は保持されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9444
 msgid ""
 "Error: The AI returned an empty result. This may indicate that the AI model "
 "is not available at the moment. Try again later or choose a different model."
-msgstr ""
-"エラー： "
-"人工知能が空の結果を返しました。これは、そのモデルが現在利用できないことを示している可能性があります。後で再試行するか、別のモデルを選択してください。"
+msgstr "エラー：AIからの回答が空でした。現在、このAIモデルを利用できない可能性があります。しばらくしてからもう一度お試しいただくか、別のモデルを選択してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9481
-#, fuzzy
 msgid ""
 "The AI response was interrupted before it was complete. The partial response"
 " was kept."
-msgstr "完了前にAI対応が中断されました。 部分的な反応が保たれました。"
+msgstr "AIの回答生成が途中で中断されました。途中まで生成された回答は保持されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:9488
 #, fuzzy
