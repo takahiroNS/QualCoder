@@ -11182,12 +11182,10 @@ msgstr "思考中…"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:5977
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6003
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6018
-#, fuzzy
 msgid "(source reference)"
-msgstr "(ソース参照)"
+msgstr "（参照元）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6130
-#, fuzzy
 msgid "Edit Title"
 msgstr "タイトルの編集"
 
@@ -11196,15 +11194,13 @@ msgstr "タイトルの編集"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6196
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6197
 msgid "Export Chat"
-msgstr "輸出チャット"
+msgstr "チャットのエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6160
-#, fuzzy
 msgid "Edit chat title"
-msgstr "チャットタイトルの編集"
+msgstr "チャットのタイトルの編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6160
-#, fuzzy
 msgid "Title:"
 msgstr "タイトル:"
 
@@ -11216,11 +11212,11 @@ msgstr "ファイルはすでに存在します。上書きしますか？"
 msgid ""
 "The AI is busy generating a response. Click on the button on the right to "
 "stop."
-msgstr "人工知能は応答生成に追われています。停止するには右のボタンをクリックしてください。"
+msgstr "AIが回答を生成しています。中止するには、右側のボタンをクリックしてください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6857
 msgid "AI busy"
-msgstr "忙しい人工知能"
+msgstr "AIが処理中です"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6878
 msgid "Please select a chat or create a new one."
@@ -11228,12 +11224,12 @@ msgstr "チャットを選択するか、新規チャットを作成してくだ
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6879
 msgid "Chat selection"
-msgstr "チャット選択"
+msgstr "チャットの選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6956
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Loaded prompt: {name}"
-msgstr "ロードされたプロンプト: {name}"
+msgstr "読み込んだプロンプト: {name}"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:6965
 #, fuzzy, python-brace-format
