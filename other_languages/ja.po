@@ -10837,56 +10837,46 @@ msgid "The AI is disabled. Go to \"AI > Setup Wizard\" first."
 msgstr "AIは無効になっています。まず「AI > セットアップウィザード」を開いてください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2570
-#, fuzzy
 msgid ""
 "The AI-readiness prompt \"Check-project-AI-readiness.md\" could not be "
 "found."
-msgstr "内部AIサポートプロンプト「 help.md」が見つかりませんでした。"
+msgstr "AIの利用準備状況を確認するプロンプト「Check-project-AI-readiness.md」が見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2574
-#, fuzzy
 msgid "Project AI readiness check"
-msgstr "プロジェクト作成"
+msgstr "プロジェクトのAI利用準備状況の確認"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2616
-#, fuzzy
 msgid "The internal AI support prompt \"_help.md\" could not be found."
-msgstr "内部AIサポートプロンプト「 help.md」が見つかりませんでした。"
+msgstr "内部のAIサポート用プロンプト「_help.md」が見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:2843
-#, fuzzy
 msgid "(empty prompt)"
-msgstr "(空のプロンプト)"
+msgstr "(empty prompt)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3092
-#, fuzzy
 msgid "Whole project corpus (no file, case, or attribute filters)."
-msgstr "全プロジェクトコルパス(ファイル、ケース、属性フィルタなし)"
+msgstr "プロジェクト内のすべてのデータ（ファイル・ケース・属性による絞り込みなし）。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3096
-#, fuzzy
 msgid "explicit file filter"
-msgstr "明示的なファイルフィルタ"
+msgstr "ファイルの個別指定"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3098
-#, fuzzy
 msgid "case(s): {}"
 msgstr "ケース: {}"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3100
-#, fuzzy
 msgid "case filter"
-msgstr "場合フィルター"
+msgstr "ケースによる絞り込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3102
-#, fuzzy
 msgid "attribute filter"
-msgstr "属性フィルタ"
+msgstr "属性による絞り込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3106
-#, fuzzy
 msgid "restricted material selection"
-msgstr "限られた材料の選択"
+msgstr "分析対象の絞り込み"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_chat.py:3109
 #, fuzzy
