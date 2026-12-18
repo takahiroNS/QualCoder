@@ -12254,111 +12254,92 @@ msgstr "カテゴリー名を変更しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1226
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1282
-#, fuzzy
 msgid "[CATEGORY]"
 msgstr "[カテゴリー]"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1234
-#, fuzzy
 msgid "Move code: Select blank or category or code"
-msgstr "コードの移動:空白かカテゴリかコードを選んで下さい"
+msgstr "コードの移動先を選択（空白は最上位）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1247
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1324
-#, fuzzy
 msgid "Cannot move code"
-msgstr "コードを移動することができません"
+msgstr "コードを移動できません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1248
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1325
-#, fuzzy
 msgid "Cannot move a code under itself or one of its own sub-codes."
-msgstr "独自のサブコードの下にコードを移動することはできません。"
+msgstr "コードを自身の下、または自身のサブコードの下に移動することはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1287
-#, fuzzy
 msgid "Move: Select multiple codes"
-msgstr "移動:複数のコードを選択"
+msgstr "移動するコードを複数選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1294
-#, fuzzy
 msgid "No codes selected"
-msgstr "選ばれるコード無し"
+msgstr "コードが選択されていません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1308
-#, fuzzy
 msgid "Move codes to:"
-msgstr "コードを移動:"
+msgstr "コードの移動先を選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1331
-#, fuzzy
 msgid "Code moved."
-msgstr "コードの移動。"
+msgstr "コードを移動しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1355
-#, fuzzy
 msgid "Move category: Select blank or category"
-msgstr "カテゴリの移動: 空白またはカテゴリを選択"
+msgstr "カテゴリーの移動先を選択（空白は最上位）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1364
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1374
-#, fuzzy
 msgid "Moved category: "
-msgstr "カテゴリの移動:"
+msgstr "カテゴリーを移動しました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1398
 msgid "Select blank or category"
-msgstr "空白またはカテゴリーを選択"
+msgstr "マージ先を選択（空白の場合はカテゴリーを削除し、下位項目を最上位に移動）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1420
-#, fuzzy
 msgid "Merged from category:"
-msgstr "カテゴリからマージ"
+msgstr "マージ元のカテゴリー："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1420
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1539
-#, fuzzy
 msgid "Merger date:"
-msgstr "マージコード:"
+msgstr "マージ日時："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1477
-#, fuzzy
 msgid "There is no other code to merge into."
-msgstr "結合する他のコードはありません。"
+msgstr "マージ先として選択できるコードがありません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1480
-#, fuzzy
 msgid "Select code to merge into"
-msgstr "コードを選択してマージする"
+msgstr "マージ先のコードを選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1515
-#, fuzzy
 msgid "Cannot merge code"
 msgstr "コードをマージできません"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1516
-#, fuzzy
 msgid "Cannot merge a code into itself or one of its own sub-codes."
-msgstr "独自のサブコードにコードを結合することはできません。"
+msgstr "コードを自身または自身のサブコードにマージすることはできません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1519
-#, fuzzy
 msgid "Merge code: "
-msgstr "マージコード:"
+msgstr "マージ元のコード： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1519
-#, fuzzy
 msgid " into code: "
-msgstr "コードに:"
+msgstr " → マージ先のコード： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1520
 msgid "Merge codes"
-msgstr "マージコード"
+msgstr "コードのマージ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_tree.py:1539
-#, fuzzy
 msgid "Merged from code:"
-msgstr "コードから成る"
+msgstr "マージ元のコード："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/import_survey.py:116
 msgid "No survey selected."
