@@ -11657,48 +11657,41 @@ msgid "Export to ODT file"
 msgstr "ODTファイルにエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:481
-#, fuzzy
 msgid "Memo for Coded: "
-msgstr "コードされたメモ:"
+msgstr "コーディング箇所のメモ： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:510
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3178
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3349
-#, fuzzy
 msgid "Coded text file exported: "
-msgstr "エクスポートされたテキストファイル:"
+msgstr "コーディング結果をエクスポートしました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:511
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3180
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3351
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3775
 msgid "Coded text file exported"
-msgstr "コード化されたテキストファイルがエクスポートされた"
+msgstr "コーディング結果のエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:612
-#, fuzzy
 msgid "Coded item"
-msgstr "コードされた項目"
+msgstr "コーディング箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:628
-#, fuzzy
 msgid "Overlaps"
-msgstr "オーバーラップ"
+msgstr "重なりのあるコーディング箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:815
-#, fuzzy
 msgid "Export as ODT file"
-msgstr "ODTファイルとしてエクスポート"
+msgstr "ODTファイルにエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:828
-#, fuzzy
 msgid "Overlaps exported: "
-msgstr "オーバーラップエクスポート:"
+msgstr "コーディングの重なりをエクスポートしました： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_in_all_files.py:829
-#, fuzzy
 msgid "Overlaps exported"
-msgstr "オーバーラップエクスポート"
+msgstr "コーディングの重なりのエクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_av.py:166
 #, fuzzy
