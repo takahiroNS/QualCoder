@@ -12653,11 +12653,10 @@ msgstr ""
 "中心となる現象を取り巻く構造を明確にするために使います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:269
-#, fuzzy
 msgid ""
 "Relations for structuring deductive and inductive category systems following"
 " Mayring's systematic approach to qualitative content analysis."
-msgstr "Mayringの定性コンテンツ分析に対する体系的なアプローチに従った誘導的および誘導的カテゴリシステムの構築のための関係。"
+msgstr "Mayring の質的内容分析における体系的な手順に基づき、演繹的・帰納的にカテゴリー体系を構築するための関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:271
 #, fuzzy
