@@ -11541,54 +11541,52 @@ msgid "Updating text coding #{ctid}..."
 msgstr "テキストのコーディング #{ctid} を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:627
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Moving text coding #{ctid}..."
-msgstr "テキストのコーディング#{ctid}の移動..."
+msgstr "テキストのコーディング #{ctid} のコードを付け替え中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:630
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Deleting text coding #{ctid}..."
-msgstr "テキストのコーディングを削除 #{ctid}..."
+msgstr "テキストのコーディング #{ctid} を解除中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:634
-#, fuzzy
 msgid "(unnamed case)"
-msgstr "(無名の場合)"
+msgstr "名前なし"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:635
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Creating case \"{name}\"..."
-msgstr "ケースの作成 \"{name}\"..."
+msgstr "ケース「{name}」を作成中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:641
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Updating case \"{name}\"..."
-msgstr "更新ケース \"{name}\"..."
+msgstr "ケース「{name}」を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:647
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Updating document \"{name}\"..."
-msgstr "ドキュメントの更新 \"{name}\"..."
+msgstr "文書ファイル「{name}」を更新中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:657
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Linking text from \"{document}\" to case \"{case}\"..."
-msgstr "\"{document}\" から \"{case}\" へテキストをリンクする..."
+msgstr "文書ファイル「{document}」のテキストをケース「{case}」に関連付け中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:663
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Removing case-text link #{id}..."
-msgstr "ケーステキストリンクの削除 #{id}..."
+msgstr "ケースとテキストの関連付け #{id} を解除中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:664
-#, fuzzy, python-brace-format
+#, python-brace-format
 msgid "Executing tool \"{name}\"..."
-msgstr "ツール \"{name}\" を実行..."
+msgstr "ツール「{name}」を実行中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:672
-#, fuzzy
 msgid "Reviewing the list of text documents..."
-msgstr "テキスト文書のリストを確認する..."
+msgstr "文書ファイルの一覧を確認中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_mcp_server.py:674
 #, fuzzy
