@@ -13360,54 +13360,44 @@ msgid "Provisional semantic link."
 msgstr "意味上の暫定的なつながりです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:451
-#, fuzzy
 msgid "Constitutive function of discourse."
-msgstr "ディスコースの構成関数。"
+msgstr "ディスコースの構成的機能"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:452
-#, fuzzy
 msgid "Power/knowledge nexus."
-msgstr "パワー/ナレッジネクサス。"
+msgstr "権力と知の連関（power/knowledge nexus）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:453
-#, fuzzy
 msgid "Counter-hegemonic practice."
-msgstr "カウンターヘジモニック練習。"
+msgstr "ヘゲモニーに対抗する実践"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:454
-#, fuzzy
 msgid "Ideological function."
-msgstr "Ideological機能。"
+msgstr "イデオロギー的機能"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:455
-#, fuzzy
 msgid "Intertextuality (Fairclough)."
-msgstr "インターテクチュアリティ(Fairclough)。"
+msgstr "間テクスト性（Fairclough）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:456
-#, fuzzy
 msgid "Subject positioning."
-msgstr "主題の位置。"
+msgstr "主体の位置づけ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:457
-#, fuzzy
 msgid "Field, tenor, mode (Halliday)."
-msgstr "フィールド、テナー、モード(一日)。"
+msgstr "Hallidayのレジスターの3要素：活動領域（field）、役割関係（tenor）、伝達様式（mode）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:458
-#, fuzzy
 msgid "Epistemic and deontic modality."
-msgstr "エピステミック・デオンティック・モダリティ"
+msgstr "認識的モダリティ（epistemic modality）と義務的モダリティ（deontic modality）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:459
-#, fuzzy
 msgid "Pragmatic presupposition."
-msgstr "実用的プレッサ。"
+msgstr "語用論的前提"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:460
-#, fuzzy
 msgid "Conceptual metaphor (Lakoff & Johnson)."
-msgstr "コンセプトのメタファー(Lakoff & Johnson)。"
+msgstr "概念メタファー（Lakoff & Johnson）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:473
 #, fuzzy
