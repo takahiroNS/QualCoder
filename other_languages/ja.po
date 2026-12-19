@@ -13609,61 +13609,50 @@ msgid "e.g., is consequence of"
 msgstr "例：帰結である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:653
-#, fuzzy
 msgid "Brief definition of the relation..."
-msgstr "関係の短い定義..."
+msgstr "関係の定義を簡潔に入力…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:658
-#, fuzzy
 msgid "Methodological notes, references, usage tips..."
-msgstr "方法論的メモ、参照、使用のヒント..."
+msgstr "研究方法論に関するメモ、参考文献、使い方のヒントなど…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:669
-#, fuzzy
 msgid "OK"
-msgstr "お問い合わせ"
+msgstr "OK"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:683
-#, fuzzy
 msgid "Validation"
-msgstr "バリデーション"
+msgstr "入力内容の確認"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:684
-#, fuzzy
 msgid "Relation name cannot be empty."
-msgstr "関係名を空にすることはできません。"
+msgstr "関係名を入力してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:983
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1031
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1035
-#, fuzzy
 msgid "Info"
-msgstr "インフォメーション"
+msgstr "情報"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:983
-#, fuzzy
 msgid "The '(No label)' entry cannot be edited."
-msgstr "'(ラベルなし)' エントリは編集できません。"
+msgstr "「ラベルなし」の項目は編集できません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1031
-#, fuzzy
 msgid "The '(No label)' entry cannot be deleted."
-msgstr "'(ラベルなし)' エントリは削除できません。"
+msgstr "「ラベルなし」の項目は削除できません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1040
-#, fuzzy
 msgid "Delete relation"
 msgstr "関係の削除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1041
-#, fuzzy
 msgid "Delete relation '"
-msgstr "関係を削除 '"
+msgstr "関係「"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1041
-#, fuzzy
 msgid "'?"
-msgstr "お問い合わせ"
+msgstr "」を削除しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/__main__.py:330
 #, fuzzy, python-brace-format
