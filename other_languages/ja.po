@@ -13553,50 +13553,42 @@ msgstr "インポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:514
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1136
-#, fuzzy
 msgid "Export complete"
-msgstr "輸出完了"
+msgstr "エクスポート完了"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:515
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1113
-#, fuzzy
 msgid "Imported: "
-msgstr "インポート:"
+msgstr "インポート件数： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:516
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1114
-#, fuzzy
 msgid "Skipped (duplicates or invalid): "
-msgstr "スキップ(重複または無効):"
+msgstr "スキップ件数（重複または無効）： "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:517
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1137
-#, fuzzy
 msgid "User relations exported to:\n"
-msgstr "ユーザーにエクスポートされたリレーション:"
+msgstr "ユーザー定義の関係をエクスポートしました。保存先：\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:591
-#, fuzzy
 msgid "Relation detail"
-msgstr "関係の細部"
+msgstr "関係の詳細"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:601
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:650
-#, fuzzy
 msgid "Relation name:"
-msgstr "関係の名前:"
+msgstr "関係名："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:610
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:655
-#, fuzzy
 msgid "Definition:"
-msgstr "定義:"
+msgstr "定義："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:619
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:660
-#, fuzzy
 msgid "Comments:"
-msgstr "コメント:"
+msgstr "コメント："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:630
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/pdf_preview.py:228
@@ -13605,19 +13597,16 @@ msgid "Close"
 msgstr "閉じる"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:644
-#, fuzzy
 msgid "Add relation"
-msgstr "リレーを追加"
+msgstr "関係の追加"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:644
-#, fuzzy
 msgid "Edit relation"
-msgstr "編集関係"
+msgstr "関係の編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:649
-#, fuzzy
 msgid "e.g., is consequence of"
-msgstr "e.g. は、"
+msgstr "例：帰結である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:653
 #, fuzzy
