@@ -13115,55 +13115,45 @@ msgid "Co-occurrence or conceptual affinity."
 msgstr "共起または概念的な親和性を示す関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:388
-#, fuzzy
 msgid ""
 "A discursive practice that produces a social object or subject position."
-msgstr "社会的物体や被写体を生成する差別的な実践。"
+msgstr "社会的な対象や主体の位置を生み出すディスコース実践です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:389
-#, fuzzy
 msgid "One discourse provides justification or authority to another."
-msgstr "1つのディスコースは、正当化または別の機関に提供します。"
+msgstr "あるディスコースが、別のディスコースに正当性や権威を付与します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:390
-#, fuzzy
 msgid "A counter-discourse that challenges or subverts a dominant discourse."
-msgstr "課題を克服したり、ドミナント・ディスコースをサブバートしたりする反対論争。"
+msgstr "支配的なディスコースに異議を唱えたり、それを覆したりする対抗ディスコースです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:391
-#, fuzzy
 msgid "A discourse that makes a social construction appear self-evident."
-msgstr "社会的な構造を生み出せる談話は、自明です。"
+msgstr "社会的に構築されたものを、あたかも自明のものであるかのように見せるディスコースです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:392
-#, fuzzy
 msgid "One text draws on, references, or transforms another text."
-msgstr "1つのテキストは、別のテキストを描画、参照、または変換します。"
+msgstr "あるテクストが、別のテクストに依拠したり、それを参照したり、変形したりします。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:393
-#, fuzzy
 msgid "The discourse assigns an identity or role to social actors."
-msgstr "ディスコースは、社会的俳優にアイデンティティまたは役割を割り当てます。"
+msgstr "ディスコースが、社会的行為者に特定のアイデンティティや役割を付与します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:394
-#, fuzzy
 msgid "The linguistic variety associated with a social context."
-msgstr "社会的文脈に関連した言語の多様性。"
+msgstr "特定の社会的文脈に応じて用いられる言語変種です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:395
-#, fuzzy
 msgid "The degree of certainty, obligation, or commitment expressed."
-msgstr "特定の義務、義務、または約束の程度は表現しました。"
+msgstr "言明に表れる確信や義務、発言内容へのコミットメントの度合いです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:396
-#, fuzzy
 msgid "One statement takes another as given or assumed."
-msgstr "一つのステートメントは、与えられたか、または仮定したように別のものを取ります。"
+msgstr "ある言明が、別の言明を所与のもの、または前提として扱います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:397
-#, fuzzy
 msgid "One concept is understood through the frame of another."
-msgstr "ひとつのコンセプトは、もうひとつの枠で理解しています。"
+msgstr "ある概念が、別の概念の枠組みを通して理解されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:400
 #, fuzzy
