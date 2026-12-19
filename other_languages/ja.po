@@ -12714,7 +12714,7 @@ msgstr "一種である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:288
 msgid "is property of"
-msgstr "特性である"
+msgstr "プロパティである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:289
 msgid "contradicts"
@@ -12762,9 +12762,8 @@ msgid "is central phenomenon"
 msgstr "中央現象"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:299
-#, fuzzy
 msgid "is dimension of"
-msgstr "次元はあります"
+msgstr "ディメンションである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:300
 #, fuzzy
