@@ -13240,54 +13240,44 @@ msgid "Process coding: sequential stages."
 msgstr "プロセス・コーディング：連続する段階"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:421
-#, fuzzy
 msgid "Deductive: from theory. Inductive: from data."
-msgstr "導電性:理論から。 誘導:データから。"
+msgstr "演繹的アプローチでは理論から、帰納的アプローチではデータからカテゴリーを導きます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:422
-#, fuzzy
 msgid "Hierarchical nesting."
-msgstr "階層のネスティング。"
+msgstr "階層的な入れ子構造です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:423
-#, fuzzy
 msgid "Anchor examples fix category meaning."
-msgstr "アンカー例の修正カテゴリの意味。"
+msgstr "アンカー例（典型例）によって、カテゴリーの意味を確定します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:424
-#, fuzzy
 msgid "Delineates category boundaries."
-msgstr "カテゴリの境界線を解除します。"
+msgstr "カテゴリー間の境界を明確にします。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:425
-#, fuzzy
 msgid "Signals need for coding rule refinement."
-msgstr "符号化規則の改良のための信号の必要性。"
+msgstr "コーディングルールを見直し、精緻化する必要があることを示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:426
-#, fuzzy
 msgid "Used during iterative category revision."
-msgstr "反復的なカテゴリーの修正の間に使用される。"
+msgstr "カテゴリーの見直しと修正を繰り返す際に使います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:427
-#, fuzzy
 msgid "Analytically productive tensions."
-msgstr "分析的に生産的な緊張。"
+msgstr "分析を深める手がかりとなる緊張関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:428
-#, fuzzy
 msgid "Summarizing content analysis."
-msgstr "コンテンツ分析の最適化"
+msgstr "要約的内容分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:429
-#, fuzzy
 msgid "Explicating content analysis."
-msgstr "コンテンツ分析の活用"
+msgstr "説明的内容分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:430
-#, fuzzy
 msgid "Structuring content analysis."
-msgstr "コンテンツ分析の推進"
+msgstr "構造化内容分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:431
 #, fuzzy
