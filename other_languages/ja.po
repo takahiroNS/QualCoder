@@ -13200,54 +13200,44 @@ msgid "Argumentative or normative link."
 msgstr "論証上または規範上のつながりです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:411
-#, fuzzy
 msgid "Axial coding: conditions → phenomenon."
-msgstr "軸コーディング:条件→現象。"
+msgstr "軸足コーディング：条件 → 現象"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:412
-#, fuzzy
 msgid "Axial coding: phenomenon → strategies."
-msgstr "軸コーディング: 現象 → 戦略."
+msgstr "軸足コーディング：現象 → 戦略"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:413
-#, fuzzy
 msgid "Axial coding: strategies → consequences."
-msgstr "軸コーディング:戦略 → 結果。"
+msgstr "軸足コーディング：戦略 → 帰結"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:414
-#, fuzzy
 msgid "Narrow situational conditions."
-msgstr "狭い状況条件。"
+msgstr "特定の状況に限定される条件です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:415
-#, fuzzy
 msgid "Intervening conditions in paradigm model."
-msgstr "パラダイムモデルの介入条件。"
+msgstr "パラダイムモデルにおける介在条件です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:416
-#, fuzzy
 msgid "Identified during selective coding."
-msgstr "選択的なコーディング中に識別される。"
+msgstr "選択的コーディングの段階で特定されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:417
-#, fuzzy
 msgid "Properties and dimensions of categories."
-msgstr "カテゴリのプロパティと寸法。"
+msgstr "カテゴリーのプロパティとディメンションです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:418
-#, fuzzy
 msgid "Hierarchical abstraction."
-msgstr "階層的抽象化。"
+msgstr "抽象度の違いに基づく階層関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:419
-#, fuzzy
 msgid "Open coding: provisional link."
-msgstr "オープンコーディング:暫定リンク。"
+msgstr "オープン・コーディング：暫定的な関連づけ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:420
-#, fuzzy
 msgid "Process coding: sequential stages."
-msgstr "プロセスコーディング:シーケンシャルステージ。"
+msgstr "プロセス・コーディング：連続する段階"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:421
 #, fuzzy
