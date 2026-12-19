@@ -12789,69 +12789,56 @@ msgid "refines"
 msgstr "精緻化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:307
-#, fuzzy
 msgid "summarizes"
-msgstr "まとめ"
+msgstr "要約する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:308
-#, fuzzy
 msgid "explicates"
-msgstr "スプレッド"
+msgstr "明確化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:309
-#, fuzzy
 msgid "structures"
-msgstr "構造体"
+msgstr "構造化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:310
-#, fuzzy
 msgid "is textural description of"
-msgstr "テキストの記述は"
+msgstr "経験内容の記述である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:311
-#, fuzzy
 msgid "is structural description of"
-msgstr "の構造記述はあります"
+msgstr "経験構造の記述である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:312
-#, fuzzy
 msgid "is essence of"
-msgstr "の本質です"
+msgstr "本質である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:313
-#, fuzzy
 msgid "is horizon of"
-msgstr "の地平線"
+msgstr "地平である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:314
-#, fuzzy
 msgid "is theme of"
-msgstr "テーマは"
+msgstr "テーマである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:315
-#, fuzzy
 msgid "is embodied in"
-msgstr "で浮彫りになります"
+msgstr "身体を通して現れる"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:316
-#, fuzzy
 msgid "is situated in"
-msgstr "お問い合わせ"
+msgstr "空間的に位置づけられている"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:317
-#, fuzzy
 msgid "is temporalized as"
-msgstr "としてtemporalizedあります"
+msgstr "時間化されている"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:318
-#, fuzzy
 msgid "is relational to"
-msgstr "関係する"
+msgstr "他者との関係にある"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:319
-#, fuzzy
 msgid "constitutes"
-msgstr "構成"
+msgstr "構成する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:320
 #, fuzzy
