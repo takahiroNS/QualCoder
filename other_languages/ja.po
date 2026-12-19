@@ -13280,54 +13280,44 @@ msgid "Structuring content analysis."
 msgstr "構造化内容分析"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:431
-#, fuzzy
 msgid "Moustakas: textural = content of experience."
-msgstr "Moustakas: textural = 体験内容."
+msgstr "Moustakas：textural＝経験の内容"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:432
-#, fuzzy
 msgid "Moustakas: structural = conditions/context."
-msgstr "Moustakas:構造=条件/コンテキスト。"
+msgstr "Moustakas：structural＝経験の条件・文脈"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:433
-#, fuzzy
 msgid "Composite textural-structural description."
-msgstr "合成文具構造の説明。"
+msgstr "経験内容の記述と経験構造の記述を統合したものです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:434
-#, fuzzy
 msgid "Horizonalization: each statement has equal value."
-msgstr "Horizonalization: 各ステートメントは等しい値を持っています。"
+msgstr "地平化（Horizonalization）：一つひとつの言明を同等の価値をもつものとして扱います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:435
-#, fuzzy
 msgid "van Manen: existential themes."
-msgstr "ヴァン・マネン:存在感のあるテーマ。"
+msgstr "van Manen：実存的テーマ"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:436
-#, fuzzy
 msgid "Lived body (corporeality)."
-msgstr "生きている体(共生)。"
+msgstr "生きられた身体（身体性）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:437
-#, fuzzy
 msgid "Lived space (spatiality)."
-msgstr "ライブスペース(満足)。"
+msgstr "生きられた空間（空間性）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:438
-#, fuzzy
 msgid "Lived time (temporality)."
-msgstr "生きている時間(一時)。"
+msgstr "生きられた時間（時間性）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:439
-#, fuzzy
 msgid "Lived relation (relationality)."
-msgstr "生きている関係(関連性)。"
+msgstr "生きられた関係（関係性）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:440
-#, fuzzy
 msgid "Phenomenological constitution."
-msgstr "哲学的な憲法。"
+msgstr "現象学的構成（constitution）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:441
 #, fuzzy
