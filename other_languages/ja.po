@@ -13075,54 +13075,44 @@ msgid "One meaning unit participates in constructing a broader theme."
 msgstr "ある意味単位が、より包括的なテーマの構成に関わります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:378
-#, fuzzy
 msgid "A data-driven or theory-driven label assigned to a data segment."
-msgstr "データセグメントに割り当てられたデータ主導または理論主導のラベル。"
+msgstr "データや理論に基づいて、データの一部分に付与されるラベルです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:379
-#, fuzzy
 msgid "A provisional theme that groups related codes."
-msgstr "関連するコードをグループ化する暫定テーマ。"
+msgstr "関連するコードをまとめた暫定的なテーマです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:380
-#, fuzzy
 msgid "A theme nested within a broader overarching theme."
-msgstr "より広い階層階層のテーマ内でネストされたテーマ。"
+msgstr "より包括的なテーマの下に位置づけられるテーマです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:381
-#, fuzzy
 msgid "Two themes share codes or meaning territory."
-msgstr "2つのテーマ共有コードまたは意味領域。"
+msgstr "2つのテーマの間で、コードや意味の範囲が部分的に重なっています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:382
-#, fuzzy
 msgid "A revised version of a theme after review."
-msgstr "見直し後のテーマの改訂版。"
+msgstr "テーマを見直し、修正したものです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:383
-#, fuzzy
 msgid "The 'essence' or core meaning of a theme."
-msgstr "テーマの「本質」または中核の意味。"
+msgstr "テーマの「本質」または中核となる意味です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:384
-#, fuzzy
 msgid "A vivid data extract that captures the theme."
-msgstr "テーマを捉える鮮やかなデータ抽出物。"
+msgstr "テーマを端的に示す、印象的なデータの抜粋です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:385
-#, fuzzy
 msgid "One theme provides the situational backdrop for another."
-msgstr "1つのテーマは、別の状況の背景を提供します。"
+msgstr "あるテーマが、別のテーマの背景となる状況を示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:386
-#, fuzzy
 msgid "Two themes or codes are in tension."
-msgstr "2つのテーマまたはコードは緊張しています。"
+msgstr "2つのテーマまたはコードが緊張関係にあります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:387
-#, fuzzy
 msgid "Co-occurrence or conceptual affinity."
-msgstr "共存または概念的特徴。"
+msgstr "共起または概念的な親和性を示す関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:388
 #, fuzzy
