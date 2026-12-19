@@ -13470,99 +13470,84 @@ msgstr "関係の重複"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:495
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:956
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1006
-#, fuzzy
 msgid "A relation with this name already exists in the User framework."
-msgstr "ユーザーフレームワークに既に存在するこの名前との関係。"
+msgstr "同じ名前の関係がすでにユーザー定義として登録されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:496
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:997
-#, fuzzy
 msgid "Another relation with this name already exists in the User framework."
-msgstr "すでにUserフレームワークに存在するこの名前と別の関係。"
+msgstr "同じ名前の別の関係がすでにユーザー定義として登録されています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:497
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1014
-#, fuzzy
 msgid "Saved to User"
-msgstr "ユーザーの保存"
+msgstr "ユーザー定義の関係として保存"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:498
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1015
-#, fuzzy
 msgid ""
 "The edited relation has been saved as a new entry in the User framework. The"
 " original system relation remains unchanged."
-msgstr "編集されたリレーションは、ユーザーフレームワークの新しいエントリとして保存されています。 元のシステム関係は変わりません。"
+msgstr "編集した関係を、ユーザー定義の関係として新たに保存しました。元の関係は変更されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:500
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1036
-#, fuzzy
 msgid ""
 "System relations cannot be deleted. They are part of the academic reference "
 "frameworks. Only relations in the User framework can be removed."
-msgstr "システムリレーションは削除できません。 学術的参照フレームワークの一部です。 ユーザーフレームワークのリレーションのみを削除できます。"
+msgstr "あらかじめ用意されている関係は、研究方法論に基づく分析の枠組みの一部であるため、削除できません。削除できるのはユーザー定義の関係のみです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:502
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1162
-#, fuzzy
 msgid "Auto-saved from custom label."
-msgstr "カスタムラベルから自動保存。"
+msgstr "カスタムラベルから自動的に保存されました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:503
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1057
-#, fuzzy
 msgid "Import user relations"
-msgstr "インポートユーザーリレーション"
+msgstr "ユーザー定義の関係をインポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:504
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1121
-#, fuzzy
 msgid "Export user relations"
-msgstr "ユーザリレーションのエクスポート"
+msgstr "ユーザー定義の関係をエクスポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:506
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1140
-#, fuzzy
 msgid "Export error"
 msgstr "エクスポートエラー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:507
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1067
-#, fuzzy
 msgid "Could not read JSON file:\n"
-msgstr "JSON ファイルが読み込まれない:"
+msgstr "JSONファイルを読み込めませんでした。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:508
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1141
-#, fuzzy
 msgid "Could not write JSON file:\n"
-msgstr "JSONファイルを書くことができません。"
+msgstr "JSONファイルに書き込めませんでした。\n"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:509
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1071
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1078
-#, fuzzy
 msgid "Invalid format"
-msgstr "無効なフォーマット"
+msgstr "無効なファイル形式"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:510
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1072
-#, fuzzy
 msgid ""
 "The file does not contain a valid User-framework structure. Expected JSON "
 "with a top-level 'User' key."
-msgstr "ファイルが有効なUser-framework構造を含んでいません。 上位レベルの「ユーザー」キーでJSONを期待。"
+msgstr "ユーザー定義の関係を読み込めません。JSONの最上位に「User」キーが必要です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:512
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1079
-#, fuzzy
 msgid ""
 "The 'User' framework in the file does not contain a valid 'relations' list."
-msgstr "ファイルの 'User' フレームワークには、有効な 'relations' リストが含まれていません。"
+msgstr "ファイル内の「User」に、有効な「relations」リストが含まれていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:513
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1112
-#, fuzzy
 msgid "Import complete"
 msgstr "インポート完了"
 
