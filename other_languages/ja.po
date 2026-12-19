@@ -12948,60 +12948,50 @@ msgid "One concept provides the rationale or legitimation for another."
 msgstr "ある概念が別の概念に根拠や正当性を与える関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:348
-#, fuzzy
 msgid ""
 "A causal, intervening, or contextual condition that influences the "
 "phenomenon."
-msgstr "原因、介入、または現象に影響を与えるコンテキスト状態。"
+msgstr "現象に影響を与える因果的条件、介在条件、または文脈的条件です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:349
-#, fuzzy
 msgid ""
 "An action/interaction strategy used in response to or to manage the "
 "phenomenon."
-msgstr "アクション/インタラクション・ストラテジーは、現象の応答や管理に使用されます。"
+msgstr "現象への対応や管理のために用いられる、行為・相互行為の戦略です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:350
-#, fuzzy
 msgid "A result or outcome that follows from action/interaction strategies."
-msgstr "アクション/インタラクション戦略から続く結果または結果。"
+msgstr "行為・相互行為の戦略によってもたらされる帰結です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:351
-#, fuzzy
 msgid "The set of conditions within which strategies are enacted."
-msgstr "戦略が制定されている条件のセット。"
+msgstr "戦略が実行される文脈を構成する一連の条件です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:352
-#, fuzzy
 msgid ""
 "A broader structural condition that facilitates or constrains strategies."
-msgstr "戦略を簡素化または制約する広範な構造条件。"
+msgstr "戦略の実行を促進したり制約したりする、より広範な構造的条件です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:353
-#, fuzzy
 msgid ""
 "The core category or central idea to which all other categories relate."
-msgstr "他のすべてのカテゴリが関連するコアカテゴリまたは中央のアイデア。"
+msgstr "他のすべてのカテゴリーが関連づけられる、コアカテゴリーまたは中心的な概念です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:354
-#, fuzzy
 msgid "A property varies along this continuum or range."
-msgstr "プロパティは、この連続または範囲によって異なります。"
+msgstr "プロパティが変化する連続体または範囲です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:355
-#, fuzzy
 msgid "One category is subsumed under or elaborates a higher-order category."
-msgstr "1つのカテゴリは、より高い注文カテゴリの下または精巧に仮定されます。"
+msgstr "あるカテゴリーが、より上位のカテゴリーに包摂される、またはそれを精緻化する関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:356
-#, fuzzy
 msgid "Two concepts co-occur without specified directionality."
-msgstr "特定の方向性のない2つのコンセプトのコオクカー。"
+msgstr "2つの概念が共起しており、その関係の方向性は特定されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:357
-#, fuzzy
 msgid "A processual or temporal link between phases."
-msgstr "段階間のプロセス的または一時的なリンク。"
+msgstr "複数の段階の間にみられる、プロセス上または時間上のつながりです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:358
 #, fuzzy
