@@ -13034,55 +13034,45 @@ msgid "One category provides the organizing frame for others."
 msgstr "あるカテゴリーが、他のカテゴリーを整理する枠組みとなります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:368
-#, fuzzy
 msgid "Describes WHAT was experienced (the noema)."
-msgstr "経験を積んだもの(浮腫)を記述します。"
+msgstr "「何が」経験されたのか（ノエマ）を記述します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:369
-#, fuzzy
 msgid "Describes HOW the experience was lived (the noesis)."
-msgstr "経験が生きた方法を説明する(仮説)。"
+msgstr "その経験が「どのように」生きられたのか（ノエシス）を記述します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:370
-#, fuzzy
 msgid "The invariant meaning that persists across individual experiences."
-msgstr "インヴァリアントは、個々の経験を乗り越えることを意味する。"
+msgstr "個々の経験に共通して見いだされる、不変の意味です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:371
-#, fuzzy
 msgid "A meaning unit that bounds or delimits the experience."
-msgstr "経験を左右する意味の単位。"
+msgstr "経験の範囲を画定する意味単位です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:372
-#, fuzzy
 msgid "An experiential structure that recurs across participants."
-msgstr "参加者を横断する体験型構造"
+msgstr "複数の研究参加者に共通して繰り返し現れる経験の構造です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:373
-#, fuzzy
 msgid ""
 "The experience manifests through bodily sensation or corporeal presence."
-msgstr "経験は、身体の感覚や冠状の存在を通して現れます。"
+msgstr "経験は、身体感覚や身体の存在を通して現れます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:374
-#, fuzzy
 msgid "The experience occurs within a specific spatial context."
-msgstr "特定の空間コンテキスト内での経験が起こります。"
+msgstr "経験は、特定の空間的文脈の中で生じます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:375
-#, fuzzy
 msgid "The experience unfolds within subjective time."
-msgstr "主観的な時間内での経験は展開します。"
+msgstr "経験は、主観的な時間の中で展開します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:376
-#, fuzzy
 msgid "The experience involves connection with others."
-msgstr "経験は、他者とのつながりを含みます。"
+msgstr "経験は、他者とのつながりを伴います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:377
-#, fuzzy
 msgid "One meaning unit participates in constructing a broader theme."
-msgstr "より広いテーマの構成に1つの意味の単位は参加します。"
+msgstr "ある意味単位が、より包括的なテーマの構成に関わります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:378
 #, fuzzy
