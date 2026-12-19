@@ -12841,64 +12841,52 @@ msgid "constitutes"
 msgstr "構成する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:320
-#, fuzzy
 msgid "is initial code for"
-msgstr "初期コードは"
+msgstr "初期コードである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:321
-#, fuzzy
 msgid "is candidate theme for"
-msgstr "候補者テーマ"
+msgstr "テーマ候補である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:322
-#, fuzzy
 msgid "is subtheme of"
-msgstr "のサブテーマ"
+msgstr "サブテーマである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:323
-#, fuzzy
 msgid "defines"
-msgstr "ディレクティブ"
+msgstr "定義する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:324
-#, fuzzy
 msgid "illustrates"
-msgstr "イラスト"
+msgstr "例示する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:325
-#, fuzzy
 msgid "constructs"
-msgstr "ビルド"
+msgstr "構築する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:326
-#, fuzzy
 msgid "legitimizes"
-msgstr "合法化"
+msgstr "正統性を付与する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:327
-#, fuzzy
 msgid "resists"
-msgstr "レジスト"
+msgstr "抵抗する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:328
-#, fuzzy
 msgid "naturalizes"
-msgstr "ナチュラル化"
+msgstr "自然化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:329
-#, fuzzy
 msgid "is intertextual with"
-msgstr "と対話"
+msgstr "間テクスト的な関係にある"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:330
-#, fuzzy
 msgid "positions subject as"
-msgstr "位置 主題として"
+msgstr "主体を位置づける"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:331
-#, fuzzy
 msgid "is register of"
-msgstr "会員登録"
+msgstr "レジスター（言語使用域）である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:332
 #, fuzzy
