@@ -12994,54 +12994,44 @@ msgid "A processual or temporal link between phases."
 msgstr "複数の段階の間にみられる、プロセス上または時間上のつながりです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:358
-#, fuzzy
 msgid "A superordinate category that organizes subcategories."
-msgstr "サブカテゴリーを整理するカテゴリ。"
+msgstr "下位カテゴリーをまとめる上位カテゴリーです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:359
-#, fuzzy
 msgid "A subordinate category under a main category."
-msgstr "メインカテゴリのサブ座標カテゴリ。"
+msgstr "上位カテゴリーに属する下位カテゴリーです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:360
-#, fuzzy
 msgid "A prototypical text passage that defines a category."
-msgstr "カテゴリを定義するプロトタイピングテキストパス。"
+msgstr "カテゴリーの定義を具体的に示す、典型的なテキストの一節です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:361
-#, fuzzy
 msgid "A decision rule that resolves ambiguity between categories."
-msgstr "カテゴリ間の曖昧さを解決する決定ルール。"
+msgstr "どのカテゴリーに分類するかが曖昧な場合に用いる判断基準です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:362
-#, fuzzy
 msgid "Two categories share some coded segments or meaning."
-msgstr "2つのカテゴリは、いくつかのコードされたセグメントや意味を共有します。"
+msgstr "2つのカテゴリーで、コーディング箇所や意味が部分的に重なっています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:363
-#, fuzzy
 msgid "One category is a more precise version of another after revision."
-msgstr "1つのカテゴリは、変更後の別のより正確なバージョンです。"
+msgstr "あるカテゴリーが、別のカテゴリーを見直して精緻化したものです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:364
-#, fuzzy
 msgid "Two categories or findings are in tension."
-msgstr "2つのカテゴリまたは結果は緊張しています。"
+msgstr "2つのカテゴリーまたは知見が緊張関係にあります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:365
-#, fuzzy
 msgid "One category captures the gist of several lower-level categories."
-msgstr "1つのカテゴリは、いくつかの低レベルのカテゴリの拳をキャプチャします。"
+msgstr "あるカテゴリーが、複数の下位カテゴリーの要点をまとめています。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:366
-#, fuzzy
 msgid "One category clarifies the meaning of another through context."
-msgstr "1つのカテゴリは、コンテキストを通じて別の意味を明確にします。"
+msgstr "あるカテゴリーが、文脈を通じて別のカテゴリーの意味を明確にします。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:367
-#, fuzzy
 msgid "One category provides the organizing frame for others."
-msgstr "1つのカテゴリは、他の人のための整理フレームを提供します。"
+msgstr "あるカテゴリーが、他のカテゴリーを整理する枠組みとなります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:368
 #, fuzzy
