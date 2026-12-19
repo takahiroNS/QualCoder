@@ -12689,64 +12689,52 @@ msgstr ""
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1083
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1129
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1156
-#, fuzzy
 msgid "User-defined relation types. Add your own relations here."
-msgstr "ユーザー定義のリレーションタイプ。 自分の関係をここに追加してください。"
+msgstr "ユーザーが定義する関係の種類です。ここに独自の関係を追加できます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:283
-#, fuzzy
 msgid "(No label)"
-msgstr "(ラベルなし)"
+msgstr "（ラベルなし）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:284
-#, fuzzy
 msgid "is associated with"
 msgstr "関連する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:285
-#, fuzzy
 msgid "is cause of"
-msgstr "原因は"
+msgstr "原因である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:286
-#, fuzzy
 msgid "is part of"
-msgstr "の部分"
+msgstr "一部である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:287
-#, fuzzy
 msgid "is a"
-msgstr "お問い合わせ"
+msgstr "一種である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:288
-#, fuzzy
 msgid "is property of"
-msgstr "プロパティ"
+msgstr "特性である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:289
-#, fuzzy
 msgid "contradicts"
-msgstr "矛盾"
+msgstr "矛盾する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:290
-#, fuzzy
 msgid "supports"
-msgstr "サポート"
+msgstr "支持する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:291
-#, fuzzy
 msgid "is context for"
-msgstr "コンテキストは"
+msgstr "文脈となる"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:292
-#, fuzzy
 msgid "precedes"
-msgstr "プリセット"
+msgstr "先行する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:293
-#, fuzzy
 msgid "justifies"
-msgstr "ログイン"
+msgstr "正当化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:294
 #, fuzzy
