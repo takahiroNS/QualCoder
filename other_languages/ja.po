@@ -13156,59 +13156,48 @@ msgid "One concept is understood through the frame of another."
 msgstr "ある概念が、別の概念の枠組みを通して理解されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:400
-#, fuzzy
 msgid "Use for simple visual links between codes."
-msgstr "コード間の簡単な視覚リンクのために使用して下さい。"
+msgstr "コード同士を単に線で結びたい場合に使います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:401
-#, fuzzy
 msgid "Symmetric relation. Most common default."
-msgstr "対称関係。 最も一般的なデフォルト。"
+msgstr "対称関係です。最も一般的に使われる既定の関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:402
-#, fuzzy
 msgid "Asymmetric: A causes B ≠ B causes A."
-msgstr "Asymmetric: B が B の B を引き起こします。"
+msgstr "非対称：AがBを引き起こしても、BがAを引き起こすとは限りません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:403
-#, fuzzy
 msgid "Mereological relation (part-whole)."
-msgstr "気象関係(パートホール)。"
+msgstr "部分と全体の関係（メレオロジー）です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:404
-#, fuzzy
 msgid "Taxonomic / ISA hierarchy."
-msgstr "税理士 / ISA階層。"
+msgstr "分類上の階層関係（is-a関係）です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:405
-#, fuzzy
 msgid "Property-bearer relation."
-msgstr "プロパティ・ベアラーの関係。"
+msgstr "プロパティと、それをもつ対象との関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:406
-#, fuzzy
 msgid "Useful for mapping analytical tensions."
-msgstr "分析緊張をマッピングするのに便利です。"
+msgstr "分析上の緊張関係を図示する際に役立ちます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:407
-#, fuzzy
 msgid "Evidential or corroborative link."
-msgstr "証拠または腐食性リンク。"
+msgstr "証拠や裏づけとなる関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:408
-#, fuzzy
 msgid "Contextual framing relation."
-msgstr "コンテキストフラミングの関係。"
+msgstr "文脈によって意味を枠づける関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:409
-#, fuzzy
 msgid "Temporal or processual ordering."
-msgstr "一時的な注文またはプロセス的な注文。"
+msgstr "時間上またはプロセス上の順序を示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:410
-#, fuzzy
 msgid "Argumentative or normative link."
-msgstr "指導的または規範的なリンク。"
+msgstr "論証上または規範上のつながりです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:411
 #, fuzzy
