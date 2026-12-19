@@ -12737,68 +12737,56 @@ msgid "justifies"
 msgstr "正当化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:294
-#, fuzzy
 msgid "is condition for"
-msgstr "条件はのためのです"
+msgstr "条件となる"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:295
-#, fuzzy
 msgid "is strategy for"
-msgstr "戦略は"
+msgstr "戦略である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:296
-#, fuzzy
 msgid "is consequence of"
-msgstr "の結果"
+msgstr "帰結である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:297
-#, fuzzy
 msgid "intervenes in"
-msgstr "介入する"
+msgstr "介在する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:298
-#, fuzzy
 msgid "is central phenomenon"
-msgstr "中央現象"
+msgstr "中心となる現象である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:299
 msgid "is dimension of"
 msgstr "ディメンションである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:300
-#, fuzzy
 msgid "is subcategory of"
-msgstr "サブカテゴリ"
+msgstr "下位カテゴリーである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:301
-#, fuzzy
 msgid "leads to"
 msgstr "つながる"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:302
-#, fuzzy
 msgid "is main category of"
-msgstr "主なカテゴリ"
+msgstr "上位カテゴリーである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:303
-#, fuzzy
 msgid "is anchor example for"
-msgstr "アンカー例"
+msgstr "アンカー例（典型例）である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:304
-#, fuzzy
 msgid "is coding rule for"
-msgstr "コーディングルールは"
+msgstr "コーディングルールである"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:305
-#, fuzzy
 msgid "overlaps with"
-msgstr "オーバーラップと"
+msgstr "部分的に重なる"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:306
-#, fuzzy
 msgid "refines"
-msgstr "リファイン"
+msgstr "精緻化する"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:307
 #, fuzzy
