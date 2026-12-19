@@ -12889,77 +12889,63 @@ msgid "is register of"
 msgstr "レジスター（言語使用域）である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:332
-#, fuzzy
 msgid "is modality of"
-msgstr "のモダリティ"
+msgstr "モダリティ（様相）である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:333
-#, fuzzy
 msgid "presupposes"
-msgstr "プロモーション"
+msgstr "前提とする"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:334
-#, fuzzy
 msgid "is metaphor for"
-msgstr "メタファー"
+msgstr "メタファー（比喩）である"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:337
-#, fuzzy
 msgid "Connection without a named relation type."
-msgstr "名前付きリレーションタイプのない接続。"
+msgstr "関係の種類を指定しない接続です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:338
-#, fuzzy
 msgid ""
 "Two concepts co-occur or are linked but without a specified causal or "
 "hierarchical direction."
-msgstr "2つのコンセプトは、co-occurまたはリンクされていますが、指定された原因または階層方向なしで。"
+msgstr "2つの概念が共起しているか、互いに関連していますが、因果関係の方向や階層関係の上下は特定されていません。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:339
-#, fuzzy
 msgid "One concept produces, generates, or leads to another."
-msgstr "1つのコンセプトが生成し、生成し、または別のものにつながります。"
+msgstr "ある概念が別の概念を生み出す、または別の概念につながる関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:340
-#, fuzzy
 msgid "One concept is a component, dimension, or facet of another."
-msgstr "1つのコンセプトは、コンポーネント、寸法、または別の面の要素です。"
+msgstr "ある概念が別の概念の構成要素、ディメンション、または側面である関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:341
-#, fuzzy
 msgid "Subsumption: one concept is a type or instance of another."
-msgstr "仮定: 1 つの概念は別のタイプのまたはインスタンスです。"
+msgstr "ある概念が別の概念の一種または具体例であるという包摂関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:342
-#, fuzzy
 msgid "One concept describes an attribute or quality of another."
-msgstr "1つのコンセプトは、別の属性や品質を記述します。"
+msgstr "ある概念が別の概念の属性や特性を表す関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:343
-#, fuzzy
 msgid "Two concepts are in tension, opposition, or mutual exclusion."
-msgstr "2つの概念は緊張、反対、または相互排除にあります。"
+msgstr "2つの概念が緊張関係にある、対立している、または互いに排他的であることを示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:344
-#, fuzzy
 msgid ""
 "One concept provides evidence, confirmation, or reinforcement for another."
-msgstr "1つのコンセプトは、証拠、確認、または補強を提供します。"
+msgstr "ある概念が別の概念を裏づけたり、補強したりする関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:345
-#, fuzzy
 msgid "One concept provides the situational backdrop for another."
-msgstr "1つのコンセプトは、別の状況の背景を提供します。"
+msgstr "ある概念が別の概念の背景となる状況を示す関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:346
-#, fuzzy
 msgid "One concept occurs before another in time or sequence."
-msgstr "時間や順序で別の概念が発生します。"
+msgstr "ある概念が、時間的に、または順序の上で別の概念に先行する関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:347
-#, fuzzy
 msgid "One concept provides the rationale or legitimation for another."
-msgstr "1つのコンセプトは、他者のための合理的または正当な手段を提供します。"
+msgstr "ある概念が別の概念に根拠や正当性を与える関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:348
 #, fuzzy
