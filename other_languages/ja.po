@@ -13320,54 +13320,44 @@ msgid "Phenomenological constitution."
 msgstr "現象学的構成（constitution）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:441
-#, fuzzy
 msgid "Phase 2: generating initial codes."
-msgstr "フェーズ2:初期コードを生成する。"
+msgstr "フェーズ2：初期コードの生成"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:442
-#, fuzzy
 msgid "Phase 3: searching for themes."
-msgstr "フェーズ3:テーマ検索"
+msgstr "フェーズ3：テーマの探索"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:443
-#, fuzzy
 msgid "Hierarchical thematic structure."
-msgstr "階層的なテーマ構造。"
+msgstr "テーマの階層構造を示します。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:444
-#, fuzzy
 msgid "May signal need to merge or split."
-msgstr "信号をマージするか、または割れる必要があるかもしれません。"
+msgstr "テーマの統合や分割が必要であることを示す場合があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:445
-#, fuzzy
 msgid "Phase 4: reviewing themes."
-msgstr "フェーズ4:テーマの見直し"
+msgstr "フェーズ4：テーマの見直し"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:446
-#, fuzzy
 msgid "Phase 5: defining and naming themes."
-msgstr "フェーズ5:テーマを定義し、命名する。"
+msgstr "フェーズ5：テーマの定義と命名"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:447
-#, fuzzy
 msgid "Phase 6: producing the report."
-msgstr "フェーズ6:レポートの作成。"
+msgstr "フェーズ6：レポートの作成"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:448
-#, fuzzy
 msgid "Contextual or framing relation."
-msgstr "コンテキストまたはフラミングの関係。"
+msgstr "文脈を示したり、意味を枠づけたりする関係です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:449
-#, fuzzy
 msgid "Analytically productive contradiction."
-msgstr "分析的に生産的な矛盾。"
+msgstr "分析を深める手がかりとなる矛盾です。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:450
-#, fuzzy
 msgid "Provisional semantic link."
-msgstr "暫定的なセマンティックリンク。"
+msgstr "意味上の暫定的なつながりです。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:451
 #, fuzzy
