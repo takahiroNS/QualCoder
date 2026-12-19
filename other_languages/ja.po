@@ -13400,88 +13400,72 @@ msgid "Conceptual metaphor (Lakoff & Johnson)."
 msgstr "概念メタファー（Lakoff & Johnson）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:473
-#, fuzzy
 msgid "Dotted with arrow"
-msgstr "矢印でドット"
+msgstr "点線（片方向矢印）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:474
-#, fuzzy
 msgid "Solid with arrow"
-msgstr "矢印でソリッド"
+msgstr "実線（片方向矢印）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:475
-#, fuzzy
 msgid "Dotted without arrow"
-msgstr "矢印なしでドット"
+msgstr "点線（矢印なし）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:476
-#, fuzzy
 msgid "Solid without arrow"
-msgstr "矢印なしで固体"
+msgstr "実線（矢印なし）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:477
-#, fuzzy
 msgid "Dotted with bidirectional arrow"
-msgstr "双方向矢印でドット"
+msgstr "点線（双方向矢印）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:478
-#, fuzzy
 msgid "Solid with bidirectional arrow"
-msgstr "双方向矢印でソリッド"
+msgstr "実線（双方向矢印）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:481
-#, fuzzy
 msgid "Framework:"
-msgstr "フレームワーク:"
+msgstr "分析の枠組み："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:482
-#, fuzzy
 msgid "Search relations..."
-msgstr "検索関係..."
+msgstr "関係を検索…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:483
-#, fuzzy
 msgid "Custom label:"
-msgstr "カスタムラベル:"
+msgstr "カスタムラベル："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:484
-#, fuzzy
 msgid "Override with a custom label..."
-msgstr "カスタムラベルでオーバーライド..."
+msgstr "任意のラベルを入力して上書き…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:485
-#, fuzzy
 msgid "Color:"
-msgstr "色:"
+msgstr "色："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:486
-#, fuzzy
 msgid "Line type:"
-msgstr "ライン タイプ:"
+msgstr "線の種類："
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:488
-#, fuzzy
 msgid "Edit"
 msgstr "編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:490
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_references_import.py:158
-#, fuzzy
 msgid "Import"
 msgstr "インポート"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:492
-#, fuzzy
 msgid "Connect"
-msgstr "ログイン"
+msgstr "接続"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:494
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:955
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:996
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:1005
-#, fuzzy
 msgid "Duplicate relation"
-msgstr "重複関係"
+msgstr "関係の重複"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:495
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_graph_relations.py:956
