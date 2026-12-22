@@ -902,7 +902,7 @@ msgstr "自動コーディングの挿入エラー"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:561
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5689
 msgid "Autocoding error: "
-msgstr "自動コーディングエラー:"
+msgstr "自動コーディングエラー: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3526
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5693
@@ -921,7 +921,7 @@ msgstr "テキストのコーディング:"
 msgid ""
 "\n"
 "Code: "
-msgstr "\nコード:"
+msgstr "\nコード: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3527
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3653
@@ -931,7 +931,7 @@ msgstr "\nコード:"
 msgid ""
 "\n"
 "With: "
-msgstr "\n対象の文字列:"
+msgstr "\n対象の文字列: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3530
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3656
@@ -1018,7 +1018,7 @@ msgstr "文章のコーディング:"
 msgid ""
 "\n"
 "Using line ending: "
-msgstr "\n文末の区切り文字:"
+msgstr "\n文末の区切り文字: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3657
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5514
