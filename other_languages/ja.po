@@ -2160,7 +2160,7 @@ msgstr "降順"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/journals.py:525
 msgid "Show name like"
-msgstr "名前で絞り込む"
+msgstr "指定した文字を含む名前を表示…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/journals.py:537
 msgid "Show this coder"
@@ -2170,7 +2170,7 @@ msgstr "コーダーで絞り込む"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:1059
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/cases.py:906
 msgid "Show values like"
-msgstr "値で絞り込む"
+msgstr "指定した文字を含む値を表示…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/journals.py:545
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:1078
@@ -2185,7 +2185,7 @@ msgstr "すべての行を表示（Ctrl+A）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/journals.py:554
 msgid "Convert journal to source file"
-msgstr "研究日誌をソースファイルに変換"
+msgstr "研究日誌を分析用のテキストファイルに変換"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/journals.py:586
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/journals.py:601
