@@ -4276,7 +4276,7 @@ Not recommended unless you have many large files slowing the backup.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>0</source>
-<translation>0 の 0</translation>
+<translation>0</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4296,12 +4296,12 @@ Not recommended unless you have many large files slowing the backup.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>4</source>
-<translation>3</translation>
+<translation>4</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>5</source>
-<translation>5月5日</translation>
+<translation>5</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4381,57 +4381,57 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>8</source>
-<translation>8月8日</translation>
+<translation>8</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>10</source>
-<translation>10月10日</translation>
+<translation>10</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>12</source>
-<translation>12月12日</translation>
+<translation>12</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>14</source>
-<translation>14 日</translation>
+<translation>14</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>16</source>
-<translation>16 日</translation>
+<translation>16</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>18</source>
-<translation>18歳</translation>
+<translation>18</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>100</source>
-<translation>100円</translation>
+<translation>100</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>200</source>
-<translation>200円</translation>
+<translation>200</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>300</source>
-<translation>300円</translation>
+<translation>300</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4446,7 +4446,7 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Speaker format</source>
-<translation>スピーカー形式</translation>
+<translation>発言者名の表記形式</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4492,6 +4492,11 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>marker</source>
 <translation>マーカー</translation>
+</message>
+<message>
+<location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
+<source>marker light</source>
+<translation>マーカー（薄め）</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
