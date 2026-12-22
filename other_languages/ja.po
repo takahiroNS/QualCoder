@@ -1900,11 +1900,11 @@ msgstr "注意：置き換え前の文字列は、対象のパスに1回だけ�
 msgid ""
 "NOTE: For Windows use forward slashes to represent backslashes for folder "
 "paths"
-msgstr "注意：Windows では、フォルダーのパスを入力するときに、バックスラッシュ（\\）の代わりにスラッシュ（/）を使ってください。"
+msgstr "注意：Windows では、フォルダのパスを入力するときに、バックスラッシュ（\\）の代わりにスラッシュ（/）を使ってください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_links.py:92
 msgid "Replace the folder path"
-msgstr "フォルダーのパスを置換する"
+msgstr "フォルダのパスの置換"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_links.py:93
 msgid "Old value:"
@@ -1990,9 +1990,8 @@ msgid "Suggestion 2"
 msgstr "候補2"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/taguette_import.py:45
-#, fuzzy
 msgid "Select Taguette file"
-msgstr "Taguetteファイルを選択する"
+msgstr "Taguetteファイルの選択"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/taguette_import.py:52
 #, fuzzy
