@@ -2455,10 +2455,7 @@ msgid ""
 "disabled. Your configuration will be updated automatically. Please test if "
 "the AI access still works as expected. You might need to change to a "
 "different AI model in the settings dialog under \"Advanced AI Settings\"."
-msgstr ""
-"あなたは、まもなく無効になる古いサーバー上で「Blablador」サービスを使用しています。設定は自動的に更新されます。 AI "
-"アクセスが期待どおりに動作するかどうかをテストしてください。 「高度な AI 設定」の設定ダイアログで別の AI "
-"モデルに変更する必要がある場合があります。"
+msgstr "まもなく無効になる古いサーバー上で「Blablador」サービスを使用しています。設定は自動的に更新されます。AIへのアクセスが期待どおりに動作するかどうかをテストしてください。設定ダイアログの「高度なAI設定」で、別のAIモデルに変更する必要がある場合があります。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_llm.py:1354
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/ai_llm.py:4781
