@@ -3080,13 +3080,13 @@ msgstr "言語の変更を反映するには、ソフトウェアを再起動し
 msgid ""
 "Additional community supported languages can be installed by selecting \"Add"
 " more languages...\" in the dropdown."
-msgstr "コミュニティが提供するその他の言語は、ドロップダウンで「言語を追加...」を選択するとインストールできます。"
+msgstr "コミュニティが提供するその他の言語は、ドロップダウンで「言語を追加…」を選択するとインストールできます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:457
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:508
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:512
 msgid "Add more languages..."
-msgstr "言語を追加..."
+msgstr "言語を追加…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/settings.py:513
 msgid "Could not open the user translation folder."
