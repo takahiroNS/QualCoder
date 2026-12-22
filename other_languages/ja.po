@@ -49,7 +49,7 @@ msgstr "捕捉されない例外: "
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:4291
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:4387
 msgid "Show files like"
-msgstr "のようなファイルを表示する"
+msgstr "指定した文字列をファイル名に含むファイルを表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_file_summary.py:117
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2031
@@ -58,7 +58,7 @@ msgstr "のようなファイルを表示する"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_compare_coder_file.py:166
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:4292
 msgid "Show files by attributes"
-msgstr "属性でファイルを表示する"
+msgstr "属性でファイルを表示"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_file_summary.py:118
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2032
@@ -250,9 +250,8 @@ msgstr "\nメモ: "
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:2562
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_codes.py:3340
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:694
-#, fuzzy
 msgid "MEMO: "
-msgstr "メモ:"
+msgstr "メモ: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_file_summary.py:308
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:1892
@@ -442,8 +441,7 @@ msgstr "統計："
 msgid ""
 "Word calculations: Words use alphabet characters and include the apostrophe."
 " All other characters are word separators"
-msgstr "単語の集計： アルファベットとアポストロフィを単語を構成する文字とします。"
-" それ以外の文字は、単語の区切り文字として扱います。"
+msgstr "単語の集計：アルファベットとアポストロフィーは、単語を構成する文字として扱い、それ以外の文字は、単語の区切り文字として扱います。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_file_summary.py:647
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/report_code_summary.py:545
