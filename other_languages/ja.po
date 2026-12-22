@@ -1202,7 +1202,7 @@ msgstr "コーディングされた箇所のメモ (M)"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3949
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2115
 msgid "Add important mark (I)"
-msgstr "重要マーク（I）を追加"
+msgstr "重要マークを追加 (I)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4265
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5417
@@ -1248,7 +1248,7 @@ msgstr "AIテキスト分析"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3994
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2160
 msgid "Edit text analysis prompts"
-msgstr "テキスト分析プロンプトを編集する"
+msgstr "テキスト分析プロンプトの編集"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4298
 msgid "Undo last unmark"
@@ -1274,13 +1274,13 @@ msgstr "コードストライプ表示欄を表示"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5370
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:856
 msgid "Move margin to the left"
-msgstr "表示欄を左に移動する"
+msgstr "表示欄を左に移動"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4310
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5372
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:858
 msgid "Move margin to the right"
-msgstr "表示欄を右に移動する"
+msgstr "表示欄を右に移動"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4311
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5374
