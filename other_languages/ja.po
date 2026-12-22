@@ -1030,7 +1030,7 @@ msgstr "ファイル内の文を自動コーディング："
 msgid ""
 "\n"
 "With text fragment: "
-msgstr "\n対象の文字列:"
+msgstr "\n対象の文字列: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3685
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/case_file_manager.py:623
@@ -1096,7 +1096,7 @@ msgstr "元に戻す自動コーディングを選択"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:616
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:5368
 msgid "Undo autocoding: "
-msgstr "自動コーディングを元に戻す:"
+msgstr "自動コーディングを元に戻す: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3790
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_image.py:344
@@ -1158,7 +1158,7 @@ msgstr "ブックマークをセットしました"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:3956
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2122
 msgid "Mark (Q)"
-msgstr "マーク（Q）"
+msgstr "マーク (Q)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4244
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2409
@@ -1192,7 +1192,7 @@ msgstr "注釈 (A)"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:905
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2111
 msgid "Unmark (U)"
-msgstr "マークを解除（U）"
+msgstr "マークを解除 (U)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4262
 msgid "Memo for coded segment (M)"
