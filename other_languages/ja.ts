@@ -5383,10 +5383,10 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Show or hide the action log</source>
 <translation>アクションログの表示／非表示を切り替え</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Select an option from the Project menu</source>
-<translation type="unfinished">プロジェクトメニューからオプションを選択します</translation>
+<translation>「プロジェクト」メニューから項目を選択してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5397,7 +5397,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Select an option from the Manage menu</source>
-<translation type="unfinished">管理メニューからオプションを選択します。</translation>
+<translation>「管理」メニューから項目を選択してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5408,7 +5408,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Select an option from the coding menu</source>
-<translation type="unfinished">コーディングメニューからオプションを選択します</translation>
+<translation>「コーディング」メニューから項目を選択してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5419,12 +5419,12 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Select an option from the Analysis or Reports menu</source>
-<translation type="unfinished">分析またはレポートメニューからオプションを選択します。</translation>
+<translation>「分析」または「レポート」メニューから項目を選択してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI Agent</source>
-<translation type="unfinished">AIエージェント</translation>
+<translation>AIエージェント</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5456,10 +5456,10 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Analysis</source>
 <translation>分析</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI assisted analysis</source>
-<translation type="unfinished">AI支援分析</translation>
+<translation>AI支援分析</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5546,7 +5546,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code retrieval</source>
-<translation type="unfinished">コード検索</translation>
+<translation>コーディング箇所の検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5750,20 +5750,20 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Code text exact matches</source>
 <translation>コードテキストの完全一致</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Setup wizard</source>
-<translation type="unfinished">セットアップウィザード</translation>
+<translation>セットアップウィザード</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Rebuild internal memory</source>
-<translation type="unfinished">内部メモリを再構築</translation>
+<translation>AIメモリの再構築</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI Agent chat</source>
-<translation type="unfinished">AIエージェントのチャット</translation>
+<translation>AIエージェントチャット</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
