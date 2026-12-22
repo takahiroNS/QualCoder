@@ -1287,7 +1287,7 @@ msgstr "表示欄を右に移動"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:4004
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:862
 msgid "Highlight style"
-msgstr "強調表示スタイル"
+msgstr "ハイライトのスタイル"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4315
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5378
@@ -1359,7 +1359,7 @@ msgstr "コードを表示"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:2933
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2674
 msgid "Show codes containing the text. (Blank for all)"
-msgstr "指定したテキストを含むコードを表示する。(空欄で全て表示)"
+msgstr "指定したテキストを含むコードを表示（空欄の場合は全て表示）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:4763
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/view_image.py:1352
@@ -1487,7 +1487,7 @@ msgstr "コーディングされた領域のメモ"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:906
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:2112
 msgid "Memo coded text (M)"
-msgstr "コーディングされたテキストのメモ（M）"
+msgstr "コーディングされたテキストのメモ (M)"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5418
 msgid "Toggle important"
@@ -1525,7 +1525,7 @@ msgstr "これは通常、QualCoderの古いバージョンで旧方式のテキ
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5784
 msgid "Restructure this file to the new method now?"
-msgstr "このファイルを新しい方式に再構成しますか?"
+msgstr "このファイルを新しい方式に再構成しますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5785
 msgid ""
