@@ -5327,61 +5327,61 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Open an existing project</source>
 <translation>既存のプロジェクトを開く</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Recent projects</source>
-<translation type="unfinished">最近のプロジェクト</translation>
+<translation>最近のプロジェクト</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Choose a recently opened project to open it</source>
-<translation type="unfinished">最近開いているプロジェクトを選択</translation>
+<translation>最近開いたプロジェクトを選択して開く</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Choose a recent project</source>
-<translation type="unfinished">最近のプロジェクトを選択</translation>
+<translation>最近のプロジェクトを選択</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Recent activity</source>
-<translation type="unfinished">最近の活動</translation>
+<translation>最近の活動</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Your recent work in this project will appear here.</source>
-<translation type="unfinished">このプロジェクトでは、最近の作品が紹介されています。</translation>
+<translation>このプロジェクトでの最近の作業がここに表示されます。</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Project contents</source>
-<translation type="unfinished">プロジェクト内容</translation>
+<translation>プロジェクトの内容</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>No project open. Its contents will appear here.</source>
-<translation type="unfinished">プロジェクトが開いていません。 その内容がここに現れます。</translation>
+<translation>プロジェクトが開かれていません。プロジェクトを開くと、ここに内容が表示されます。</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Hide the action log panel</source>
-<translation type="unfinished">アクションログパネルを隠す</translation>
+<translation>アクションログパネルを非表示</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Action log</source>
-<translation type="unfinished">アクションログ</translation>
+<translation>アクションログ</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Show or hide the action log</source>
-<translation type="unfinished">アクションログを表示または非表示</translation>
+<translation>アクションログの表示／非表示を切り替え</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
