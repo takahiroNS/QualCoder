@@ -1537,7 +1537,7 @@ msgstr "保存されているテキストが更新され、すべてのコーダ
 msgid ""
 "Segments that cannot be located exactly keep their original quote and are "
 "reported for review."
-msgstr "正確な位置を特定できないセグメントは元の引用を保持したまま、確認用として報告されます。"
+msgstr "正確な位置を特定できない箇所は元の引用を保持したまま、確認用として報告されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5789
 msgid ""
@@ -1562,7 +1562,7 @@ msgid ""
 "The stored text will be rewritten and its codings (all coders), annotations "
 "and case assignments will be relocated in the new text. Segments that cannot"
 " be located exactly keep their original quote and are reported for review."
-msgstr "保存されているテキストが書き換えられ、すべてのコーダーによるコーディング、注釈、ケースの割り当てが新しいテキスト内に再配置されます。正確な位置を特定できないセグメントは元の引用を保持したまま、確認用として報告されます。"
+msgstr "保存されているテキストが書き換えられ、すべてのコーダーによるコーディング、注釈、ケースの割り当てが新しいテキスト内に再配置されます。正確な位置を特定できない箇所は元の引用を保持したまま、確認用として報告されます。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5857
 msgid "Restructure layout"
@@ -1654,7 +1654,7 @@ msgstr "注釈:"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5968
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6014
 msgid "case links:"
-msgstr "ケースのリンク:"
+msgstr "ケースの割り当て:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5970
 msgid "Relocated approximately, please review:"
@@ -1662,7 +1662,7 @@ msgstr "おおよその位置に再配置されました（要確認）:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5975
 msgid "... and more, see the log file."
-msgstr "...他にもあります。ログファイルを参照してください。"
+msgstr "…他にもあります。ログファイルを参照してください。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5980
 msgid "All segments were relocated exactly."
