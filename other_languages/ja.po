@@ -535,7 +535,7 @@ msgstr "メモを開く"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2016
 msgid "Restructure to whole paragraphs (join lines)"
-msgstr "段落単位で再構成 (改行を結合)"
+msgstr "段落単位で再構成（改行を結合）"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2018
 msgid "Restructure to one line per visual line"
@@ -646,7 +646,7 @@ msgstr "警告"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2225
 msgid "Cannot open file. Bad file link: "
-msgstr "ファイルを開けません。 ファイルのリンクが無効です: "
+msgstr "ファイルを開けません。ファイルのリンクが無効です: "
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2232
 msgid "Cannot open file: "
@@ -660,7 +660,7 @@ msgstr "PDFはパスワードで保護されています"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2252
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2309
 msgid "Reading text..."
-msgstr "テキストを読み込み中..."
+msgstr "テキストを読み込み中…"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:2318
 msgid "Could not read PDF text: "
@@ -801,7 +801,7 @@ msgstr "ファイルが選択されていません。"
 msgid ""
 "Coder \"{}\" is currently hidden. Do you want to make it visible, to see the"
 " speaker codings?"
-msgstr "コーダー \"{}\" は現在非表示です。発言者のコードを表示するために、コーダーの表示を有効にしますか？"
+msgstr "コーダー「{}」は現在非表示です。発言者のコードを表示するために、コーダーの表示を有効にしますか？"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:3299
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_av.py:753
