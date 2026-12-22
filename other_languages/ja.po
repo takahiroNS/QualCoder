@@ -4358,7 +4358,6 @@ msgid "Search values"
 msgstr "値を検索"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:189
-#, fuzzy
 msgid "(Select all)"
 msgstr "(すべて選択)"
 
@@ -4372,20 +4371,18 @@ msgid "Clear filter"
 msgstr "フィルターを解除"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:330
-#, fuzzy
 msgid "File name filter"
-msgstr "ファイル名 フィルター"
+msgstr "ファイル名フィルター"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:331
-#, fuzzy
 msgid "Search files"
-msgstr "ファイル検索"
+msgstr "ファイルを検索"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:344
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:4081
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/cases.py:1052
 msgid "Right click header row to hide columns"
-msgstr "ヘッダー行を右クリックして列を隠す"
+msgstr "ヘッダー行を右クリックして列を非表示にする"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:509
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/memo.py:389
@@ -5244,7 +5241,7 @@ msgstr "属性をケースに割り当てる（オン）／ファイルに割り
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/manage_files.py:4187
 msgid "Autocode text segments using column name"
-msgstr "列名でテキストセグメントを自動コーディング"
+msgstr "列名でテキスト箇所を自動コーディング"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/codebook.py:139
 msgid "Select plain text codes file"
