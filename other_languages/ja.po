@@ -1666,7 +1666,7 @@ msgstr "…他にもあります。ログファイルを参照してください
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5980
 msgid "All segments were relocated exactly."
-msgstr "すべてのセグメントを正確に再配置しました。"
+msgstr "すべての箇所を正確に再配置しました。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:5982
 msgid "Restructure complete"
@@ -1690,7 +1690,7 @@ msgstr "コーダー:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6015
 msgid "Segments relocated approximately (need review):"
-msgstr "おおよその位置に再配置されたセグメント(要確認):"
+msgstr "おおよその位置に再配置された箇所（要確認）:"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6040
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6045
@@ -1787,7 +1787,7 @@ msgstr "頻度"
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6260
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3422
 msgid "Coder(s)"
-msgstr "コーダー(s)"
+msgstr "コーダー"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6281
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_text.py:3450
@@ -1816,7 +1816,7 @@ msgstr "このファイルには共起が見つかりませんでした。"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6300
 msgid "Coded Text Segments"
-msgstr "コーディングされたテキストセグメント"
+msgstr "コーディングされたテキスト箇所"
 
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6320
 #: /home/qwerty/Documents/Production/Software/QualCoder/QualCoder/src/qualcoder/code_pdf.py:6355
