@@ -5285,47 +5285,47 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Project</source>
 <translation>プロジェクト</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Show the action log panel</source>
-<translation type="unfinished">アクションログパネルを表示する</translation>
+<translation>アクションログパネルを表示</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Create a new QualCoder project (Ctrl+N)</source>
-<translation type="unfinished">新しいQualCoderプロジェクト(Ctrl+N)を作成する</translation>
+<translation>新しいQualCoderプロジェクトを作成 (Ctrl+N)</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Create new project</source>
-<translation type="unfinished">新規プロジェクトの作成</translation>
+<translation>新しいプロジェクトを作成</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>New project</source>
-<translation type="unfinished">新規プロジェクト</translation>
+<translation>新しいプロジェクト</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Create a new project</source>
-<translation type="unfinished">新規プロジェクトの作成</translation>
+<translation>新しいプロジェクトを作成</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Open an existing QualCoder project (Ctrl+O)</source>
-<translation type="unfinished">既存のQualCoderプロジェクト(Ctrl+O)を開きます。</translation>
+<translation>既存のQualCoderプロジェクトを開く (Ctrl+O)</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Open project</source>
-<translation type="unfinished">プロジェクトを開く</translation>
+<translation>プロジェクトを開く</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Open an existing project</source>
-<translation type="unfinished">既存のプロジェクトを開く</translation>
+<translation>既存のプロジェクトを開く</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
