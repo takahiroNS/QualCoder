@@ -4329,7 +4329,7 @@ Not recommended unless you have many large files slowing the backup.</source>
 <source>Language</source>
 <translation>言語</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Close and open the software for the change in language to occur.
 Languages regularly updated (by human and / or AI) are: de, es, fr, ja, pt, sv, zh.
@@ -4338,13 +4338,13 @@ To do this update the config.ini  file to another language that is available.
 Find the line beginning language =
 Then update it. For example:
 language = it</source>
-<translation type="unfinished">言語の変更のためにソフトウェアを閉じて開きます。
-言語は定期的に更新されます(人間と/またはAIによって):de、es、fr、ja、pt、sv、zh。
-src/qualcoder/i18n フォルダにリストされていると追加の言語を追加できます。
-これを行うには、config.iniファイルを別の言語に更新します。
-言語の先頭の行を見つける =
-それから更新して下さい。 例えば:
-言語 = それ</translation>
+<translation>言語の変更を反映するには、QualCoderを再起動してください。
+翻訳者やAIによって定期的に更新されている言語は、de、es、fr、ja、pt、sv、zhです。
+src/qualcoder/i18nフォルダにある他の言語も追加できます。
+言語を追加するには、config.iniファイルを開きます。
+「language =」で始まる行を探し、
+使用する言語の言語コードに書き換えてください。
+例：language = it</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4441,7 +4441,7 @@ src/qualcoder/i18n フォルダにリストされていると追加の言語を�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Used when entering speaker name in transcription</source>
-<translation type="unfinished">転写時にスピーカー名を入力するときに使用される</translation>
+<translation>文字起こしで発言者名を入力するときに使用します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4451,52 +4451,52 @@ src/qualcoder/i18n フォルダにリストされていると追加の言語を�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Show the identifying numbers for files, cases, codes, et cetera.</source>
-<translation type="unfinished">ファイル、ケース、コード、および et cetera の識別番号を表示します。</translation>
+<translation>ファイル、ケース、コードなどの識別番号を表示します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Used when entering time position in transcription</source>
-<translation type="unfinished">転写時に時刻位置を入力するときに使用される</translation>
+<translation>文字起こしでタイムスタンプを入力するときに使用します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Time format</source>
 <translation>時間形式</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Codes stripe view</source>
-<translation type="unfinished">コード ストライプ ビュー</translation>
+<translation>コードストライプ表示欄</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Style</source>
 <translation>スタイル</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Where the Project, Manage, Coding, Reports and AI Agent tabs are shown</source>
-<translation type="unfinished">プロジェクト、管理、コーディング、レポート、AIエージェントのタブが表示される場所</translation>
+<translation>「プロジェクト」「管理」「コーディング」「レポート」「AIエージェント」の各タブの表示位置</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Main tabs</source>
-<translation type="unfinished">メインタブ</translation>
+<translation>メインタブ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Code highlight style</source>
-<translation type="unfinished">コードハイライトスタイル</translation>
+<translation>コードのハイライト形式</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>marker</source>
-<translation type="unfinished">マーカー</translation>
+<translation>マーカー</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>underline</source>
-<translation type="unfinished">サイトマップ</translation>
+<translation>下線</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4508,19 +4508,19 @@ src/qualcoder/i18n フォルダにリストされていると追加の言語を�
 <source>enable AI integration</source>
 <translation>人工知能の統合を可能にする</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>This allows external AI agents such as Claude Code, Codex, OpenCode, or Hermes Agent to access the currently opened QualCoder project via MCP on localhost (127.0.0.1).
 The same AI permissions apply as for the internal AI agent (Read-Only / Sandboxed / Full Access).
 This is an experimental feature. Use it with care.</source>
-<translation type="unfinished">これにより、Claude Code、Codex、OpenCode、またはHermes Agentなどの外部AIエージェントが、現在開いているQualCoderプロジェクトを localhost(127.0.0.1)でアクセスできるようになりました。
-同じAI権限は、内部AIエージェント(読み取り専用/サンドボックス/フルアクセス)として適用されます。
-実験的な機能です。 注意して使用してください。</translation>
+<translation>Claude Code、Codex、OpenCode、Hermes Agentなどの外部AIエージェントが、localhost（127.0.0.1）上のMCPを通じて、現在開いているQualCoderプロジェクトにアクセスできるようにします。
+QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専用／サンドボックス／フルアクセス）が適用されます。
+この機能は実験段階です。注意して使用してください。</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>allow external MCP access</source>
-<translation type="unfinished">外部MCPアクセスを許可</translation>
+<translation>外部からのMCPアクセスを許可</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4543,30 +4543,30 @@ This is an experimental feature. Use it with care.</source>
 - Read-only: The AI agent cannot make any changes.
 - Sandboxed (default): The AI agent cannot make changes to your codes and memos, but it can create its own.
 - Full access: The AI agent can change everything, but will usually ask for confirmation first.</source>
-<translation type="unfinished">プロジェクト内でAIエージェントに許可される動作を定義してください：
-- 読み取り専用：AIエージェントは一切の変更を行うことができません。
-- サンドボックス（デフォルト）：AIエージェントはコードやメモに変更を加えることはできませんが、独自のコードやメモを作成することは可能です。
-- フルアクセス：AIエージェントはすべてを変更できますが、通常はまず確認を求めます。</translation>
+<translation>プロジェクト内でAIエージェントに許可する操作を設定します。
+- 読み取り専用：AIエージェントは一切の変更ができません。
+- サンドボックス（既定）：AIエージェントはユーザーが作成したコードやメモを変更できませんが、独自のコードやメモを作成できます。
+- フルアクセス：AIエージェントはすべてを変更できますが、通常は変更前に確認を求めます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Read-only</source>
-<translation type="unfinished">読み取り専用</translation>
+<translation>読み取り専用</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Sandboxed</source>
-<translation type="unfinished">サンドボックス化された</translation>
+<translation>サンドボックス</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Full access</source>
-<translation type="unfinished">すべてのコンテンツへのアクセス</translation>
+<translation>フルアクセス</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Permissions:</source>
-<translation type="unfinished">権限：</translation>
+<translation>アクセス権:</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4578,10 +4578,10 @@ This is an experimental feature. Use it with care.</source>
 <source>Edit Name</source>
 <translation>編集名</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Authentication:</source>
-<translation type="unfinished">認証:</translation>
+<translation>認証:</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4591,12 +4591,12 @@ This is an experimental feature. Use it with care.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Click to open the ChatGPT sign-in page in your default browser. Use it to authorize QualCoder to access AI models through this account.</source>
-<translation type="unfinished">既定のブラウザでChatGPT のサインインページを開くにはクリックします。 このアカウントでQualCoderを認証してAIモデルにアクセスすることができます。</translation>
+<translation>クリックすると、既定のブラウザでChatGPTのサインインページが開きます。QualCoderがこのアカウントを通じてAIモデルにアクセスすることを許可してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Authenticate...</source>
-<translation type="unfinished">認証...</translation>
+<translation>認証…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4640,10 +4640,10 @@ This is an experimental feature. Use it with care.</source>
 <source>General Parameters:</source>
 <translation>一般パラメータ：</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Advanced option. Only change when you know what you are doing.</source>
-<translation type="unfinished">高度なオプション。 あなたが何をしているか知っているときだけ変更。</translation>
+<translation>詳細設定です。設定内容を理解している場合のみ変更してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
