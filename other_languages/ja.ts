@@ -5781,10 +5781,10 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Prompt library</source>
 <translation>プロンプト・ライブラリー</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Edit AI prompts that can be used in various stages of the analysis</source>
-<translation type="unfinished">分析のさまざまな段階で使用できるAIプロンプトの編集</translation>
+<translation>分析のさまざまな段階で使用するAIプロンプトを編集</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5811,65 +5811,70 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <source>Taguette import</source>
 <translation>タゲットのインポート</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Sonal import</source>
-<translation type="unfinished">ソナル輸入</translation>
+<translation>Sonalプロジェクトをインポート</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Agent sidebar view</source>
-<translation type="unfinished">エージェントサイドバービュー</translation>
+<translation>AIエージェントのサイドバー表示</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Show the AI agent conversation in a sidebar next to other workspaces</source>
-<translation type="unfinished">他のワークスペースの横にAIエージェントの会話を表示</translation>
+<translation>他のワークスペースの横にあるサイドバーにAIエージェントとの会話を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Ask the AI Agent</source>
-<translation type="unfinished">AIエージェントに質問する</translation>
+<translation>AIエージェントに質問</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI topic exploration</source>
-<translation type="unfinished">AIトピック調査</translation>
+<translation>AIトピック探索</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Explore a free-search topic together with the AI agent.</source>
-<translation type="unfinished">人工知能エージェントとの無料検索トピックを一緒に探しましょう。</translation>
+<translation>AIエージェントと一緒に、フリー検索でトピックを探索します。</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI text analysis</source>
-<translation type="unfinished">AIテキスト解析</translation>
+<translation>AIテキスト分析</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Analyse a piece of text from your empirical data together with the AI.</source>
-<translation type="unfinished">AIとともに、あなたの帝国データからテキストの一部を分析します。</translation>
+<translation>収集したデータからテキストの一部を選び、AIと一緒に分析します。</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI code analysis</source>
-<translation type="unfinished">AIコード解析</translation>
+<translation>AIコード分析</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Analyze the data collected under a certain code together with the AI agent.</source>
-<translation type="unfinished">特定のコードで収集したデータをAIエージェントとともに分析します。</translation>
+<translation>特定のコードが付けられたデータを、AIエージェントと一緒に分析します。</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Check project AI readiness</source>
-<translation type="unfinished">プロジェクトAIの信頼性をチェック</translation>
+<translation>プロジェクトのAI利用準備状況を確認</translation>
 </message>
-<message type="unfinished">
+<message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Checks whether the current QualCoder project is well prepared for working with the AI agent and produces a report</source>
-<translation type="unfinished">QualCoderプロジェクトがAIエージェントと連携してレポートを作成するために準備が整っているかどうかをチェック</translation>
+<translation>現在のQualCoderプロジェクトでAIエージェントを利用する準備が整っているかを確認し、レポートを作成します。</translation>
+</message>
+<message>
+<location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
+<source>Text statistics</source>
+<translation>テキスト統計</translation>
 </message>
 </context>
 </TS>
