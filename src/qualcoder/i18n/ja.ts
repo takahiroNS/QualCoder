@@ -343,24 +343,24 @@ Each word is excluded in the n-grams=1 Word cloud.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Reveal hidden items</source>
-<translation>隠された項目を明らかにする</translation>
+<translation>非表示の項目を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Save graph</source>
-<translation>保存グラフ</translation>
+<translation>グラフの保存</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Load graph
 Right-click for options</source>
-<translation>ロードグラフ
-オプションの右クリック</translation>
+<translation>グラフの読み込み
+右クリックで並び順を選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Delete graph</source>
-<translation>削除グラフ</translation>
+<translation>保存済みグラフの削除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
@@ -385,7 +385,7 @@ Right-click for options</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Select code branch</source>
-<translation>コードブランチを選択</translation>
+<translation>コードツリーのブランチを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
@@ -435,7 +435,7 @@ Right-click for options</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Changing to another report will lose unsaved graph.</source>
-<translation>他のレポートに変更すると、保存されていないグラフが失われます。</translation>
+<translation>別のグラフに切り替えると、保存していない変更内容が失われます。</translation>
 </message>
 </context>
 <context>
@@ -692,12 +692,13 @@ Checked - any selected codes must match exactly.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_organiser.ui" line="0"/>
 <source>Select code branch</source>
-<translation>コードブランチを選択</translation>
+<translation>コードツリーのブランチを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_organiser.ui" line="0"/>
 <source>Code organiser. Right click on codes and categories to link and merge. Add new categories. Re-structure codes tree.</source>
-<translation>コード・オーガナイザー。コードとカテゴリーを右クリックしてリンクし、マージする。新しいカテゴリを追加します。コードツリーの再構築。</translation>
+<translation>コードオーガナイザーでは、カテゴリーを追加してコードツリーを整理できます。
+コードやカテゴリーを右クリックすると、リンクやマージができます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_organiser.ui" line="0"/>
