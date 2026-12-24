@@ -4169,10 +4169,9 @@ Select 2 coders, 1 file, 1 code.</source>
 between requires 2 values separated by ; e.g. 1;100
  in and not in require 1 or more values separated by ;
 Wildcards for 'like' are % and _</source>
-<translation>属性の条件を指定してください。
-betweenには2つの値を半角のセミコロン（;）で区切って入力します（例：1;100）。
-inとnot inには1つ以上の値を入力し、複数の場合は半角のセミコロン（;）で区切ります。
-likeのワイルドカードは % と _ です。</translation>
+<translation>between：2つの値を ; で区切る（例：1;100）
+in / not in：1つ以上の値を ; で区切る
+like：ワイルドカードは % と _</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
