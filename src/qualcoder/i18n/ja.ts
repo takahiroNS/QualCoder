@@ -4200,7 +4200,7 @@ For all parameter selections</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>and</source>
-<translation>そして、</translation>
+<translation>かつ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
@@ -4237,12 +4237,12 @@ For all parameter selections</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>Operator</source>
-<translation>オペレーター</translation>
+<translation>演算子</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>Value list</source>
-<translation>価値リスト</translation>
+<translation>値の一覧</translation>
 </message>
 </context>
 <context>
@@ -4618,7 +4618,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Edit Name</source>
-<translation>編集名</translation>
+<translation>名前を編集</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4653,7 +4653,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Reasoning:</source>
-<translation>理由:</translation>
+<translation>推論レベル：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4675,7 +4675,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Temperature:</source>
-<translation>温度だ：</translation>
+<translation>温度（Temperature）：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4868,7 +4868,7 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Backup project before running these functions.</source>
-<translation>これらの関数を実行する前に、プロジェクトをバックアップしてください。</translation>
+<translation>これらの機能を実行する前に、プロジェクトをバックアップしてください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
@@ -4900,7 +4900,7 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Run merge projects</source>
-<translation>マージプロジェクトを実行する</translation>
+<translation>プロジェクトのマージを実行</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
