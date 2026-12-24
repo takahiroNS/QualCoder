@@ -1298,8 +1298,8 @@ Right-click for format options</source>
 <source>Export Cluster Graph Image
 Right-click for format options
 </source>
-<translation>クラスターグラフの画像をエクスポート
-右クリックで形式のオプションを表示</translation>
+<translation>クラスターグラフを画像としてエクスポート
+右クリックで書式設定を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
