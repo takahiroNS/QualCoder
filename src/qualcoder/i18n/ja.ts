@@ -2889,7 +2889,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Code rule with examples</source>
-<translation>コード・ルールとその例</translation>
+<translation>コーディングルールと具体例を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2922,27 +2922,27 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
 <source>Add a new coder name</source>
-<translation>新しいコーダー名を追加する</translation>
+<translation>新しいコーダー名を追加</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
 <source>New</source>
-<translation>新しい</translation>
+<translation>新規</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
 <source>Rename the selected coder. Note that this will affect the entire project.</source>
-<translation>選択したコーダーの名前を変更します。この操作はプロジェクト全体に影響を与えることに注意してください。</translation>
+<translation>選択したコーダーの名前を変更します。変更はプロジェクト全体に反映されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
 <source>Rename</source>
-<translation>名前を変更する</translation>
+<translation>名前を変更</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
 <source>Warning: There is no undo. Make a project backup first.</source>
-<translation>警告：元に戻す操作はできません。まずプロジェクトのバックアップを作成してください。</translation>
+<translation>警告：この操作は元に戻せません。事前にプロジェクトのバックアップを作成してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
@@ -2952,7 +2952,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_coder_names.ui" line="0"/>
 <source>(Go to Project &gt; Settings for more options)</source>
-<translation>(詳細なオプションについては、プロジェクト &gt; 設定に移動してください)</translation>
+<translation>（その他の設定は［プロジェクト］→［設定］で変更できます）</translation>
 </message>
 </context>
 <context>
@@ -2960,7 +2960,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>Colour selector</source>
-<translation>カラーセレクター</translation>
+<translation>色の選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
@@ -3157,7 +3157,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
 <source>Export all journals as single text file.</source>
-<translation>すべての研究日誌を単一のテキストファイルとしてエクスポート</translation>
+<translation>すべての研究日誌を1つのテキストファイルにまとめてエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
@@ -3377,7 +3377,7 @@ e.g. interview_001</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
 <source>Delete saved table display settings. </source>
-<translation>保存されたテーブル表示設定を削除します。</translation>
+<translation>保存した表の表示設定を削除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
@@ -3442,7 +3442,7 @@ CSVおよびTSVファイルの場合、列名には以下の文字を使用し�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_links.ui" line="0"/>
 <source>Click on the file name to browse to the correct file location.</source>
-<translation>ファイル名をクリックして、正しいファイルの場所を参照してください。</translation>
+<translation>ファイル名をクリックして、正しい保存場所を指定してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_links.ui" line="0"/>
@@ -3452,7 +3452,7 @@ CSVおよびTSVファイルの場合、列名には以下の文字を使用し�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_links.ui" line="0"/>
 <source>Search folders</source>
-<translation>検索フォルダ</translation>
+<translation>フォルダ内を検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_links.ui" line="0"/>
