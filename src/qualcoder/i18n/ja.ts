@@ -510,7 +510,7 @@ Right-click for options</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph_models.ui" line="0"/>
 <source>  Proximity threshold (characters):</source>
-<translation>  近接とみなす文字数：</translation>
+<translation>近接とみなす文字数：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph_models.ui" line="0"/>
@@ -845,7 +845,7 @@ Warning. No Undo option.</source>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
 <source>...</source>
-<translation>・・・</translation>
+<translation>…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
@@ -998,7 +998,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source> Edit </source>
-<translation> 編集 </translation>
+<translation>編集</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -1854,7 +1854,7 @@ Keypress 5 - Forward 5 seconds</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>...</source>
-<translation>・・・</translation>
+<translation>…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2151,7 +2151,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>...</source>
-<translation>・・・</translation>
+<translation>…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2214,7 +2214,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
 <source>...</source>
-<translation>・・・</translation>
+<translation>…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
@@ -2671,12 +2671,17 @@ Select text that is not underlined and delete or paste over.
 Avoid selecting text to delete or paste over if the selected text is underlined:
 (coded - red, annotated - yellow, case-assigned - green)
 As all assigned positions may be incorrect. </source>
-<translation>テキストの編集 
-テキストを選択せずに位置をクリックすると、テキストの入力、削除、貼り付けができます。
-下線が引かれていないテキストを選択し、削除またはペーストします。
-選択したテキストに下線が引かれている場合は、テキストを選択して削除または貼り付けることは避けてください：
-(コード化 - 赤、注釈 - 黄、ケース指定 - 緑）。
-割り当てられた位置がすべて正しくない可能性があるためです。</translation>
+<translation>テキストの編集
+
+テキストを選択せずに編集したい位置をクリックすると、文字の入力、削除、貼り付けができます。
+下線のないテキストは、範囲を選択して削除したり、別のテキストを貼り付けて置き換えたりできます。
+
+下線のある箇所を選択して削除したり、貼り付けて置き換えたりすることは避けてください。コーディングや注釈、ケースの割り当て位置がずれるおそれがあります。
+
+下線の色と意味
+赤：コーディング箇所
+黄：注釈のある箇所
+緑：ケースに割り当てられた箇所</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2768,7 +2773,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>...</source>
-<translation>・・・</translation>
+<translation>…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -4144,7 +4149,7 @@ Select 2 coders, 1 file, 1 code.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_comparisons.ui" line="0"/>
 <source>Coders:</source>
-<translation>コーダー:</translation>
+<translation>コーダー：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_comparisons.ui" line="0"/>
@@ -4580,7 +4585,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>...</source>
-<translation>・・・</translation>
+<translation>…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4616,7 +4621,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Permissions:</source>
-<translation>アクセス権:</translation>
+<translation>アクセス権：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4631,7 +4636,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Authentication:</source>
-<translation>認証:</translation>
+<translation>認証：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
