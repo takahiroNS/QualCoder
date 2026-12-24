@@ -395,22 +395,22 @@ Right-click for options</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Show coded segments of text files</source>
-<translation>テキストファイルのコード化されたセグメントを表示する</translation>
+<translation>テキストファイルのコーディング箇所を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Show coding memos of coded segments</source>
-<translation>コーディングされたセグメントのコーディングメモを表示する</translation>
+<translation>各コーディング箇所のメモを表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Show coded areas of image files</source>
-<translation>画像ファイルのコード化された領域を表示する</translation>
+<translation>画像ファイルのコーディング領域を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Show coded av segments</source>
-<translation>コード化されたオーディオ/ビデオ・セグメントを表示</translation>
+<translation>音声・動画のコーディング区間を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
@@ -1765,7 +1765,7 @@ To set a bookmark press B</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Show codings flagged important</source>
-<translation>重要なフラグを付けたコーディングを表示する</translation>
+<translation>重要フラグ付きのコードを表示する</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2055,7 +2055,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Coded area:</source>
-<translation>コード化された領域：</translation>
+<translation>コーディング領域：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2065,7 +2065,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Show codings flagged important</source>
-<translation>重要なフラグを付けたコーディングを表示する</translation>
+<translation>重要フラグ付きのコードを表示する</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2852,17 +2852,17 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Show previous coding of selected code</source>
-<translation>選択したコードの前のコーディングを表示</translation>
+<translation>選択中のコードの前のコーディング箇所を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Show next coding of selected code.</source>
-<translation>選択したコードの次のコーディングを表示します。</translation>
+<translation>選択中のコードの次のコーディング箇所を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Show codings flagged important</source>
-<translation>重要なフラグを付けたコーディングを表示する</translation>
+<translation>重要フラグ付きのコードを表示する</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -3907,7 +3907,7 @@ Attribute selection will override files or cases selected in the left-hand-side 
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Filter results for those marked Important</source>
-<translation>重要のマークが付いた結果を絞り込む</translation>
+<translation>重要フラグ付きの結果のみを表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
