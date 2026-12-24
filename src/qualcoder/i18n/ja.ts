@@ -2700,12 +2700,12 @@ As all assigned positions may be incorrect. </source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>txt</source>
-<translation>ログイン</translation>
+<translation>txt</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>html</source>
-<translation>ツイート</translation>
+<translation>html</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -3868,27 +3868,27 @@ Attribute selection will override files or cases selected in the left-hand-side 
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>html</source>
-<translation>ツイート</translation>
+<translation>html</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>txt</source>
-<translation>ログイン</translation>
+<translation>txt</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>odt</source>
-<translation>ログイン</translation>
+<translation>odt</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>xlsx</source>
-<translation>ログイン</translation>
+<translation>xlsx</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>csv</source>
-<translation>ログイン</translation>
+<translation>csv</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
