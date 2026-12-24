@@ -1449,7 +1449,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
 <source>.</source>
-<translation>お問い合わせ</translation>
+<translation>.</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
@@ -1603,7 +1603,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Actions</source>
-<translation>行動</translation>
+<translation>操作</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1618,7 +1618,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Remove selected files from case</source>
-<translation>ケースから選択したファイルを削除する</translation>
+<translation>選択したファイルのケースへの割り当てを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1809,7 +1809,7 @@ Keypress 5 - Forward 5 seconds</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>1.0x</source>
-<translation>1.0xの</translation>
+<translation>1.0x</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2025,12 +2025,12 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
 <source>Perspective: normal vision</source>
-<translation>遠近法：通常の視力</translation>
+<translation>色覚タイプ: 通常の色覚</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
 <source>Change perspective</source>
-<translation>視点を変える</translation>
+<translation>色覚タイプを切り替える</translation>
 </message>
 </context>
 <context>
@@ -2604,8 +2604,8 @@ Right-click to change automatic searching options</source>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Text fragment to auto code sentences.
 Right click for options: all (default), first, code within code.</source>
-<translation>テキスト断片を自動コード化します。
-右クリックでオプション選択：すべて（デフォルト）、最初のみ、コード内コード。</translation>
+<translation>指定した文字列を含む文を自動コーディングします。
+右クリックで対象を選択：すべて（初期設定）、最初のみ、別のコードの範囲内。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2734,7 +2734,7 @@ Review edited text to confirm code positions are correct. Press button to Undo e
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Apply REGEX to autocoding for exact text and sentences buttons.
 https://www.datacamp.com/cheat-sheet/regular-expresso</source>
-<translation>REGEX をオートコーディングに適用して、正確なテキストとセンテンス・ボタンを作成する。
+<translation>テキストの完全一致と文単位の自動コーディングに正規表現を使用します。
 https://www.datacamp.com/cheat-sheet/regular-expresso</translation>
 </message>
 <message>
