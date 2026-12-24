@@ -727,7 +727,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_reference_editor.ui" line="0"/>
 <source>Reference Editor</source>
-<translation>リファレンス・エディター</translation>
+<translation>文献の編集</translation>
 </message>
 </context>
 <context>
@@ -3474,32 +3474,32 @@ e.g. from C:/users/OldUser/Images to C:/usersNewUser/Images</source>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Reference manager</source>
-<translation>リファレンス・マネージャー</translation>
+<translation>文献の管理</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Assign selected file(s) to selected reference. Press L or Link button below.</source>
-<translation>選択したファイルを選択した参照に割り当てます。下のLまたはLinkボタンを押してください。</translation>
+<translation>選択したファイルを選択中の文献に関連付けます。Lキーまたは下のリンクボタンを押してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Hide assigned files</source>
-<translation>割り当てられたファイルを隠す</translation>
+<translation>割り当て済みのファイルを非表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Hide assigned references</source>
-<translation>割り当てられた参照を隠す</translation>
+<translation>割り当て済みの文献を非表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Delete selected reference</source>
-<translation>選択した参照を削除する</translation>
+<translation>選択した文献を削除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Link selected files to selected reference</source>
-<translation>選択したファイルを選択したリファレンスにリンクする</translation>
+<translation>選択したファイルを選択中の文献にリンク</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
@@ -3509,7 +3509,7 @@ e.g. from C:/users/OldUser/Images to C:/usersNewUser/Images</source>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Edit reference</source>
-<translation>参照を編集</translation>
+<translation>文献を編集</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
@@ -3523,7 +3523,8 @@ Word matching uses words from reference title.
 Strong matches with 70% or more matching words are linked.
 Linking may be incorrect.
 Review after applying the function.</source>
-<translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;未割り当てのファイル名へのリファレンスを自動的にリンクします。&lt;/p&gt;&lt;p&gt;ワードマッチはリファレンスタイトルの単語を使用します。&lt;/p&gt;&lt;p&gt;70%以上の単語が一致する強いマッチがリンクされます。&lt;/p&gt;&lt;p&gt;リンクが正しくない場合があります。&lt;/p&gt;&lt;p&gt;機能適用後に見直してください。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+<translation>未割り当てのファイル名と文献タイトルの単語を照合し、一致率が70％を超える文献のうち、最も一致率の高いものに自動でリンクします。
+誤ってリンクされることがあるため、実行後に結果を確認してください。</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
@@ -5764,7 +5765,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Import references RIS format</source>
-<translation>参考文献のインポート RISフォーマット</translation>
+<translation>RIS形式の文献をインポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
