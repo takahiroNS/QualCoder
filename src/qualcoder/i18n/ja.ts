@@ -1356,17 +1356,17 @@ ALL（すべて引用符で囲む）"123", "abc"</translation>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>NONE</source>
-<translation>メニュー</translation>
+<translation>NONE</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>MINIMAL</source>
-<translation>ミニマル</translation>
+<translation>MINIMAL</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>ALL</source>
-<translation>お問い合わせ</translation>
+<translation>ALL</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
@@ -1655,12 +1655,12 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cases.ui" line="0"/>
 <source>Cases</source>
-<translation>事例</translation>
+<translation>ケース</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cases.ui" line="0"/>
 <source>Double click case name to change the name. Click on Memo to edit a memo for the case. Click on Files to link files and file text to the case.</source>
-<translation>ケース名をダブルクリックして、名前を変更します。メモ]をクリックすると、ケースのメモを編集できます。ファイル]をクリックして、ファイルとファイルテキストをケースにリンクします。</translation>
+<translation>ケース名をダブルクリックすると、名前を変更できます。［メモ］をクリックすると、ケースのメモを編集できます。［ファイル］をクリックすると、ファイルやファイル内のテキストをケースに関連付けることができます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cases.ui" line="0"/>
@@ -1689,7 +1689,7 @@ CSVまたはXLSXファイルからインポートします。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cases.ui" line="0"/>
 <source>.</source>
-<translation>お問い合わせ</translation>
+<translation>.</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cases.ui" line="0"/>
@@ -1709,7 +1709,7 @@ CSVまたはXLSXファイルからインポートします。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cases.ui" line="0"/>
 <source>Cases: </source>
-<translation>事例: </translation>
+<translation>ケース: </translation>
 </message>
 </context>
 <context>
@@ -4988,12 +4988,12 @@ or reduce (negative numbers)</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
 <source>;</source>
-<translation>;;;</translation>
+<translation>;</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
 <source>|</source>
-<translation>お問い合わせ</translation>
+<translation>|</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
