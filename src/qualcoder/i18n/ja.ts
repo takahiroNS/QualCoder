@@ -5313,7 +5313,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_error_dlg.ui" line="0"/>
 <source>Uncaught exception</source>
-<translation>未捕捉の例外</translation>
+<translation>処理されなかった例外</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_error_dlg.ui" line="0"/>
@@ -5323,7 +5323,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_error_dlg.ui" line="0"/>
 <source>Error traceback (most recent call last):</source>
-<translation>エラーのトレースバック（最新の呼び出しが最後）：</translation>
+<translation>エラーのトレースバック（最後に実行された処理が末尾に表示されます）：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_error_dlg.ui" line="0"/>
@@ -5509,7 +5509,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI</source>
-<translation>人工知能</translation>
+<translation>AI</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5524,7 +5524,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Create New Project</source>
-<translation>新規プロジェクトの作成</translation>
+<translation>新しいプロジェクトを作成</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5621,7 +5621,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Contents</source>
-<translation>内容</translation>
+<translation>マニュアルを開く</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5647,7 +5647,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Coding comparison</source>
-<translation>コーディング比較</translation>
+<translation>コーダー間のコーディング比較</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5662,7 +5662,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Export codebook as ODT file</source>
-<translation>コードブックをODTファイルとしてエクスポート</translation>
+<translation>コードブックをODT形式でエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5753,7 +5753,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Coding comparison by file</source>
-<translation>ファイル別コーディング比較</translation>
+<translation>ファイル別のコーダー間比較</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5768,7 +5768,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Export codebook with memos as ODT file</source>
-<translation>メモを含むコードブックをODTファイルとしてエクスポート</translation>
+<translation>メモ付きコードブックをODT形式でエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5788,7 +5788,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Import plain text codes list</source>
-<translation>プレーンテキストコードリストのインポート</translation>
+<translation>プレーンテキスト形式のコード一覧をインポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5829,7 +5829,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI assisted coding</source>
-<translation>人工知能によるコーディング支援</translation>
+<translation>AIによるコーディング支援</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5864,12 +5864,12 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code counts by file/case</source>
-<translation>ファイル/ケースごとのコード数</translation>
+<translation>ファイル別・ケース別のコード数</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Taguette import</source>
-<translation>タゲットのインポート</translation>
+<translation>Taguetteプロジェクトをインポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
