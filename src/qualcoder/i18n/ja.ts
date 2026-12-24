@@ -1020,7 +1020,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Code relations</source>
-<translation>コード関係</translation>
+<translation>コード間の関係</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1142,7 +1142,7 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Summary statistics</source>
-<translation>サマリー統計</translation>
+<translation>要約統計</translation>
 </message>
 </context>
 <context>
@@ -2506,7 +2506,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
 <source>Code summary</source>
-<translation>コード概要</translation>
+<translation>コードの概要</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
@@ -2526,7 +2526,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
 <source>Code summary report</source>
-<translation>コード・サマリー・レポート</translation>
+<translation>コードの概要レポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
@@ -3057,7 +3057,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
 <source>File summary</source>
-<translation>ファイル概要</translation>
+<translation>ファイルの概要</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
@@ -3077,7 +3077,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
 <source>File summary report</source>
-<translation>ファイル概要レポート</translation>
+<translation>ファイルの概要レポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
@@ -5705,7 +5705,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Project summary</source>
-<translation>プロジェクト概要</translation>
+<translation>プロジェクトの概要</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5715,7 +5715,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code relations</source>
-<translation>コード関係</translation>
+<translation>コード間の関係</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5735,12 +5735,12 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>File summary</source>
-<translation>ファイル概要</translation>
+<translation>ファイルの概要</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code summary</source>
-<translation>コード概要</translation>
+<translation>コードの概要</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
