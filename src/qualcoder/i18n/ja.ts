@@ -1492,7 +1492,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
 <source>Delete the selected chat</source>
-<translation>選択したチャットを削除する</translation>
+<translation>選択したチャットを削除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
@@ -1512,12 +1512,12 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
 <source>Create a new chat</source>
-<translation>新しいチャットを作成する</translation>
+<translation>新しいチャットを作成</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
 <source>New</source>
-<translation>新しい</translation>
+<translation>新規</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
@@ -1563,7 +1563,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
 <source>Enter your question here and press Enter to continue the chat</source>
-<translation>ここに質問を入力し、Enterキーを押してチャットを続けます。</translation>
+<translation>ここに質問を入力し、Enterキーを押して送信してください。</translation>
 </message>
 </context>
 <context>
@@ -1614,7 +1614,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Add selected files to case</source>
-<translation>選択したファイルをケースに追加する</translation>
+<translation>選択したファイルをケースに追加</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1776,12 +1776,12 @@ To set a bookmark press B</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Ctrl P or Ctrl D Play/Pause</source>
-<translation>Ctrl P または Ctrl D 再生/一時停止</translation>
+<translation>再生／一時停止（Ctrl+P または Ctrl+D）</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Rewind 5 seconds. Ctrl + R</source>
-<translation>5秒巻き戻す。Ctrl + R</translation>
+<translation>5秒巻き戻す（Ctrl+R）</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2004,7 +2004,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
 <source>Codes colour scheme. Select colours in order. Select codes. Apply.</source>
-<translation>コード配色。順番に色を選択します。コードを選択します。適用する。</translation>
+<translation>適用する順に色を選択し、対象のコードを選択してから、［コードに色を適用］をクリックしてください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
@@ -2015,12 +2015,12 @@ Then a menu of options will open.</source>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
 <source>Clear selection</source>
-<translation>クリアセレクション</translation>
+<translation>選択を解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
 <source>Apply colours to codes</source>
-<translation>コードに色を付ける</translation>
+<translation>コードに色を適用</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_colours.ui" line="0"/>
@@ -2126,7 +2126,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Set default colour for new codes</source>
-<translation>新しいコードのデフォルトの色を設定する</translation>
+<translation>新しいコードの既定の色を設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2723,7 +2723,7 @@ Review edited text to confirm code positions are correct. Press button to Undo e
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Set default colour for new codes</source>
-<translation>新しいコードのデフォルトの色を設定する</translation>
+<translation>新しいコードの既定の色を設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
