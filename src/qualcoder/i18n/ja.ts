@@ -1526,9 +1526,15 @@ If unchecked: Each qualitative answer will be an individual text file within the
 - Sandboxed (default): The AI agent cannot make changes to your codes and memos, but it can create its own.
 - Full access: The AI agent can change everything, but will usually ask for confirmation first.</source>
 <translation>プロジェクト内でAIエージェントに許可する操作を設定します。
-・読み取り専用：AIエージェントは一切変更を加えられません。
-・サンドボックス（初期設定）：AIエージェントはユーザーのコードやメモを変更できませんが、独自のコードやメモを作成できます。
-・フルアクセス：AIエージェントはすべてを変更できますが、通常は事前に確認を求めます。</translation>
+
+・読み取り専用
+AIエージェントはプロジェクトに変更を加えることができません。
+
+・サンドボックス（既定）
+AIエージェントはユーザーが作成したコードやメモを変更できませんが、独自のコードやメモを作成できます。
+
+・フルアクセス
+AIエージェントはプロジェクト内のすべてを変更できますが、通常は変更前に確認を求めます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_chat.ui" line="0"/>
@@ -1887,8 +1893,8 @@ Use | to code multiple texts.</source>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Search for text.
 Check Case sensitive to match case.</source>
-<translation>文字列を検索します。
-大文字と小文字を区別する場合はチェックを入れてください。</translation>
+<translation>テキストを検索します。
+大文字と小文字を区別するには、［大文字と小文字を区別］にチェックを入れてください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2556,9 +2562,10 @@ check Case sensitive for case sensitive search
 check All files for searching all files search
 
 Right-click to change automatic searching options</source>
-<translation>テキストを検索
-「大文字と小文字を区別」にチェックすると、大文字と小文字を区別して検索します。
-「すべてのファイル」にチェックすると、すべてのファイルを検索します。
+<translation>テキストを検索します。
+
+大文字と小文字を区別するには、［大文字と小文字を区別］にチェックを入れてください。
+すべてのファイルを検索するには、［すべてのファイル］にチェックを入れてください。
 
 右クリックで自動検索の設定を変更できます。</translation>
 </message>
@@ -2636,12 +2643,19 @@ A ‘?’ after a character will match one or none times that character, e.g. �
 A ‘*’ after a character will match zero or more times.
 ‘\. will match the dot symbol, ‘\?’ will match the question mark. ‘\n’ will match the line ending symbol.
 Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
-<translation>正規表現で検索します。
-ドット「.」はワイルドカードです。例えば「.ears」は「bears」と「years」に一致します。
-文字の後の「?」は、その文字が0回または1回あることを表します。例えば「bears?」は「bear」と「bears」に一致します。
-文字の後の「*」は、その文字が0回以上続くことを表します。
-「\.」はドット記号、「\?」は疑問符、「\n」は行末記号に一致します。
-正規表現のチートシート: www.rexegg.com/regex-quickstart.html</translation>
+<translation>検索には正規表現を使用します。
+
+「.」は改行を除く任意の1文字に一致します。
+例：「.ears」は「bears」や「years」に一致します。
+
+「?」は直前の文字が0回または1回出現する場合に一致します。
+例：「bears?」は「bear」と「bears」に一致します。
+
+「*」は直前の文字が0回以上出現する場合に一致します。
+
+「\.」はピリオド、「\?」は疑問符、「\n」は改行に一致します。
+
+正規表現の早見表：www.rexegg.com/regex-quickstart.html</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -3172,10 +3186,17 @@ A ‘*’ after a character will match zero or more times.
 ‘\. will match the dot symbol, ‘\?’ will match the question mark. ‘\n’ will match the line ending symbol.
 Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
 <translation>検索には正規表現を使用します。
-「.」は任意の1文字に一致します。例：「.ears」は「bears」と「years」に一致します。
-「?」は直前の文字が0回または1回出現する場合に一致します。例：「bears?」は「bear」と「bears」に一致します。
+
+「.」は改行を除く任意の1文字に一致します。
+例：「.ears」は「bears」や「years」に一致します。
+
+「?」は直前の文字が0回または1回出現する場合に一致します。
+例：「bears?」は「bear」と「bears」に一致します。
+
 「*」は直前の文字が0回以上出現する場合に一致します。
+
 「\.」はピリオド、「\?」は疑問符、「\n」は改行に一致します。
+
 正規表現の早見表：www.rexegg.com/regex-quickstart.html</translation>
 </message>
 <message>
@@ -3193,7 +3214,7 @@ Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
 <source>Search for text.
 check All journals for searching all journals</source>
 <translation>テキストを検索します。
-すべての研究日誌を検索するには、「すべての研究日誌を検索」にチェックを入れてください。</translation>
+すべての研究日誌を検索するには、［すべての研究日誌を検索］にチェックを入れてください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
@@ -4599,9 +4620,15 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 - Sandboxed (default): The AI agent cannot make changes to your codes and memos, but it can create its own.
 - Full access: The AI agent can change everything, but will usually ask for confirmation first.</source>
 <translation>プロジェクト内でAIエージェントに許可する操作を設定します。
-- 読み取り専用：AIエージェントは一切の変更ができません。
-- サンドボックス（既定）：AIエージェントはユーザーが作成したコードやメモを変更できませんが、独自のコードやメモを作成できます。
-- フルアクセス：AIエージェントはすべてを変更できますが、通常は変更前に確認を求めます。</translation>
+
+・読み取り専用
+AIエージェントはプロジェクトに変更を加えることができません。
+
+・サンドボックス（既定）
+AIエージェントはユーザーが作成したコードやメモを変更できませんが、独自のコードやメモを作成できます。
+
+・フルアクセス
+AIエージェントはプロジェクト内のすべてを変更できますが、通常は変更前に確認を求めます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -5061,7 +5088,7 @@ red underline = Assigned to code or annotation</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
 <source>Search for text.</source>
-<translation>文字列を検索します。</translation>
+<translation>テキストを検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
@@ -5082,11 +5109,18 @@ A ‘?’ after a character will match one or none times that character, e.g. �
 A ‘*’ after a character will match zero or more times.
 ‘\. will match the dot symbol, ‘\?’ will match the question mark. ‘\n’ will match the line ending symbol.
 Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
-<translation>検索には正規表現が使用できます。
-「.」は任意の1文字に一致します。例えば「.ears」は「bears」や「years」に一致します。
-文字の後に「?」を付けると、直前の文字が0回または1回出現する場合に一致します。例えば「bears?」は「bear」や「bears」に一致します。
-文字の後に「*」を付けると、直前の文字が0回以上繰り返される場合に一致します。
+<translation>検索には正規表現を使用します。
+
+「.」は改行を除く任意の1文字に一致します。
+例：「.ears」は「bears」や「years」に一致します。
+
+「?」は直前の文字が0回または1回出現する場合に一致します。
+例：「bears?」は「bear」と「bears」に一致します。
+
+「*」は直前の文字が0回以上出現する場合に一致します。
+
 「\.」はピリオド、「\?」は疑問符、「\n」は改行に一致します。
+
 正規表現の早見表：www.rexegg.com/regex-quickstart.html</translation>
 </message>
 <message>
@@ -5270,7 +5304,7 @@ Forward 5 seconds. Press 5</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_text.ui" line="0"/>
 <source>Search for text.</source>
-<translation>テキストを検索する。</translation>
+<translation>テキストを検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_text.ui" line="0"/>
@@ -5286,10 +5320,17 @@ A ‘*’ after a character will match zero or more times.
 ‘\. will match the dot symbol, ‘\?’ will match the question mark. ‘\n’ will match the line ending symbol.
 Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
 <translation>検索には正規表現を使用します。
-「.」は任意の1文字に一致します。例：「.ears」は「bears」と「years」に一致します。
-「?」は直前の文字が0回または1回出現する場合に一致します。例：「bears?」は「bear」と「bears」に一致します。
+
+「.」は改行を除く任意の1文字に一致します。
+例：「.ears」は「bears」や「years」に一致します。
+
+「?」は直前の文字が0回または1回出現する場合に一致します。
+例：「bears?」は「bear」と「bears」に一致します。
+
 「*」は直前の文字が0回以上出現する場合に一致します。
+
 「\.」はピリオド、「\?」は疑問符、「\n」は改行に一致します。
+
 正規表現の早見表：www.rexegg.com/regex-quickstart.html</translation>
 </message>
 <message>
