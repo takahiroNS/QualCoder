@@ -4881,29 +4881,29 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Dynamic update text content</source>
-<translation>テキストコンテンツの動的更新</translation>
+<translation>テキストファイルの差し替え</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Run update text content</source>
-<translation>テキスト内容の更新を実行する</translation>
+<translation>テキストの更新を実行</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Select text file to update</source>
-<translation>更新するテキストファイルを選択する</translation>
+<translation>更新対象のテキストファイルを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Select replacement text file</source>
-<translation>置換テキストファイルを選択する</translation>
+<translation>差し替え用のテキストファイルを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Merge project into this project</source>
-<translation>プロジェクトをこのプロジェクトにマージする</translation>
+<translation>現在のプロジェクトに別のプロジェクトをマージ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
@@ -4913,17 +4913,17 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Select project to merge</source>
-<translation>マージするプロジェクトを選択する</translation>
+<translation>マージするプロジェクトを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Select project to merge into this project</source>
-<translation>このプロジェクトにマージするプロジェクトを選択する</translation>
+<translation>現在のプロジェクトにマージするプロジェクトを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Change text positions</source>
-<translation>テキスト位置の変更</translation>
+<translation>コーディング位置の一括変更</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
@@ -4947,7 +4947,7 @@ or reduce (negative numbers)</source>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Run</source>
-<translation>実行する</translation>
+<translation>実行</translation>
 </message>
 </context>
 <context>
@@ -4955,7 +4955,7 @@ or reduce (negative numbers)</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
 <source>SQL_statements</source>
-<translation>SQL_ステートメント</translation>
+<translation>SQL文</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
@@ -5005,7 +5005,7 @@ or reduce (negative numbers)</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
 <source>All fields quoted with quotation marks.</source>
-<translation>すべてのフィールドを引用符で囲む。</translation>
+<translation>すべてのフィールドを二重引用符で囲む</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
@@ -5050,7 +5050,7 @@ red underline = Assigned to code or annotation</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
 <source>Transcription:</source>
-<translation>テープ起こし：</translation>
+<translation>文字起こし：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
@@ -5150,7 +5150,7 @@ Ctrl+S または Ctrl+P</translation>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
 <source>Audio:</source>
-<translation>オーディオ：</translation>
+<translation>音声：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
