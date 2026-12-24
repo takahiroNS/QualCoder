@@ -1111,7 +1111,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Search results for text</source>
-<translation>テキストの検索結果</translation>
+<translation>検索結果内でテキストを検索</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -2516,7 +2516,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
 <source>Search results for text</source>
-<translation>テキストの検索結果</translation>
+<translation>検索結果内でテキストを検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
@@ -3068,7 +3068,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
 <source>Search results for text</source>
-<translation>テキストの検索結果</translation>
+<translation>検索結果内でテキストを検索</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
@@ -3911,7 +3911,7 @@ Attribute selection will override files or cases selected in the left-hand-side 
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>File and case matrix options</source>
-<translation>ファイルおよびケースマトリックスのオプション</translation>
+<translation>ファイル別・ケース別のマトリックスを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
@@ -3959,7 +3959,7 @@ Change Settings for number of characters and display style.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Search results for text</source>
-<translation>テキストの検索結果</translation>
+<translation>検索結果内でテキストを検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
@@ -3981,12 +3981,12 @@ Set this before running results.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>A - z</source>
-<translation>A - Z</translation>
+<translation>コード名（昇順）</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Z - a</source>
-<translation>郵便番号</translation>
+<translation>コード名（降順）</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
@@ -4050,8 +4050,7 @@ Set this before running results.</source>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
 <source>To compare coding.
 Select two coders, one file, one code.</source>
-<translation>コーディングの比較
-2人のコーダー、1つのファイル、1つのコードを選択します。</translation>
+<translation>コーディングを比較するには、2人のコーダーと、ファイル、コードをそれぞれ1つずつ選択してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
@@ -4061,7 +4060,7 @@ Select two coders, one file, one code.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
 <source>Coders selected</source>
-<translation>選ばれたコーダー</translation>
+<translation>選択したコーダー</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
@@ -4071,7 +4070,7 @@ Select two coders, one file, one code.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
 <source>Export ODT file</source>
-<translation>ODTファイルのエクスポート</translation>
+<translation>ODTファイルにエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
@@ -4083,7 +4082,7 @@ Select 2 coders, 1 file, 1 code.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_compare_coder_file.ui" line="0"/>
 <source>Statistics explanation</source>
-<translation>統計の説明</translation>
+<translation>統計指標の説明を表示</translation>
 </message>
 </context>
 <context>
@@ -4164,7 +4163,7 @@ Select 2 coders, 1 file, 1 code.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>Attribute selection parameters</source>
-<translation>属性選択パラメータ</translation>
+<translation>属性の選択条件</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
@@ -4225,7 +4224,7 @@ For all parameter selections</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>Delete saved filter settings</source>
-<translation>保存されたフィルター設定を削除する</translation>
+<translation>保存したフィルター設定を削除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
