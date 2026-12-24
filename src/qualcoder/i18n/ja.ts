@@ -3392,16 +3392,20 @@ Does not work with PDF files. Instead extract the plain text and only import the
 The pseudonyms are stored in the qda data folder as pseudonyms.json
 After all text files are imported, remove this file from the project folder and store it securely.
 </source>
-<translation>仮名化（データの匿名化）
-テキストファイルをインポートする前に、置換対象となる名前やフレーズのリストを作成してください。
-以下のファイル形式に適用されます：docx、epub、htm、html、md、rtf、odt、txt、定性列の調査インポート。
-仮名置換は大文字小文字を区別します。
-したがって「Tom」と「TOM」には別々の項目が必要です。
+<translation>仮名化（データの非識別化）
 
-PDFファイルでは機能しません。代わりにPDFからプレーンテキストを抽出し、プレーンテキストのみをインポートしてください。
+テキストファイルをインポートする前に、仮名に置き換える名前や語句の一覧を作成してください。
 
-仮名はqdaデータフォルダ内のpseudonyms.jsonに保存されます。
-全テキストファイルのインポート完了後、このファイルをプロジェクトフォルダから削除し、安全に保管してください。</translation>
+対象ファイル形式：docx、epub、htm、html、md、rtf、odt、txt
+質問紙をインポートする際は、質的データの列も対象になります。
+
+置換時には大文字と小文字が区別されます。
+例えば、「Tom」と「TOM」は別々に登録する必要があります。
+
+PDFファイルには適用できません。PDFからプレーンテキストを抽出し、抽出したテキストのみをインポートしてください。
+
+元の名前や語句と仮名の対応表は、プロジェクトフォルダ（.qda）内にpseudonyms.jsonとして保存されます。
+すべてのテキストファイルのインポートが完了したら、このファイルをプロジェクトフォルダの外に移動し、安全に保管してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
@@ -3420,11 +3424,12 @@ Formatted like below for name detection.
 For csv and tsv files, please avoid using the following in the column names:  , ; |
 
 Surveys with many entries (e.g. more than 1,000) please wait, as importation will be slow.</source>
-<translation>インポートに関する注意事項
+<translation>質問紙のインポート
 
-CSVおよびTSVファイルの場合、列名には以下の文字を使用しないでください：  , ; |
+CSV・TSVファイルの列名には、次の記号を使用しないでください。
+カンマ（,）、セミコロン（;）、縦線（|）
 
-エントリ数が非常に多いアンケート（例：1,000件以上）については、インポートに時間がかかるため、しばらくお待ちください。</translation>
+回答件数が多い場合（例：1,000件を超える場合）は、インポートに時間がかかります。しばらくお待ちください。</translation>
 </message>
 </context>
 <context>
