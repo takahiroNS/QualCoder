@@ -390,7 +390,7 @@ Right-click for options</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Clear</source>
-<translation>クリア</translation>
+<translation>グラフの全項目を消去</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
@@ -1894,7 +1894,7 @@ Use | to code multiple texts.</source>
 <source>Search for text.
 Check Case sensitive to match case.</source>
 <translation>テキストを検索します。
-大文字と小文字を区別するには、［大文字と小文字を区別］にチェックを入れてください。</translation>
+大文字と小文字を区別するには、［大文字と小文字を区別して検索］にチェックを入れてください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2564,8 +2564,8 @@ check All files for searching all files search
 Right-click to change automatic searching options</source>
 <translation>テキストを検索します。
 
-大文字と小文字を区別するには、［大文字と小文字を区別］にチェックを入れてください。
-すべてのファイルを検索するには、［すべてのファイル］にチェックを入れてください。
+大文字と小文字を区別するには、［大文字と小文字を区別して検索］にチェックを入れてください。
+検索対象をすべてのファイルに広げるには、［すべてのファイルを検索］にチェックを入れてください。
 
 右クリックで自動検索の設定を変更できます。</translation>
 </message>
@@ -3356,7 +3356,7 @@ Text files (from any source) are exported from the text stored in the database a
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
 <source>Export file from project folder as a linked file.
 Cannot export text transcription file associated with an audio or video as a linked file.</source>
-<translation>プロジェクトフォルダー内のファイルを外部に移動し、リンクファイルとして管理します。
+<translation>プロジェクトフォルダ内のファイルを外部に移動し、リンクファイルとして管理します。
 音声・動画に関連付けられた文字起こしファイルは対象外です。</translation>
 </message>
 <message>
@@ -3594,7 +3594,7 @@ Review after applying the function.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_memo.ui" line="0"/>
 <source>Clear</source>
-<translation>クリア</translation>
+<translation>全文消去</translation>
 </message>
 </context>
 <context>
@@ -4220,7 +4220,7 @@ Do not use apostrophe or comma in any values.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>Clear</source>
-<translation>クリア</translation>
+<translation>条件をクリア</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
