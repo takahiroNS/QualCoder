@@ -338,7 +338,7 @@ Each word is excluded in the n-grams=1 Word cloud.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
 <source>Click on the graph area and press + or W to zoom in. Press - or Q to zoom in or zoom out.</source>
-<translation>グラフ領域をクリックし、＋またはWを押してズームインする。またはQを押して拡大または縮小します。</translation>
+<translation>グラフ領域をクリックし、＋キーまたはWキーで拡大、−キーまたはQキーで縮小します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_graph.ui" line="0"/>
@@ -682,7 +682,7 @@ Checked - any selected codes must match exactly.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_organiser.ui" line="0"/>
 <source>Click on the graph area and press + or W to zoom in. Press - or Q to zoom in or zoom out.</source>
-<translation>グラフ領域をクリックし、＋またはWを押してズームインする。またはQを押して拡大または縮小します。</translation>
+<translation>グラフ領域をクリックし、＋キーまたはWキーで拡大、−キーまたはQキーで縮小します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_organiser.ui" line="0"/>
@@ -758,7 +758,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_codes_by_segments.ui" line="0"/>
 <source>Report Segment Codings</source>
-<translation>レポートセグメントの符号化</translation>
+<translation>テキスト区間別のコーディングレポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_codes_by_segments.ui" line="0"/>
@@ -832,7 +832,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
 <source>Duplicate</source>
-<translation>重複</translation>
+<translation>複製</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
@@ -952,12 +952,12 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Select coders</source>
-<translation>選りすぐりのコーダー</translation>
+<translation>コーダーを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Free search</source>
-<translation>無料検索</translation>
+<translation>自由検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -1095,7 +1095,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Relationship</source>
-<translation>人間関係</translation>
+<translation>関係</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1127,7 +1127,7 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>E</source>
-<translation>Eメール</translation>
+<translation>E</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
