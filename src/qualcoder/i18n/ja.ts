@@ -2740,7 +2740,7 @@ https://www.datacamp.com/cheat-sheet/regular-expresso</translation>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>REGEX</source>
-<translation>リベックス</translation>
+<translation>正規表現</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2838,7 +2838,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Click here to define the options for the AI based search</source>
-<translation>すべてのコーディングを表示する</translation>
+<translation>クリックしてAI検索の条件を設定します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2903,7 +2903,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>.</source>
-<translation>お問い合わせ</translation>
+<translation>.</translation>
 </message>
 </context>
 <context>
@@ -2964,7 +2964,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>* Used</source>
-<translation>* 中古</translation>
+<translation>* 使用中</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
@@ -2974,27 +2974,27 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>Normal</source>
-<translation>ノーマル</translation>
+<translation>通常の色覚</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>Red weak</source>
-<translation>赤が弱い</translation>
+<translation>1型3色覚</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>Red blind</source>
-<translation>赤いブラインド</translation>
+<translation>1型2色覚</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>Green weak</source>
-<translation>グリーン・ウィーク</translation>
+<translation>2型3色覚</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_colour_selector.ui" line="0"/>
 <source>Green blind</source>
-<translation>グリーンブラインド</translation>
+<translation>2型2色覚</translation>
 </message>
 </context>
 <context>
