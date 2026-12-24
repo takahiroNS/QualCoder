@@ -2545,8 +2545,9 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Auto code with exact text.
 Right click for options: all, first, last, within another code.</source>
-<translation>正確なテキストで自動コード化。
-オプションを表示するには右クリック：すべて、最初、最後、別のコード内。</translation>
+<translation>入力したテキストに一致する箇所を自動コーディングします。
+右クリックでオプションを変更できます。
+すべて／最初／最後／指定したコードの範囲内</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2655,12 +2656,12 @@ Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Show memos</source>
-<translation>メモを表示する</translation>
+<translation>メモを表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Show annotations</source>
-<translation>注釈の表示</translation>
+<translation>注釈を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2686,12 +2687,12 @@ As all assigned positions may be incorrect. </source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>odt highlight</source>
-<translation>odtのハイライト</translation>
+<translation>ハイライト付きODT</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>odt comment</source>
-<translation>odt コメント</translation>
+<translation>コメント付きODT</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2773,12 +2774,12 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Select document font and size</source>
-<translation>文書用のフォントとサイズを選択してください</translation>
+<translation>文書のフォントとサイズを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Exit Edit text </source>
-<translation>テキストの編集を終了する </translation>
+<translation>テキストの編集を終了</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2788,12 +2789,12 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Documents</source>
-<translation>書類</translation>
+<translation>文書</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Select a document</source>
-<translation>ドキュメントを選択する</translation>
+<translation>文書を選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2828,12 +2829,12 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>AI Assistance</source>
-<translation>人工知能による支援</translation>
+<translation>AIによる支援</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Use the AI to find data</source>
-<translation>人工知能を使ってデータを見つける</translation>
+<translation>AIを使ってデータを検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2843,7 +2844,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>&lt;Start AI Search&gt;</source>
-<translation>人工知能の検索を開始する</translation>
+<translation>AI検索を開始</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
