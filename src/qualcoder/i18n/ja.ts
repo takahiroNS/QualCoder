@@ -4637,7 +4637,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Description:</source>
-<translation>説明 :</translation>
+<translation>説明：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4652,12 +4652,12 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Advanced AI Options...</source>
-<translation>高度な人工知能オプション</translation>
+<translation>高度なAIオプション…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>   Top_p:</source>
-<translation>トップ p:</translation>
+<translation>top_p：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4667,19 +4667,19 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Select an available AI model. The large model is used for most of the AI features in QualCoder.</source>
-<translation>利用可能な人工知能モデルを選択します。大きなモデルは、QualCoder のほとんどの人工知能機能に使用されます。</translation>
+<translation>利用可能なAIモデルを選択してください。大型モデルは、QualCoderのほとんどのAI機能で使用されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>&lt;select available model&gt;</source>
-<translation>利用可能なモデルを選択してください</translation>
+<translation>利用可能なモデルを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>1.0</source>
-<translation>1.0 の</translation>
+<translation>1.0</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4699,17 +4699,17 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>API Base URL:</source>
-<translation>API ベース URL:</translation>
+<translation>APIベースURL：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>If selected, the conversations will be in the same language as the rest of the user interface. You can select this language at the top of this window.</source>
-<translation>選択した場合、会話は他のユーザーインターフェイスと同じ言語で表示されます。この言語は、このウィンドウの上部で選択できます。</translation>
+<translation>チェックを入れると、AIとの会話に画面の表示言語を使用します。表示言語は、このウィンドウの上部で選択できます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>same as UI</source>
-<translation>ユーザーインターフェースと同じ</translation>
+<translation>画面の表示言語と同じ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4724,34 +4724,33 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Enter the name of your language here</source>
-<translation>ここに言語名を入力してください</translation>
+<translation>AIとの会話に使用する言語名を入力してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>context window:</source>
-<translation>コンテキストウィンドウ:</translation>
+<translation>コンテキストウィンドウ：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Large Model:</source>
-<translation>大型モデル:</translation>
+<translation>大型モデル：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Select an available AI model (can be the same as the large model). The fast model is used for simple tasks only.</source>
-<translation>利用可能な人工知能モデルを選択します (大規模モデルと同じにすることもできます)。高速モデルは単純なタスクにのみ使用されます。</translation>
+<translation>利用可能なAIモデルを選択してください。大型モデルと同じモデルも選択できます。高速モデルは、簡単な処理にのみ使用されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Language for AI conversations: </source>
-<translation>人工知能の会話のための言語： </translation>
+<translation>AIとの会話に使用する言語：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>   Fast Model:</source>
-<translation>高速モデル:
-</translation>
+<translation>高速モデル：</translation>
 </message>
 </context>
 <context>
