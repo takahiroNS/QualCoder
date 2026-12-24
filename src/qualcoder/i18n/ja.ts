@@ -3582,22 +3582,22 @@ Review after applying the function.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_move_resize_rectangle.ui" line="0"/>
 <source>Move horizontally</source>
-<translation>水平移動</translation>
+<translation>横方向の移動量</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_move_resize_rectangle.ui" line="0"/>
 <source>Move vertically</source>
-<translation>垂直に動く</translation>
+<translation>縦方向の移動量</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_move_resize_rectangle.ui" line="0"/>
 <source>Resize horizontally</source>
-<translation>水平リサイズ</translation>
+<translation>幅の変更量</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_move_resize_rectangle.ui" line="0"/>
 <source>Resize vertically</source>
-<translation>縦方向のリサイズ</translation>
+<translation>高さの変更量</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_move_resize_rectangle.ui" line="0"/>
@@ -3610,7 +3610,7 @@ Review after applying the function.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_move_resize_rectangle.ui" line="0"/>
 <source>Enter the amount of change required. e.g. 10 for 10 pixels or -10 for a reduction of 10 pixels.</source>
-<translation>例：10ピクセルの場合は10、10ピクセル減らす場合は-10。</translation>
+<translation>変更量をピクセル単位で入力してください。例えば、幅を10ピクセル広げる場合は10、狭める場合は-10と入力します。</translation>
 </message>
 </context>
 <context>
@@ -3723,7 +3723,7 @@ Case sensitive, add multiple entries for each: e.g. Tom Jones  and TOM JONES</so
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_pseudonyms.ui" line="0"/>
 <source>Click on a row to delete entry.</source>
-<translation>行をクリックすると項目が削除されます。</translation>
+<translation>削除する項目の行をクリックしてください。</translation>
 </message>
 </context>
 <context>
@@ -3736,17 +3736,18 @@ Case sensitive, add multiple entries for each: e.g. Tom Jones  and TOM JONES</so
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_refi_export_endings.ui" line="0"/>
 <source>No change to line endings</source>
-<translation>行末に変更はない</translation>
+<translation>改行コードを変更しない</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_refi_export_endings.ui" line="0"/>
 <source>Add line ending character for MAXQDA importation</source>
-<translation>MAXQDAインポートに行末文字を追加</translation>
+<translation>MAXQDAへのインポート用に改行コードを変更する</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_refi_export_endings.ui" line="0"/>
 <source>REFI-QDA project export. Plain text representation may need adjustment of line endings so that codes do not shift on import into other software.</source>
-<translation>REFI-QDAプロジェクトのエクスポート。プレーンテキスト表現では、他のソフトウェアにインポートする際にコードがずれないように、行末の調整が必要な場合があります。</translation>
+<translation>REFI-QDAプロジェクトのエクスポート
+他のソフトウェアにインポートしたときにコーディング箇所がずれないよう、プレーンテキストの改行コードを調整する必要がある場合があります。</translation>
 </message>
 </context>
 <context>
@@ -3759,7 +3760,7 @@ Case sensitive, add multiple entries for each: e.g. Tom Jones  and TOM JONES</so
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_frequencies.ui" line="0"/>
 <source>Code and category frequencies: overall and by coder</source>
-<translation>コードとカテゴリーの頻度：全体およびコーダー別</translation>
+<translation>コードとカテゴリーの出現頻度（全体・コーダー別）</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_frequencies.ui" line="0"/>
@@ -3926,12 +3927,12 @@ Attribute selection will override files or cases selected in the left-hand-side 
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Memo reporting options</source>
-<translation>メモ報告オプション</translation>
+<translation>レポートに含めるメモを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Display summary statistics</source>
-<translation>要約統計を表示する</translation>
+<translation>要約統計を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
