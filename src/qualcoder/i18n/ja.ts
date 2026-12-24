@@ -4920,12 +4920,12 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Change text code end positions ALL codes ALL files for current owner.</source>
-<translation>テキストコードの終了位置を変更する すべてのコード 現在の所有者のためのすべてのファイル。</translation>
+<translation>全ファイルで、現在のコーダーによるコーディングの終了位置を一括変更します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
 <source>Change text code start positions ALL codes ALL files for current owner.</source>
-<translation>テキストコードの開始位置を変更する すべてのコード 現在の所有者のためのすべてのファイル。</translation>
+<translation>全ファイルで、現在のコーダーによるコーディングの開始位置を一括変更します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_special_functions.ui" line="0"/>
@@ -5002,7 +5002,7 @@ or reduce (negative numbers)</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_SQL.ui" line="0"/>
 <source>Quote</source>
-<translation>引用</translation>
+<translation>引用符で囲む</translation>
 </message>
 </context>
 <context>
@@ -5147,7 +5147,7 @@ Ctrl+S または Ctrl+P</translation>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
 <source>Scroll transcript while playing. (Transcript is read only)</source>
-<translation>再生中にトランスクリプトをスクロールします。(読み上げのみ）</translation>
+<translation>再生に合わせて文字起こしをスクロールします（読み取り専用）。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
@@ -5159,7 +5159,7 @@ Ctrl + Shift + &lt; decrease play rate, minimum 0.1</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
 <source>1.0x</source>
-<translation>1.0xの</translation>
+<translation>1.0x</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_av.ui" line="0"/>
@@ -5288,16 +5288,16 @@ Regex cheatsheet: www.rexegg.com/regex-quickstart.html</source>
 <source>Avoid selecting sections of text with a combination of not underlined (not coded / annotated / case-assigned) and underlined (coded, annotated, case-assigned).
 Positions of the underlying codes / annotations / case-assigned may not correctly adjust if text is typed over or deleted.
 Do not code this text until you reload Coding - Code Text from the menu bar.</source>
-<translation>下線なし（コードなし／注釈あり／ケース指定あり）と下線あり（コードあり／注釈あり／ケース指定あり）の組み合わせでテキストのセクションを選択することは避けてください。
-テキストを打ち直したり、削除したりすると、コード/注釈/大文字小文字の位置が正しく調整されないことがあります。
-メニューバーから「コーディング - コードテキスト」を再読み込みするまで、このテキストをコーディングしないでください。</translation>
+<translation>下線のない部分と下線のある部分（コード、注釈、ケースへの割り当てがある箇所）をまとめて選択するのは避けてください。
+上書きや削除をすると、コード、注釈、ケースへの割り当ての位置がずれるおそれがあります。
+編集後は［コーディング］→［コード・テキスト］を開き直してからコーディングしてください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_text.ui" line="0"/>
 <source>Do not select sections of text with a combination of not underlined (not coded / annotated / case-assigned) and underlined (coded, annotated, case-assigned). Positions of the underlying codes / annotations / case-assigned may not correctly adjust if selected text is typed over or deleted.
 Do not code this text until you reload Coding - Code Text from the menu bar.</source>
-<translation>下線なし(コードなし/注釈あり/ケース指定あり)と下線あり(コードあり/注釈あり/ケース指定あり)の組み合わせでテキストのセクションを選択しないでください。選択したテキストを打ち直したり、削除したりすると、コード/注釈/ケースアサイ ントの位置が正しく調整されないことがあります。
-メニューバーから「コーディング - コードテキスト」を再読み込みするまで、このテキストをコーディングしないでください。</translation>
+<translation>下線の有無が異なる部分をまとめて選択しないでください。上書きや削除で、コード、注釈、ケースへの割り当ての位置がずれるおそれがあります。
+編集後は［コーディング］→［コード・テキスト］を開き直してからコーディングしてください。</translation>
 </message>
 </context>
 <context>
@@ -5526,7 +5526,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Close Project</source>
-<translation>プロジェクト終了</translation>
+<translation>プロジェクトを閉じる</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5593,7 +5593,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Import Attributes</source>
-<translation>インポート属性</translation>
+<translation>属性のインポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5795,7 +5795,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code pdf</source>
-<translation>コードpdf</translation>
+<translation>PDFのコーディング</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
