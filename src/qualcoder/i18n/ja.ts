@@ -16,7 +16,7 @@
 <message>
 <location filename="../src/GUI_UIs/ui_attribute.ui" line="0"/>
 <source>Character</source>
-<translation>キャラクター</translation>
+<translation>文字列</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_attribute.ui" line="0"/>
@@ -49,7 +49,7 @@
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Sunburst and treemap charts</source>
-<translation>サンバースト・チャートとトレマップ・チャート</translation>
+<translation>サンバーストとツリーマップ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -73,8 +73,9 @@
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>If portions of a text file are assigned to a case, the code frequency and total text characters may be incorrect.
 Codings from the entire text file are used for the calculations.</source>
-<translation>テキストファイルの一部が症例に割り当てられている場合、コード頻度とテキスト文字数の合計が正しくない可能性があります。
-計算には、テキストファイル全体のコードが使用されます。</translation>
+<translation>テキストファイルの一部のみがケースに割り当てられている場合、
+コードの出現頻度やテキストの総文字数が不正確になる可能性があります。
+計算には、テキストファイル全体のコードデータが使用されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -89,7 +90,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Filter out values below:</source>
-<translation>以下の値を除外する：</translation>
+<translation>指定値未満を除外：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -133,7 +134,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Character attributes</source>
-<translation>キャラクター属性</translation>
+<translation>文字列属性</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -188,7 +189,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Max words</source>
-<translation>最大文字数</translation>
+<translation>最大単語数</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -209,7 +210,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>n-grams</source>
-<translation>エングラム</translation>
+<translation>n-gram</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -241,7 +242,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Maximum words</source>
-<translation>最大文字数</translation>
+<translation>最大単語数</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
