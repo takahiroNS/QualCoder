@@ -34,7 +34,7 @@
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Charts displayed in the default web browser</source>
-<translation>デフォルトのウェブブラウザで表示されるチャート</translation>
+<translation>チャートは既定のウェブブラウザーで表示されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -55,7 +55,7 @@
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Select coder</source>
-<translation>コーダーの選択</translation>
+<translation>コーダーを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -95,7 +95,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Enter number for filter cut off</source>
-<translation>フィルターカットオフの数値を入力</translation>
+<translation>表示する値の下限を入力してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -195,17 +195,17 @@ Codings from the entire text file are used for the calculations.</source>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Reverse colour range</source>
-<translation>リバースカラーレンジ</translation>
+<translation>配色の順序を反転</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Reverse range</source>
-<translation>リバースレンジ</translation>
+<translation>順序を反転</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Number of conjoined words in phrase. Stopwords applies to selection of 1 word only.</source>
-<translation>フレーズ内の結合語の数。Stopwordsは1語のみの選択に適用されます。</translation>
+<translation>ひとまとまりとして扱う単語数を指定します。1語の場合はストップワードを除外し、2語以上の場合はすべての単語がストップワードであるフレーズを除外します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -215,7 +215,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>1=One word, 3=3 word phrase, 4=4 word phrase</source>
-<translation>1=1語、3=3語フレーズ、4=4語フレーズ</translation>
+<translation>1＝1語、2＝2語のフレーズ、3＝3語のフレーズ、4＝4語のフレーズ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -227,7 +227,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Upper count limiter</source>
-<translation>上限カウントリミッター</translation>
+<translation>件数の上限</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -270,7 +270,7 @@ Each word is excluded in the n-grams=1 Word cloud.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Select stopwords list by language</source>
-<translation>言語ごとにストップワードリストを選択する</translation>
+<translation>言語別のストップワードリストを選択</translation>
 </message>
 </context>
 <context>
@@ -2531,7 +2531,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_summary.ui" line="0"/>
 <source>Select stopwords list by language</source>
-<translation>言語ごとにストップワードリストを選択する</translation>
+<translation>言語別のストップワードリストを選択</translation>
 </message>
 </context>
 <context>
@@ -3082,7 +3082,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_file_summary.ui" line="0"/>
 <source>Select stopwords list by language</source>
-<translation>言語ごとにストップワードリストを選択する</translation>
+<translation>言語別のストップワードリストを選択</translation>
 </message>
 </context>
 <context>
