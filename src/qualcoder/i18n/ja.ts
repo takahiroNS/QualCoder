@@ -1007,7 +1007,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Filter with the help of attributes</source>
-<translation>属性の助けを借りてフィルタリングする</translation>
+<translation>属性で絞り込む</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -1278,7 +1278,7 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
 <source>Select files by attributes</source>
-<translation>属性でファイルを選択する</translation>
+<translation>属性でファイルを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
@@ -1585,7 +1585,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_assign_attribute.ui" line="0"/>
 <source>Assign attribute to:</source>
-<translation>属性の割り当て:</translation>
+<translation>属性の割り当て先：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_assign_attribute.ui" line="0"/>
@@ -1608,7 +1608,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Auto assign file text to case</source>
-<translation>ファイルテキストを自動的にケースに割り当てる</translation>
+<translation>ファイル内のテキストをケースに自動で割り当てる</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1623,12 +1623,12 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Hide assigned files</source>
-<translation>割り当てられたファイルを隠す</translation>
+<translation>割り当て済みのファイルを非表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Can assign text in a file to this case. Right click to mark selected text in a file to assign to this case.</source>
-<translation>ファイル内のテキストをこのケースに割り当てることができます。右クリックで、このケースに割り当てるファイル内の選択したテキストをマークします。</translation>
+<translation>ファイル内のテキストを選択し、右クリックして［マーク］を選ぶと、このケースに割り当てられます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1738,7 +1738,7 @@ CSVまたはXLSXファイルからインポートします。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Show files with selected file attributes</source>
-<translation>選択したファイル属性のファイルを表示する</translation>
+<translation>ファイル属性で絞り込んで表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2170,7 +2170,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Show files using selected file attributes</source>
-<translation>選択したファイル属性を使用してファイルを表示する</translation>
+<translation>ファイル属性で絞り込んで表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2457,7 +2457,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
 <source>Show files with file attributes</source>
-<translation>ファイル属性を持つファイルを表示する</translation>
+<translation>ファイル属性で絞り込んで表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
@@ -2817,7 +2817,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Show files with file attributes</source>
-<translation>ファイル属性を持つファイルを表示する</translation>
+<translation>ファイル属性で絞り込んで表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -3208,7 +3208,7 @@ check All journals for searching all journals</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
 <source>Add Attribute</source>
-<translation>属性を追加する</translation>
+<translation>属性を追加</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
@@ -4182,7 +4182,7 @@ Do not use apostrophe or comma in any values.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
 <source>Clear attribute selections</source>
-<translation>属性選択をクリアする</translation>
+<translation>属性の選択を解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
