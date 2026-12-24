@@ -818,7 +818,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
 <source>AI Prompts Library</source>
-<translation>プロンプト・ライブラリー</translation>
+<translation>AIプロンプトライブラリ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
@@ -900,7 +900,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
 <source>Prompt text (this will be send to the AI):</source>
-<translation>プロンプトテキスト（これは人工知能に送信されます）：</translation>
+<translation>プロンプト本文（AIに送信されます）：</translation>
 </message>
 </context>
 <context>
@@ -928,7 +928,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Send not only the name but also the memo associated with a code to the AI?</source>
-<translation>名前だけでなく、コードに関連するメモも人工知能に送るのか？</translation>
+<translation>コード名に加えて、コードのメモもAIに送信します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -938,7 +938,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>If deselected (default), the AI searches for new material only. Segments already coded with this code are excluded from the results.</source>
-<translation>非選択（デフォルト）の場合、AIは新しい素材のみを検索する。すでにこのコードでコード化されているセグメントは結果から除外される。</translation>
+<translation>チェックを外した場合（既定）、AIはこのコードがまだ割り当てられていない箇所のみを検索します。すでにこのコードでコーディングした箇所は検索結果から除外されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -968,7 +968,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Enter a good descriptive name for what you are looking for.</source>
-<translation>探しているものを説明するのに適した名前を入力してください。</translation>
+<translation>検索するトピックや現象を具体的に表す名前を入力してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -978,17 +978,17 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Give a short description so that the AI can better understand what you are looking for</source>
-<translation>人工知能があなたが探しているものをよりよく理解できるように、簡単な説明をしてください。</translation>
+<translation>AIが検索内容を理解しやすいように、簡単な説明を入力してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>2) How to analyze the data?</source>
-<translation>2) データをどのように分析するか？</translation>
+<translation>2）データをどのように分析しますか？</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Analytic Prompt:</source>
-<translation>分析的なプロンプト：</translation>
+<translation>分析用プロンプト：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -1003,7 +1003,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>3) Filter the data?</source>
-<translation>3) データにフィルタをかける？</translation>
+<translation>3）データを絞り込みますか？</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -2750,11 +2750,10 @@ Limited to names up to 63 characters long.
 The name must be at the start of a new line.
 Formatted like below for name detection.
 "Name:", "{Name}, or "[Name]"</source>
-<translation>スピーカーをマークする。
-名前は最大63文字まで。
-名前は必ず改行の先頭に配置すること。
-名前の検出用に以下のようにフォーマットする。
-「Name:」, 「{Name}」, または 「[Name]」</translation>
+<translation>発言者にマークを付けます。
+発言者名は63文字以内で、各行の先頭に入力してください。
+発言者名を検出できる表記形式の例：
+「名前:」「{名前}」「[名前]」</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -4763,7 +4762,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_speakers.ui" line="0"/>
 <source>Identifier:</source>
-<translation>識別子：</translation>
+<translation>表記形式：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_speakers.ui" line="0"/>
@@ -4775,8 +4774,10 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_speakers.ui" line="0"/>
 <source>Detect speakers: scan the selected files with the checked identifiers. Detection only runs when you press this button, so changing identifiers or files with many documents does not freeze the dialog. The scan shows progress and can be cancelled.</source>
-<translation>発言者を検出：チェックを入れた識別子を使って、選択したファイルから発言者を検出します。
-多数の文書を扱う場合でも、識別子やファイルの変更時に画面が応答しなくなるのを防ぐため、このボタンを押したときだけ検出を実行します。
+<translation>選択した表記形式に基づいて、指定したファイルから発言者を検出します。
+
+多数の文書を扱う際に、表記形式やファイルを変更するたびに画面が応答しなくなるのを防ぐため、このボタンを押したときだけ検出を実行します。
+
 検出中は進捗状況が表示され、途中でキャンセルできます。</translation>
 </message>
 <message>
@@ -4818,7 +4819,7 @@ Name:、#Name:、@Name:、[Name]、{Name}、または独自のパターンを使
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_speakers.ui" line="0"/>
 <source>Number of speakers and turns detected with the current identifier and files.</source>
-<translation>現在の識別子と選択したファイルで検出された発言者数と発言回数です。</translation>
+<translation>現在の表記形式に基づいて、選択したファイルから検出された発言者数と発言回数です。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_speakers.ui" line="0"/>
@@ -5834,12 +5835,12 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>AI related Settings</source>
-<translation>人工知能関連の設定</translation>
+<translation>AI関連の設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Prompt library</source>
-<translation>プロンプト・ライブラリー</translation>
+<translation>プロンプトライブラリ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
