@@ -144,7 +144,7 @@ Codings from the entire text file are used for the calculations.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
 <source>Case</source>
-<translation>事例</translation>
+<translation>ケース</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_charts.ui" line="0"/>
@@ -1575,7 +1575,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_assign_attribute.ui" line="0"/>
 <source>Cases</source>
-<translation>事例</translation>
+<translation>ケース</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_assign_attribute.ui" line="0"/>
@@ -1633,7 +1633,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Case:</source>
-<translation>事例:</translation>
+<translation>ケース:</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1718,7 +1718,7 @@ CSVまたはXLSXファイルからインポートします。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Code Audio Video</source>
-<translation>コード オーディオ ビデオ</translation>
+<translation>音声・動画のコーディング</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2539,7 +2539,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Code Text</source>
-<translation>コード・テキスト</translation>
+<translation>テキストのコーディング</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -5290,14 +5290,14 @@ Positions of the underlying codes / annotations / case-assigned may not correctl
 Do not code this text until you reload Coding - Code Text from the menu bar.</source>
 <translation>下線のない部分と下線のある部分（コード、注釈、ケースへの割り当てがある箇所）をまとめて選択するのは避けてください。
 上書きや削除をすると、コード、注釈、ケースへの割り当ての位置がずれるおそれがあります。
-編集後は［コーディング］→［コード・テキスト］を開き直してからコーディングしてください。</translation>
+コーディングの再開前に、［コーディング］→［テキストのコーディング］を開き直してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_view_text.ui" line="0"/>
 <source>Do not select sections of text with a combination of not underlined (not coded / annotated / case-assigned) and underlined (coded, annotated, case-assigned). Positions of the underlying codes / annotations / case-assigned may not correctly adjust if selected text is typed over or deleted.
 Do not code this text until you reload Coding - Code Text from the menu bar.</source>
 <translation>下線の有無が異なる部分をまとめて選択しないでください。上書きや削除で、コード、注釈、ケースへの割り当ての位置がずれるおそれがあります。
-編集後は［コーディング］→［コード・テキスト］を開き直してからコーディングしてください。</translation>
+コーディングの再開前に、［コーディング］→［テキストのコーディング］を開き直してください。</translation>
 </message>
 </context>
 <context>
@@ -5553,7 +5553,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Cases</source>
-<translation>事例</translation>
+<translation>ケース</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5568,7 +5568,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code text</source>
-<translation>コード・テキスト</translation>
+<translation>テキストのコーディング</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5659,7 +5659,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code image</source>
-<translation>コード画像</translation>
+<translation>画像のコーディング</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5674,7 +5674,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code audio/video</source>
-<translation>コード・オーディオ/ビデオ</translation>
+<translation>音声・動画のコーディング</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
