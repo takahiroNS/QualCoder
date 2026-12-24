@@ -1743,7 +1743,7 @@ CSVまたはXLSXファイルからインポートします。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Clear file filter</source>
-<translation>ファイルフィルターをクリアする</translation>
+<translation>ファイルのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -1755,7 +1755,7 @@ To set a bookmark press B</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Clear code filter</source>
-<translation>コードフィルターをクリアする</translation>
+<translation>コードのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -1770,8 +1770,7 @@ To set a bookmark press B</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>Find code</source>
-<translation>コードを検索
-</translation>
+<translation>コードを検索</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2146,7 +2145,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Coder visibility</source>
-<translation>コーダーの可視性</translation>
+<translation>コーダーの表示設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2176,12 +2175,12 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Clear file filter</source>
-<translation>ファイルフィルターをクリアする</translation>
+<translation>ファイルのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
 <source>Clear code filter</source>
-<translation>コードフィルターをクリアする</translation>
+<translation>コードのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_image.ui" line="0"/>
@@ -2209,7 +2208,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
 <source>Coder visibility</source>
-<translation>コーダーの可視性</translation>
+<translation>コーダーの表示設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
@@ -2463,7 +2462,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
 <source>Clear file filter</source>
-<translation>ファイルフィルターをクリアする</translation>
+<translation>ファイルのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
@@ -2493,7 +2492,7 @@ ODTレポート：コーディングしたテキストと画像領域のレポ�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
 <source>Clear code filter</source>
-<translation>コードフィルターをクリアする</translation>
+<translation>コードのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
@@ -2763,7 +2762,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Coder visibility</source>
-<translation>コーダーの可視性</translation>
+<translation>コーダーの表示設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2823,7 +2822,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Clear file filter</source>
-<translation>ファイルフィルターをクリアする</translation>
+<translation>ファイルのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -2878,7 +2877,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Clear code filter</source>
-<translation>コードフィルターをクリアする</translation>
+<translation>コードのフィルターを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
