@@ -1026,22 +1026,22 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Relations between codes in text files.</source>
-<translation>テキストファイルのコード間の関係。</translation>
+<translation>テキストファイル内のコード間の関係</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Export file</source>
-<translation>ファイルのエクスポート</translation>
+<translation>Excelファイルにエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Calculate</source>
-<translation>計算する</translation>
+<translation>計算</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>This coder</source>
-<translation>このコーダー</translation>
+<translation>現在のコーダー</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1051,7 +1051,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Select text files.</source>
-<translation>テキストファイルを選択する。</translation>
+<translation>テキストファイルを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1101,12 +1101,12 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Boxplots of distance between code pairs.</source>
-<translation>コードペア間の距離の箱ひげ図。</translation>
+<translation>コード間の距離を箱ひげ図で表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Search Results for:</source>
-<translation>検索結果</translation>
+<translation>結果内を検索：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1133,7 +1133,7 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Select text files by attributes</source>
-<translation>テキストファイルを属性で選択する</translation>
+<translation>属性でテキストファイルを選択</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1254,12 +1254,12 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
 <source>Export to file</source>
-<translation>ファイルへのエクスポート</translation>
+<translation>ファイルにエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
 <source>Hide blank lines</source>
-<translation>空白行を隠す</translation>
+<translation>空白行を非表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
