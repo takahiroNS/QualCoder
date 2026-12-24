@@ -626,12 +626,12 @@ Right-click for options</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_matching_segments.ui" line="0"/>
 <source>Export Excel file</source>
-<translation>エクセルファイルのエクスポート</translation>
+<translation>Excelにエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_matching_segments.ui" line="0"/>
 <source>Run</source>
-<translation>実行する</translation>
+<translation>実行</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_matching_segments.ui" line="0"/>
@@ -736,17 +736,17 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_save_query.ui" line="0"/>
 <source>Save Query</source>
-<translation>クエリーの保存</translation>
+<translation>クエリの保存</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_save_query.ui" line="0"/>
 <source>Query name:</source>
-<translation>クエリー名:</translation>
+<translation>クエリ名：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_save_query.ui" line="0"/>
 <source>Query Group</source>
-<translation>クエリーグループ</translation>
+<translation>クエリグループ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_save_query.ui" line="0"/>
@@ -770,7 +770,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_codes_by_segments.ui" line="0"/>
 <source>Run report</source>
-<translation>レポートを実行する</translation>
+<translation>レポートを実行</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_codes_by_segments.ui" line="0"/>
@@ -790,7 +790,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_report_codes_by_segments.ui" line="0"/>
 <source>Export to Excel</source>
-<translation>エクセルファイルのエクスポート</translation>
+<translation>Excelにエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_codes_by_segments.ui" line="0"/>
@@ -828,7 +828,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
 <source>New</source>
-<translation>新しい</translation>
+<translation>新規</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_edit_prompts.ui" line="0"/>
@@ -933,7 +933,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Send memo to AI</source>
-<translation>人工知能にメモを送る</translation>
+<translation>AIにメモを送信</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -943,7 +943,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Include coded segments</source>
-<translation>コード化されたセグメントを含む</translation>
+<translation>コーディング済みの箇所を含める</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -973,7 +973,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
 <source>Description:</source>
-<translation>説明する：</translation>
+<translation>説明：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_ai_search.ui" line="0"/>
@@ -1171,7 +1171,7 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_comparison_table.ui" line="0"/>
 <source>Hide blank lines</source>
-<translation>空白行を隠す</translation>
+<translation>空白行を非表示</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_comparison_table.ui" line="0"/>
@@ -1734,7 +1734,7 @@ CSVまたはXLSXファイルからインポートします。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
 <source>File memo</source>
-<translation>ファイルメモ</translation>
+<translation>ファイルのメモ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_av.ui" line="0"/>
@@ -2234,7 +2234,7 @@ Then a menu of options will open.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
 <source>Set a default colour for new codes, instead of a random colour</source>
-<translation>新しいコードにランダムな色を割り当てず、デフォルトの色を使用</translation>
+<translation>新しいコードにランダムな色を割り当てず、既定の色を使用</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_pdf.ui" line="0"/>
@@ -5859,7 +5859,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code co-occurrence</source>
-<translation>コード共起</translation>
+<translation>コードの共起</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
