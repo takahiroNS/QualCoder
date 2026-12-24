@@ -4303,19 +4303,21 @@ For all parameter selections</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Default project directory</source>
-<translation>デフォルトのプロジェクトディレクトリ</translation>
+<translation>既定のプロジェクトフォルダ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Backup video and audio files. Uncheck to speed up backups.
 Not recommended unless you have many large files slowing the backup.</source>
-<translation>ビデオファイルとオーディオファイルをバックアップします。チェックを外すとバックアップが高速化されます。
-バックアップに時間がかかる大きなファイルが多数ある場合を除き、お勧めしません。</translation>
+<translation>音声・動画ファイルもバックアップする
+チェックを外すとバックアップ時間を短縮できますが、
+容量の大きいファイルが多数ある場合を除き、
+チェックを外すことは推奨しません。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Backups</source>
-<translation>バックアップ</translation>
+<translation>バックアップの保存数</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4351,7 +4353,7 @@ Not recommended unless you have many large files slowing the backup.</source>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Set this name as the current coder.
 </source>
-<translation>この名前を現在のコーダーとして設定する。</translation>
+<translation>この名前を現在のコーダーとして設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4361,7 +4363,7 @@ Not recommended unless you have many large files slowing the backup.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Current coder: </source>
-<translation>現在のコーダー </translation>
+<translation>現在のコーダー：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4393,7 +4395,7 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>General font and size</source>
-<translation>一般的なフォントとサイズ</translation>
+<translation>基本フォントとサイズ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4408,17 +4410,17 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Reports with text context</source>
-<translation>テキスト・コンテキスト付きレポート</translation>
+<translation>レポートに前後の文脈を表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Characters before and after</source>
-<translation>前後の文字</translation>
+<translation>前後に表示する文字数</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Text context, coded text style</source>
-<translation>テキストコンテキスト、コード化されたテキストスタイル</translation>
+<translation>コーディング箇所の強調方法</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4480,7 +4482,7 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>Show IDs</source>
-<translation>識別子を表示</translation>
+<translation>IDを表示</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4550,12 +4552,12 @@ src/qualcoder/i18nフォルダにある他の言語も追加できます。
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>AI Integration</source>
-<translation>人工知能の統合</translation>
+<translation>AI連携</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>enable AI integration</source>
-<translation>人工知能の統合を可能にする</translation>
+<translation>AI連携を有効にする</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4584,7 +4586,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>AI Profile:</source>
-<translation>人工知能のプロフィール：</translation>
+<translation>AIプロファイル：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
@@ -4712,7 +4714,7 @@ QualCoder内蔵のAIエージェントと同じアクセス権（読み取り専
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
 <source>New AI Profile...</source>
-<translation>新しいAIプロフィール...</translation>
+<translation>新しいAIプロファイル…</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_settings.ui" line="0"/>
