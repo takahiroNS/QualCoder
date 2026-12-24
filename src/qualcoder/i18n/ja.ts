@@ -4007,7 +4007,7 @@ Set this before running results.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Export matrix</source>
-<translation>マトリックスをエクスポート</translation>
+<translation>マトリックス出力</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
