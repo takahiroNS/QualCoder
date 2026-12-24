@@ -1598,7 +1598,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Case file manager</source>
-<translation>ケースファイルマネージャー</translation>
+<translation>ケースのファイル管理</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
@@ -1648,7 +1648,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_case_file_manager.ui" line="0"/>
 <source>Files linked: </source>
-<translation>リンクされているファイル：</translation>
+<translation>割り当て済みのファイル: </translation>
 </message>
 </context>
 <context>
@@ -2898,7 +2898,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Project memo</source>
-<translation>プロジェクトメモ</translation>
+<translation>プロジェクトのメモ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -3118,7 +3118,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_information.ui" line="0"/>
 <source>Information</source>
-<translation>インフォメーション</translation>
+<translation>情報</translation>
 </message>
 </context>
 <context>
@@ -5521,7 +5521,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Open Project</source>
-<translation>オープン・プロジェクト</translation>
+<translation>プロジェクトを開く</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5532,7 +5532,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Project Memo</source>
-<translation>プロジェクト・メモ</translation>
+<translation>プロジェクトのメモ</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5618,7 +5618,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>About</source>
-<translation>について</translation>
+<translation>バージョン情報</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5725,7 +5725,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Bad links to files</source>
-<translation>ファイルへのリンクが切れている</translation>
+<translation>リンク先が見つからないファイル</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5775,7 +5775,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Colour scheme</source>
-<translation>カラースキーム</translation>
+<translation>配色設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5841,7 +5841,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code organiser</source>
-<translation>コード・オーガナイザー</translation>
+<translation>コードオーガナイザー</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
