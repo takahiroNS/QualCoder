@@ -3007,7 +3007,7 @@ Formatted like below for name detection.
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_confirm_delete.ui" line="0"/>
 <source>.</source>
-<translation>お問い合わせ</translation>
+<translation>.</translation>
 </message>
 </context>
 <context>
@@ -3330,8 +3330,8 @@ Text files (from any source) are exported from the text stored in the database a
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
 <source>Export file from project folder as a linked file.
 Cannot export text transcription file associated with an audio or video as a linked file.</source>
-<translation>プロジェクトフォルダからファイルをリンクファイルとして書き出すことができません。
-オーディオまたはビデオに関連付けられたテキスト書き起こしファイルを、リンクファイルとして書き出すことができません。</translation>
+<translation>プロジェクトフォルダー内のファイルを外部に移動し、リンクファイルとして管理します。
+音声・動画に関連付けられた文字起こしファイルは対象外です。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
@@ -3408,10 +3408,9 @@ PDFファイルでは機能しません。代わりにPDFからプレーンテ�
 The speaker name must be at the start of a new line and less than 64 characters long.
 Formatted like below for name detection.
 "Name:", "{Name} or "[Name]"</source>
-<translation>話者をマークするテキスト文字起こしを選択してください。
-話者名は必ず改行の先頭に配置し、64文字未満にしてください。
-名前検出のため、以下の形式で記述してください。
-「名前:」, 「{名前} または 」[名前]"</translation>
+<translation>発言者にマークを付ける文字起こしファイルを選択してください。
+発言者名は63文字以内で、必ず行頭に置いてください。
+検出できる形式の例は「名前:」「{名前}」「[名前]」です。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_files.ui" line="0"/>
@@ -3437,7 +3436,7 @@ CSVおよびTSVファイルの場合、列名には以下の文字を使用し�
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_links.ui" line="0"/>
 <source>Manage bad links to files</source>
-<translation>ファイルへの不正リンクの管理</translation>
+<translation>リンク先が見つからないファイルの管理</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_manage_links.ui" line="0"/>
@@ -3506,7 +3505,7 @@ e.g. from C:/users/OldUser/Images to C:/usersNewUser/Images</source>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Unlink selected files from references</source>
-<translation>選択したリファレンスから選択したファイルを削除する</translation>
+<translation>選択したファイルと文献のリンクを解除</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
@@ -3516,7 +3515,7 @@ e.g. from C:/users/OldUser/Images to C:/usersNewUser/Images</source>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
 <source>Import references. RIS or NBIB (PubMed) format.</source>
-<translation>参考文献のインポート RISフォーマット。</translation>
+<translation>RIS形式またはNBIB形式（PubMed）の文献をインポートします。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_manage_references.ui" line="0"/>
@@ -3935,7 +3934,7 @@ Attribute selection will override files or cases selected in the left-hand-side 
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Transpose matrix</source>
-<translation>転置行列</translation>
+<translation>行と列を入れ替える</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
@@ -4170,10 +4169,10 @@ Select 2 coders, 1 file, 1 code.</source>
 between requires 2 values separated by ; e.g. 1;100
  in and not in require 1 or more values separated by ;
 Wildcards for 'like' are % and _</source>
-<translation>属性のパラメータを選択します。
-betweenには、;で区切られた2つの値が必要です。
- in と not in は、.で区切られた1つ以上の値を必要とします；
-like' のワイルドカードは % と _ です。</translation>
+<translation>属性の条件を指定してください。
+betweenには2つの値を半角のセミコロン（;）で区切って入力します（例：1;100）。
+inとnot inには1つ以上の値を入力し、複数の場合は半角のセミコロン（;）で区切ります。
+likeのワイルドカードは % と _ です。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_attribute_parameters.ui" line="0"/>
