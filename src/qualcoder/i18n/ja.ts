@@ -647,8 +647,8 @@ Right-click for options</source>
 <location filename="../src/GUI_UIs/ui_report_matching_segments.ui" line="0"/>
 <source>Unchecked - all selected codes must match exactly.
 Checked - any selected codes must match exactly.</source>
-<translation>チェックなし - 選択されたコードはすべて正確に一致しなければならない。
-チェックあり - 選択されたコードはすべて正確に一致する必要があります。</translation>
+<translation>チェックなし：選択したすべてのコードが同一範囲に付与されている箇所を表示します。
+チェックあり：選択したコードのうち、2つ以上が同一範囲に付与されている箇所を表示します。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_report_matching_segments.ui" line="0"/>
@@ -1064,7 +1064,7 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Overlap</source>
-<translation>オーバーラップ</translation>
+<translation>重なり</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1074,22 +1074,22 @@ Warning. No Undo option.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Exact</source>
-<translation>正確</translation>
+<translation>完全一致</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Proximity</source>
-<translation>近さ</translation>
+<translation>近接</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Overlap Inclusion</source>
-<translation>オーバーラップ・インクルージョン</translation>
+<translation>重なり・包含</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
 <source>Overlap Inclusion Exact</source>
-<translation>オーバーラップ インクルージョン イグザクト</translation>
+<translation>重なり・包含・完全一致</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_relations.ui" line="0"/>
@@ -1315,7 +1315,7 @@ Right-click for format options
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>Import</source>
-<translation>輸入</translation>
+<translation>インポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
@@ -2680,7 +2680,7 @@ As all assigned positions may be incorrect. </source>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
 <source>Export</source>
-<translation>輸出</translation>
+<translation>エクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_code_text.ui" line="0"/>
@@ -3135,7 +3135,7 @@ Positions may not correctly adjust. Make  a backup copy of the project before ed
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
 <source>Export</source>
-<translation>輸出</translation>
+<translation>エクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
@@ -3218,7 +3218,7 @@ check All journals for searching all journals</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
 <source>Modified</source>
-<translation>変形</translation>
+<translation>更新日時</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_journals.ui" line="0"/>
@@ -3747,7 +3747,7 @@ Case sensitive, add multiple entries for each: e.g. Tom Jones  and TOM JONES</so
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_frequencies.ui" line="0"/>
 <source>Code frequencies</source>
-<translation>コード周波数</translation>
+<translation>コードの出現頻度</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_code_frequencies.ui" line="0"/>
@@ -4008,7 +4008,7 @@ Set this before running results.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
 <source>Export matrix</source>
-<translation>輸出マトリックス</translation>
+<translation>マトリックスをエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_report_codings.ui" line="0"/>
@@ -5487,12 +5487,12 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Export</source>
-<translation>輸出</translation>
+<translation>エクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Import</source>
-<translation>輸入</translation>
+<translation>インポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5544,7 +5544,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Exit</source>
-<translation>出口</translation>
+<translation>終了</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5625,7 +5625,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Import survey</source>
-<translation>輸入調査</translation>
+<translation>質問紙のインポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5665,7 +5665,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>Code frequencies</source>
-<translation>コード周波数</translation>
+<translation>コードの出現頻度</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5681,7 +5681,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>REFI-QDA Project export</source>
-<translation>REFI-QDAプロジェクト輸出</translation>
+<translation>REFI-QDAプロジェクトのエクスポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
@@ -5701,7 +5701,7 @@ Do not code this text until you reload Coding - Code Text from the menu bar.</so
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
 <source>RQDA Project import</source>
-<translation>RQDAプロジェクト輸入</translation>
+<translation>RQDAプロジェクトのインポート</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_main.ui" line="0"/>
