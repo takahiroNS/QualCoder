@@ -1284,7 +1284,7 @@ Ordered by file name and code name.</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
 <source>Export to Gephi. GraphML format</source>
-<translation>Gephiにエクスポート。GraphML形式</translation>
+<translation>GraphML形式でGephiにエクスポート</translation>
 </message>
 <message type="unfinished">
 <location filename="../src/GUI_UIs/ui_dialog_cooccurrence.ui" line="0"/>
@@ -1322,7 +1322,7 @@ Right-click for format options
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>Survey Import Options</source>
-<translation>アンケートのインポートオプション</translation>
+<translation>質問紙のインポート設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
@@ -1344,7 +1344,7 @@ Enter 'ta' for 'tab'</source>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>Quote format:</source>
-<translation>引用の形式：</translation>
+<translation>引用符の形式：</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
@@ -1373,12 +1373,12 @@ ALL（すべて引用符で囲む）"123", "abc"</translation>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>Changes made on the top row will override any user changes to field names and field types below. Right-click on a column heading below to change the column name or to change from Character (attribute) to Qualitative (creates a text file from the text).</source>
-<translation>一番上の行で行った変更は、その下のフィールド名やフィールドタイプに対するユーザーの変更より優先されます。下の列見出しを右クリックすると、列名を変更したり、Character（属性）からQualitative（テキストからテキストファイルを作成）に変更することができます。</translation>
+<translation>最上段の設定を変更すると、下の表で変更したフィールド名とフィールドの型が上書きされます。列見出しを右クリックすると、列名を変更したり、文字列（属性）から質的データに切り替えたりできます。質的データの列からはテキストファイルが作成されます。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>Press OK to import.</source>
-<translation>OKを押してインポートする。</translation>
+<translation>「OK」を押すとインポートします。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
@@ -1390,7 +1390,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_import.ui" line="0"/>
 <source>One file per qualitative column</source>
-<translation>質的列ごとに1ファイル</translation>
+<translation>質的データの列ごとにファイルを作成</translation>
 </message>
 </context>
 <context>
@@ -1427,7 +1427,7 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_queryDetails.ui" line="0"/>
 <source>Query Name</source>
-<translation>クエリー名</translation>
+<translation>クエリ名</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_queryDetails.ui" line="0"/>
@@ -1440,12 +1440,12 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
 <source>Define start and end marks for auto assigning</source>
-<translation>自動割り当てのための開始マークと終了マークの定義</translation>
+<translation>自動割り当ての開始・終了文字列の設定</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
 <source>Define the start and end text marks.</source>
-<translation>テキスト開始記号とテキスト終了記号を定義する。</translation>
+<translation>開始文字列と終了文字列を指定してください。</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
@@ -1455,12 +1455,12 @@ If unchecked: Each qualitative answer will be an individual text file within the
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
 <source>Start mark</source>
-<translation>スタートマーク</translation>
+<translation>開始文字列</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
 <source>End mark</source>
-<translation>エンドマーク</translation>
+<translation>終了文字列</translation>
 </message>
 <message>
 <location filename="../src/GUI_UIs/ui_dialog_start_and_end_marks.ui" line="0"/>
